@@ -1,0 +1,57 @@
+name: Biblical text or reference
+description: Report a possible transcription error, verse boundary problem or incorrect Gospel citation.
+title: '[Scripture] '
+body:
+- type: markdown
+  attributes:
+    value: |-
+      Please search existing issues first. Write in English and keep quoted text in its original language.
+
+      **Treat this report as public.** Leave out names, contact details, private prayer experiences and personal settings. Remove identifying details from screenshots. For security concerns, follow [the security policy](https://github.com/alegonme/365hoy/security/policy) and report privately.
+- type: dropdown
+  id: language
+  attributes:
+    label: Language shown
+    options:
+    - Spanish
+    - English
+    - Simplified Chinese
+    - Arabic
+    - Russian
+    - Hebrew
+    - Classical Syriac
+    - Bohairic Coptic
+    - Multiple languages
+    - Unsure
+  validations:
+    required: true
+- type: input
+  id: passage
+  attributes:
+    label: Book, chapter and verses
+    description: For example, John 20:1–8. If the citation is missing, give the reading date and itinerary.
+  validations:
+    required: true
+- type: textarea
+  id: difference
+  attributes:
+    label: What differs from the source edition?
+    description: Describe the displayed text or citation and the expected reading. Quote only a short
+      fragment. Check the edition listed in About if possible.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Where can we reproduce this?
+    description: Include the date, itinerary and session if the issue occurs only in a particular reading.
+  validations:
+    required: false
+- type: textarea
+  id: source
+  attributes:
+    label: Supporting reference
+    description: A public source link or a publication title, edition and page is enough. Please do not
+      upload scans or entire passages.
+  validations:
+    required: false

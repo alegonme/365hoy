@@ -1,0 +1,57 @@
+name: Translation correction
+description: Suggest a correction to interface text or a meditation. For Scripture, use the biblical text
+  form.
+title: '[Translation] '
+body:
+- type: markdown
+  attributes:
+    value: |-
+      Please search existing issues first. Write in English and keep quoted text in its original language.
+
+      **Treat this report as public.** Leave out names, contact details, private prayer experiences and personal settings. Remove identifying details from screenshots. For security concerns, follow [the security policy](https://github.com/alegonme/365hoy/security/policy) and report privately.
+- type: dropdown
+  id: language
+  attributes:
+    label: Language shown
+    options:
+    - Spanish
+    - English
+    - Simplified Chinese
+    - Arabic
+    - Russian
+    - Hebrew
+    - Classical Syriac
+    - Bohairic Coptic
+    - Multiple languages
+    - Unsure
+  validations:
+    required: true
+- type: textarea
+  id: location
+  attributes:
+    label: Where does the text appear?
+    description: Identify the screen or the session and step. Include the reading date and itinerary if
+      relevant.
+  validations:
+    required: true
+- type: textarea
+  id: current
+  attributes:
+    label: Current wording
+    description: Quote only the phrase that needs attention.
+  validations:
+    required: true
+- type: textarea
+  id: correction
+  attributes:
+    label: Suggested correction
+    description: Give the wording in the target language, or explain the intended meaning if you are unsure.
+  validations:
+    required: true
+- type: textarea
+  id: reason
+  attributes:
+    label: Reason for the change
+    description: Explain the grammar, meaning or readability issue. Include a reference if helpful.
+  validations:
+    required: false
