@@ -1,0 +1,1349 @@
+{
+  "UI": {
+    "es": {
+      "connect": "Conectar",
+      "disconnect": "Desconectar",
+      "gospel": "Evangelio",
+      "todayGospel": "Evangelio de hoy",
+      "read": "Consultar el Evangelio",
+      "next": "Continuar",
+      "finish": "Terminar",
+      "home": "365hoy, volver al inicio",
+      "timer": "Tiempo de silencio restante",
+      "begin": "Comienza el silencio de {n} segundos. Continuar estará disponible al finalizar.",
+      "end": "El silencio ha terminado. Puedes continuar.",
+      "steps": [
+        "Haz silencio",
+        "Lee",
+        "Reflexiona",
+        "Observa",
+        "Habla",
+        "Permanece",
+        "Comienza",
+        "Descansa"
+      ],
+      "silenceM": "Deja por un momento lo que tienes pendiente. Abre tu corazón a Dios.",
+      "silenceN": "Deja descansar el día. Estás aquí, ante Dios.",
+      "own": "Si lo deseas, continúa con tus propias palabras.",
+      "remain": "No necesitas añadir nada. Quédate unos instantes ante Dios.",
+      "close": "Confía a Dios lo que has vivido y lo que queda pendiente. Puedes apagar la pantalla.",
+      "lang": "Idioma",
+      "locale": "es-ES",
+      "version": "BES"
+    },
+    "en": {
+      "connect": "Connect",
+      "disconnect": "Disconnect",
+      "gospel": "Gospel",
+      "todayGospel": "Today’s Gospel",
+      "read": "Read the Gospel",
+      "next": "Continue",
+      "finish": "Finish",
+      "home": "365hoy, return to home",
+      "timer": "Remaining silence time",
+      "begin": "The {n}-second silence begins. Continue will become available when it ends.",
+      "end": "The silence has ended. You may continue.",
+      "steps": [
+        "Be still",
+        "Read",
+        "Reflect",
+        "Observe",
+        "Speak",
+        "Remain",
+        "Begin",
+        "Rest"
+      ],
+      "silenceM": "Set aside what is waiting for you. Open your heart to God.",
+      "silenceN": "Let the day rest. You are here, before God.",
+      "own": "If you wish, continue in your own words.",
+      "remain": "There is no need to add anything. Stay for a moment in God’s presence.",
+      "close": "Entrust to God what you have lived and what remains undone. You can turn off the screen.",
+      "lang": "Language",
+      "locale": "en-GB",
+      "version": "BSB"
+    },
+    "zh": {
+      "connect": "开启",
+      "disconnect": "放下",
+      "gospel": "福音",
+      "todayGospel": "今日福音",
+      "read": "阅读福音原文",
+      "next": "继续",
+      "finish": "结束",
+      "home": "365hoy，返回首页",
+      "timer": "剩余静默时间",
+      "begin": "开始 {n} 秒的静默。结束后即可继续。",
+      "end": "静默已结束，你可以继续。",
+      "steps": [
+        "静下来",
+        "阅读",
+        "默想",
+        "觉察",
+        "倾诉",
+        "静候",
+        "开始",
+        "安歇"
+      ],
+      "silenceM": "暂时放下手头的事务，向上帝敞开心扉。",
+      "silenceN": "让这一天慢慢安静下来。此刻，你在上帝面前。",
+      "own": "如果愿意，可以用自己的话继续祷告。",
+      "remain": "不必再说什么。静静地在上帝面前停留片刻。",
+      "close": "将今天所经历的事和尚未完成的事交托给上帝。你可以关掉屏幕了。",
+      "lang": "语言",
+      "locale": "zh-CN",
+      "version": "OCCB"
+    },
+    "ru": {
+      "connect": "Соединись",
+      "disconnect": "Отдохни",
+      "gospel": "Евангелие",
+      "todayGospel": "Евангелие дня",
+      "read": "Читать Евангелие",
+      "next": "Продолжить",
+      "finish": "Завершить",
+      "home": "365hoy, вернуться на главную",
+      "timer": "Оставшееся время тишины",
+      "begin": "Начинается тишина на {n} секунд. Продолжить можно после её окончания.",
+      "end": "Время тишины завершилось. Можно продолжить.",
+      "steps": [
+        "Побудь в тишине",
+        "Читай",
+        "Размышляй",
+        "Наблюдай",
+        "Говори",
+        "Пребывай",
+        "Начни",
+        "Отдохни"
+      ],
+      "silenceM": "Отложи на мгновение свои дела. Открой сердце Богу.",
+      "silenceN": "Оставь заботы дня. Ты здесь, перед Богом.",
+      "own": "Если хочешь, продолжи своими словами.",
+      "remain": "Не нужно ничего добавлять. Побудь немного перед Богом.",
+      "close": "Доверь Богу прожитое и незавершённое. Теперь можно выключить экран.",
+      "lang": "Язык",
+      "locale": "ru-RU",
+      "version": "Синодальный перевод"
+    },
+    "he": {
+      "connect": "התחבר",
+      "disconnect": "נוח",
+      "gospel": "הבשורה",
+      "todayGospel": "בשורת היום",
+      "read": "קרא את הבשורה",
+      "next": "המשך",
+      "finish": "סיים",
+      "home": "365hoy, חזרה למסך הבית",
+      "timer": "זמן השקט שנותר",
+      "begin": "מתחילות {n} שניות של שקט. אפשר להמשיך בסיומן.",
+      "end": "זמן השקט הסתיים. אפשר להמשיך.",
+      "steps": [
+        "שהה בשקט",
+        "קרא",
+        "הרהר",
+        "התבונן",
+        "דבר",
+        "שהה",
+        "התחל",
+        "נוח"
+      ],
+      "silenceM": "הנח לרגע את משימותיך. פתח את לבך לאלוהים.",
+      "silenceN": "הנח ליום שעבר. אתה כאן, לפני אלוהים.",
+      "own": "אם תרצה, המשך במילים משלך.",
+      "remain": "אין צורך להוסיף דבר. שהה עוד רגע לפני אלוהים.",
+      "close": "הפקד בידי אלוהים את מה שחווית ואת מה שנותר. אפשר לכבות את המסך.",
+      "lang": "שפה",
+      "locale": "he-IL",
+      "version": "הברית החדשה — הדרך"
+    },
+    "ar": {
+      "connect": "تواصل",
+      "disconnect": "استرح",
+      "gospel": "الإنجيل",
+      "todayGospel": "إنجيل اليوم",
+      "read": "اقرأ الإنجيل",
+      "next": "تابع",
+      "finish": "إنهاء",
+      "home": "365hoy، العودة إلى الصفحة الرئيسية",
+      "timer": "الوقت المتبقي للصمت",
+      "begin": "تبدأ فترة صمت مدتها {n} ثانية. يمكنك المتابعة عند انتهائها.",
+      "end": "انتهت فترة الصمت. يمكنك المتابعة.",
+      "steps": [
+        "التزم الصمت",
+        "اقرأ",
+        "تأمّل",
+        "لاحظ",
+        "تحدّث",
+        "امكث",
+        "ابدأ",
+        "استرح"
+      ],
+      "silenceM": "ضع جانبًا للحظة ما ينتظرك. افتح قلبك لله.",
+      "silenceN": "دع يومك يستريح. أنت هنا أمام الله.",
+      "own": "إن شئت، واصل الصلاة بكلماتك الخاصة.",
+      "remain": "لا حاجة إلى إضافة شيء. ابقَ لحظات في حضرة الله.",
+      "close": "سلّم لله ما عشته وما بقي دون إنجاز. يمكنك إطفاء الشاشة.",
+      "lang": "اللغة",
+      "locale": "ar",
+      "version": "NAV"
+    },
+    "syc": {
+      "connect": "ܫܪܝ ܦܓܥܟ ܕܟܠܝܘܡ ܥܡ ܐܘܢܓܠܝܘܢ",
+      "disconnect": "ܫܠܡ ܝܘܡܟ ܩܕܡ ܐܠܗܐ",
+      "gospel": "ܐܘܢܓܠܝܘܢ",
+      "todayGospel": "ܐܘܢܓܠܝܘܢ ܕܝܘܡܢܐ",
+      "read": "ܩܪܝ ܐܘܢܓܠܝܘܢ",
+      "next": "ܥܒܪ",
+      "finish": "ܫܠܡ",
+      "home": "365hoy — ܗܦܘܟ ܠܪܝܫܐ",
+      "timer": "ܙܒܢܐ ܕܐܫܬܒܩ ܥܕܡܐ ܕܬܫܠܡ ܫܠܝܘܬܐ",
+      "begin": "ܗܘܝ ܒܫܠܝܘܬܐ ܡܬܚܐ ܕـ {n} ܪ̈ܦܦܐ، ܘܡܢ ܒܬܪܟܢ ܥܒܪ.",
+      "end": "ܫܠܡܬ ܫܠܝܘܬܐ. ܡܨܐ ܐܢܬ ܕܬܥܒܪ.",
+      "steps": [
+        "ܫܠܝ",
+        "ܩܪܝ",
+        "ܦܚܡ ܒܡܕܡ ܕܩܪܝܬ",
+        "ܚܙܝ",
+        "ܡܠܠ",
+        "ܩܘܐ",
+        "ܫܪܝ",
+        "ܐܬܬܢܝܚ"
+      ],
+      "silenceM": "ܫܒܘܩ ܩܠܝܠ ܨܦ̈ܬܟ ܘܐܬܛܝܒ ܠܡܫܡܥ ܠܐܠܗܐ.",
+      "silenceN": "ܫܒܘܩ ܡܕܡ ܕܗܘܐ ܠܟ ܒܝܘܡܐ ܗܢܐ. ܗܪܟܐ ܐܢܬ ܩܕܡ ܐܠܗܐ.",
+      "own": "ܐܢ ܨܒܐ ܐܢܬ، ܡܠܠ ܬܘܒ ܒܡܠ̈ܝܟ ܕܝܠܟ.",
+      "remain": "ܠܐ ܡܬܒܥܐ ܠܟ ܕܬܥܒܕ ܬܘܒ ܡܕܡ. ܐܬܬܢܝܚ ܩܠܝܠ ܩܕܡ ܐܠܗܐ.",
+      "close": "ܣܝܡ ܒܐܝܕ̈ܝ ܐܠܗܐ ܟܠ ܡܕܡ ܕܗܘܐ ܠܟ ܘܡܕܡ ܕܥܕܟܝܠ ܠܐ ܥܒܕܬ. ܡܫܟܚ ܐܢܬ ܕܬܦܘܩ ܡܢ 365hoy.",
+      "lang": "ܠܫܢܐ",
+      "locale": "syc",
+      "version": "Peshitta"
+    },
+    "cop": {
+      "connect": "Ⲁⲣⲓϩⲏⲧⲥ ⲙⲡⲉⲕⲉϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+      "disconnect": "Ϫⲉⲕ ⲡⲉⲕⲉϩⲟⲟⲩ ⲉⲃⲟⲗ ⲙⲡⲉⲙⲑⲟ ⲙⲫϯ",
+      "gospel": "Ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+      "todayGospel": "Ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙⲫⲟⲟⲩ",
+      "read": "Ⲱϣ ⲙⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+      "next": "Ⲙⲟϣⲓ ⲉϩⲣⲏⲓ",
+      "finish": "Ϫⲱⲕ ⲉⲃⲟⲗ",
+      "home": "365hoy — Ⲧⲁⲥⲑⲟ ⲉⲧⲁⲣⲭⲏ",
+      "timer": "Ⲡⲓⲥⲏⲟⲩ ⲉⲧⲥⲟϫⲡ ϣⲁⲛⲧⲉ ϯϫⲁⲙⲏ ϫⲱⲕ ⲉⲃⲟⲗ",
+      "begin": "Ϣⲱⲡⲓ ϧⲉⲛ ϯϫⲁⲙⲏ ({n} s), ⲉⲓⲧⲁ ⲙⲁϣⲉ ⲛⲁⲕ ⲉϩⲣⲏⲓ.",
+      "end": "Ⲁⲧϫⲁⲙⲏ ϫⲱⲕ ⲉⲃⲟⲗ. Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲙⲙⲟⲕ ⲉⲙⲟϣⲓ ⲉϩⲣⲏⲓ.",
+      "steps": [
+        "Ⲭⲁⲣⲱⲕ",
+        "Ⲱϣ",
+        "Ⲙⲉⲩⲓ ⲁⲕⲣⲓⲃⲱⲥ ⲉⲛⲓⲥⲁϫⲓ ⲉⲧⲁⲕⲱϣ ⲙⲙⲱⲟⲩ",
+        "Ⲁⲛⲁⲩ",
+        "Ⲥⲁϫⲓ",
+        "Ϣⲱⲡⲓ",
+        "Ⲁⲣⲓϩⲏⲧⲥ",
+        "Ⲙⲧⲟⲛ ⲙⲙⲟⲕ"
+      ],
+      "silenceM": "Ⲭⲁ ⲛⲉⲕⲣⲱⲟⲩϣ ⲛⲟⲩⲕⲟⲩϫⲓ, ⲥⲉⲃⲧⲉ ⲙⲙⲟⲕ ⲉⲥⲱⲧⲉⲙ ⲉⲫϯ.",
+      "silenceN": "Ⲭⲁ ⲛⲛⲏ ⲉⲧⲁⲩϣⲱⲡⲓ ⲙⲙⲟⲕ ϧⲉⲛ ⲡⲁⲓⲉϩⲟⲟⲩ. Ⲛⲑⲟⲕ ⲙⲡⲁⲓⲙⲁ ⲙⲡⲉⲙⲑⲟ ⲙⲫϯ.",
+      "own": "Ⲁⲕϣⲁⲛⲟⲩⲱϣ ⲥⲁϫⲓ ⲟⲛ ϧⲉⲛ ⲛⲉⲕⲥⲁϫⲓ ⲙⲙⲓⲛ ⲙⲙⲟⲕ.",
+      "remain": "Ⲛⲕⲉⲣⲭⲣⲓⲁ ⲁⲛ ⲉⲉⲣ ϩⲗⲓ ⲟⲛ. Ⲙⲧⲟⲛ ⲙⲙⲟⲕ ⲛⲟⲩⲕⲟⲩϫⲓ ⲙⲡⲉⲙⲑⲟ ⲙⲫϯ.",
+      "close": "Ⲙⲁ ⲛⲏ ⲧⲏⲣⲟⲩ ⲉⲧⲁⲩϣⲱⲡⲓ ⲙⲙⲟⲕ ⲛⲉⲙ ⲛⲏ ⲉⲧⲉ ⲙⲡⲁⲧⲉⲕⲁⲓⲧⲟⲩ ⲉϧⲣⲏⲓ ⲉⲛⲓϫⲓϫ ⲙⲫϯ. Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲙⲙⲟⲕ ⲉⲓ ⲉⲃⲟⲗ ϧⲉⲛ 365hoy.",
+      "lang": "Ⲡⲓⲁⲥⲡⲓ",
+      "locale": "cop",
+      "version": "Horner (1898)"
+    }
+  },
+  "MORE": {
+    "es": {
+      "about": "Acerca del proyecto",
+      "title": "Acerca del proyecto",
+      "free": "Avanzar a mi ritmo",
+      "detail": "Si activas esta opción, podrás continuar cuando quieras, sin esperar a que termine el tiempo de silencio.",
+      "done": "Cerrar"
+    },
+    "en": {
+      "about": "About the project",
+      "title": "About the project",
+      "free": "Continue at my own pace",
+      "detail": "Turn this on to continue whenever you wish, without waiting for the silence to end.",
+      "done": "Close"
+    },
+    "zh": {
+      "about": "关于本项目",
+      "title": "关于本项目",
+      "free": "按自己的节奏继续",
+      "detail": "开启后，可随时继续，无需等待静默时间结束。",
+      "done": "关闭"
+    },
+    "ar": {
+      "about": "عن المشروع",
+      "title": "عن المشروع",
+      "free": "تابع بحسب وتيرتك",
+      "detail": "فعّل هذا الخيار لتتابع متى شئت، دون انتظار انتهاء وقت الصمت.",
+      "done": "إغلاق"
+    },
+    "ru": {
+      "about": "О проекте",
+      "title": "О проекте",
+      "free": "В своём темпе",
+      "detail": "Включите эту опцию, чтобы продолжать в любой момент, не дожидаясь окончания времени тишины.",
+      "done": "Закрыть"
+    },
+    "he": {
+      "about": "על הפרויקט",
+      "title": "על הפרויקט",
+      "free": "התקדמות בקצב שלי",
+      "detail": "הפעלת אפשרות זו מאפשרת להמשיך בכל עת, בלי להמתין לסיום זמן השקט.",
+      "done": "סגור"
+    },
+    "syc": {
+      "about": "ܥܠ 365hoy",
+      "title": "ܥܠ 365hoy",
+      "free": "ܥܒܪ ܟܕ ܨܒܐ ܐܢܬ",
+      "detail": "ܐܢ ܓܒܐ ܐܢܬ ܗܕܐ، ܡܫܟܚ ܐܢܬ ܕܬܥܒܪ ܐܡܬܝ ܕܨܒܐ ܐܢܬ، ܐܦ ܩܕܡ ܕܢܫܠܡ ܙܒܢܐ ܕܫܠܝܘܬܐ.",
+      "done": "ܐܚܘܕ"
+    },
+    "cop": {
+      "about": "Ⲉⲑⲃⲉ 365hoy",
+      "title": "Ⲉⲑⲃⲉ 365hoy",
+      "free": "Ⲙⲟϣⲓ ⲉϩⲣⲏⲓ ⲁⲕϣⲁⲛⲟⲩⲱϣ",
+      "detail": "Ⲁⲕϣⲁⲛⲥⲱⲧⲡ ⲙⲫⲁⲓ ⲟⲩⲟⲛ ϣϫⲟⲙ ⲙⲙⲟⲕ ⲉⲙⲟϣⲓ ⲉϩⲣⲏⲓ ⲛⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ ⲉⲧⲉⲕⲟⲩⲱϣ, ⲕⲁⲛ ⲙⲡⲁⲧⲉ ⲡⲓⲥⲏⲟⲩ ⲛⲧⲉ ϯϫⲁⲙⲏ ϫⲱⲕ ⲉⲃⲟⲗ.",
+      "done": "Ϣⲑⲁⲙ"
+    }
+  },
+  "SETTINGS": {
+    "es": {
+      "settingsTitle": "Configuración",
+      "litLabel": "Calendario litúrgico",
+      "civilLabel": "Calendario de fecha",
+      "translationTitle": "Traducciones y revisión",
+      "licenseTitle": "Licencias y atribuciones",
+      "calendars": [
+        "Gregoriano",
+        "Chino tradicional (lunisolar)",
+        "Hebreo",
+        "Hiyri tabular (civil)",
+        "Juliano",
+        "Copto"
+      ]
+    },
+    "en": {
+      "settingsTitle": "Settings",
+      "litLabel": "Liturgical calendar",
+      "civilLabel": "Calendar for date display",
+      "translationTitle": "Translations and review",
+      "licenseTitle": "Licences and credits",
+      "calendars": [
+        "Gregorian",
+        "Traditional Chinese (lunisolar)",
+        "Hebrew",
+        "Tabular Hijri (civil)",
+        "Julian",
+        "Coptic"
+      ]
+    },
+    "zh": {
+      "settingsTitle": "设置",
+      "litLabel": "礼仪日历",
+      "civilLabel": "日期显示历法",
+      "translationTitle": "翻译与审核",
+      "licenseTitle": "许可与署名",
+      "calendars": [
+        "公历",
+        "中国传统农历",
+        "希伯来历",
+        "表算法伊斯兰历（民用）",
+        "儒略历",
+        "科普特历"
+      ]
+    },
+    "ar": {
+      "settingsTitle": "الإعدادات",
+      "litLabel": "التقويم الليتورجي",
+      "civilLabel": "تقويم عرض التاريخ",
+      "translationTitle": "الترجمات والمراجعة",
+      "licenseTitle": "التراخيص ونسب المصنفات",
+      "calendars": [
+        "الميلادي",
+        "الصيني التقليدي (قمري شمسي)",
+        "العبري",
+        "الهجري الحسابي (مدني)",
+        "اليولياني",
+        "القبطي"
+      ]
+    },
+    "ru": {
+      "settingsTitle": "Настройки",
+      "litLabel": "Литургический календарь",
+      "civilLabel": "Календарь отображения даты",
+      "translationTitle": "Переводы и проверка",
+      "licenseTitle": "Лицензии и атрибуция",
+      "calendars": [
+        "Григорианский",
+        "Традиционный китайский (лунно-солнечный)",
+        "Еврейский",
+        "Табличный исламский (гражданский)",
+        "Юлианский",
+        "Коптский"
+      ]
+    },
+    "he": {
+      "settingsTitle": "הגדרות",
+      "litLabel": "לוח ליטורגי",
+      "civilLabel": "לוח שנה להצגת התאריך",
+      "translationTitle": "תרגומים ובדיקה",
+      "licenseTitle": "רישיונות וייחוס",
+      "calendars": [
+        "גרגוריאני",
+        "סיני מסורתי (ירחי־שמשי)",
+        "עברי",
+        "היג׳רי מחושב (אזרחי)",
+        "יוליאני",
+        "קופטי"
+      ]
+    },
+    "syc": {
+      "settingsTitle": "ܛܘܝ̈ܒܐ",
+      "litLabel": "ܣܕܪܐ ܥܕܬܢܝܐ",
+      "civilLabel": "ܣܕܪܐ ܕܚܘܝܐ ܕܝܘܡܐ",
+      "translationTitle": "ܦܘܫ̈ܩܐ ܘܒܘܩܝܐ",
+      "licenseTitle": "ܦܣ̈ܣܐ ܘܡܕܟܪܢܘܬܐ ܕܡܒܘܥ̈ܐ",
+      "calendars": [
+        "ܓܪܝܓܘܪܝܐ",
+        "ܣܕܪܐ ܕܨܝܢ",
+        "ܥܒܪܝܐ",
+        "ܗܓܪܝܐ ܚܘܫܒܢܝܐ",
+        "ܝܘܠܝܢܝܐ",
+        "ܩܘܦܛܝܐ"
+      ]
+    },
+    "cop": {
+      "settingsTitle": "Ⲡⲓⲥⲱⲧⲡ",
+      "litLabel": "Ⲛⲓⲉϩⲟⲟⲩ ⲛ̀ⲧⲉ ϯⲗⲓⲧⲟⲩⲣⲅⲓⲁ",
+      "civilLabel": "Ⲡⲓⲉϩⲟⲟⲩ",
+      "translationTitle": "Ⲡⲓⲕⲉⲣⲙⲏⲛⲉⲩⲓⲛ ⲛⲉⲙ ⲡⲓϫⲓⲛⲛⲁⲩ",
+      "licenseTitle": "Ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲛⲉⲙ ⲛⲓⲙⲉⲧⲉⲩⲉⲣⲅⲉⲧⲏⲥ",
+      "calendars": [
+        "Ⲅⲣⲏⲅⲟⲣⲓⲟⲥ",
+        "Ϯⲙⲉⲧϣⲓⲛⲁ (ⲡⲓⲓⲟϩ ⲛⲉⲙ ⲫ̀ⲣⲏ)",
+        "Ⲡⲓϩⲉⲃⲣⲁⲓⲟⲥ",
+        "Ϯϩⲓϫⲣⲁ (ⲛ̀ⲧⲉ ⲛⲓⲡⲟⲗⲓⲧⲏⲥ)",
+        "Ⲓⲟⲩⲗⲓⲁⲛⲟⲥ",
+        "Ⲡⲓⲣⲉⲙⲛ̀ⲭⲏⲙⲓ"
+      ]
+    }
+  },
+  "ABOUT_COPY": {
+    "es": {
+      "projectTitle": "El proyecto",
+      "lit": "Elige la tradición cristiana que determina el Evangelio de cada día.",
+      "ind": "Una selección diaria de los Evangelios, sin seguir un calendario litúrgico.",
+      "civil": "Cambia cómo se muestra la fecha, sin cambiar el Evangelio del día. Los calendarios calculados pueden diferir de las fechas observadas localmente.",
+      "review": "Cada lengua utiliza una edición bíblica identificada. Las meditaciones y la interfaz se han elaborado y revisado con ayuda de inteligencia artificial, sin revisión especializada externa. Pueden contener errores. Esto es especialmente importante en siríaco clásico: la Peshitta no es el arameo galileo de Jesús. No se utiliza IA durante la meditación.",
+      "aim": "365hoy es una iniciativa personal e independiente que quiere acercar el Evangelio a la vida cotidiana, en distintas lenguas y tradiciones cristianas, mediante un espacio sencillo de silencio, lectura y oración. Ha sido concebida y dirigida por su promotor con ayuda de inteligencia artificial.",
+      "structure": "Conectar propone comenzar el día con el Evangelio; Desconectar, terminarlo. Ambas sesiones recorren momentos de silencio, lectura, reflexión y oración. Puedes avanzar a tu ritmo o seguir los tiempos de silencio propuestos.",
+      "scope": "La aplicación reúne ocho ediciones bíblicas, una por lengua, y nueve itinerarios: ocho tradiciones litúrgicas y una selección independiente. Los calendarios litúrgicos abarcan 2027–2100 y pueden diferir de las prácticas locales; no sustituyen los libros oficiales. Si no hay Evangelio disponible, puedes elegir el itinerario independiente solo para ese día, sin cambiar tu preferencia.",
+      "repository": "Repositorio público: código y documentación",
+      "software": "Código original",
+      "content": "Meditaciones y otros contenidos originales",
+      "reuse": "Puedes reutilizar estos materiales según sus licencias, en la medida en que existan derechos que el proyecto pueda conceder. Atribución: 365hoy Project.",
+      "third": "Las ediciones bíblicas y otros materiales de terceros conservan sus propios permisos y atribuciones; las licencias del proyecto no los sustituyen. No incluyen derechos de marca ni implican respaldo oficial. El software se ofrece sin garantía.",
+      "notices": "Avisos y condiciones de uso",
+      "editions": "Ediciones bíblicas y atribuciones",
+      "sources": "Fuentes y condiciones de terceros"
+    },
+    "en": {
+      "projectTitle": "The project",
+      "lit": "Choose the Christian tradition that determines the Gospel for each day.",
+      "ind": "A daily selection from the Gospels, without following a liturgical calendar.",
+      "civil": "Changes how the date is displayed, not the Gospel for the day. Calculated calendars may differ from dates observed locally.",
+      "review": "Each language uses an identified Bible edition. The meditations and interface were prepared and reviewed with AI assistance, without external specialist review. Errors may remain. This is especially important in Classical Syriac: the Peshitta is not the Galilean Aramaic of Jesus. No AI is used during meditation.",
+      "aim": "365hoy is an independent personal initiative that seeks to bring the Gospel into daily life across languages and Christian traditions, through a simple space for silence, reading and prayer. It was conceived and directed by its founder with AI assistance.",
+      "structure": "Connect invites you to begin the day with the Gospel; Disconnect invites you to end it. Both sessions include silence, reading, reflection and prayer. You can proceed at your own pace or follow the suggested moments of silence.",
+      "scope": "The app brings together eight Bible editions, one per language, and nine itineraries: eight liturgical traditions and an independent selection. Liturgical calendars cover 2027–2100 and may differ from local practice; they do not replace official books. If the Gospel is unavailable, you can choose the independent itinerary for that day without changing your preference.",
+      "repository": "Public repository: code and documentation",
+      "software": "Original code",
+      "content": "Meditations and other original content",
+      "reuse": "You may reuse these materials under their licences, to the extent the project has rights it can grant. Attribution: 365hoy Project.",
+      "third": "Bible editions and other third-party materials retain their own permissions and attribution; the project licences do not replace them. They grant no trademark rights or official endorsement. The software is provided without warranty.",
+      "notices": "Notices and terms of use",
+      "editions": "Bible editions and credits",
+      "sources": "Third-party sources and terms"
+    },
+    "zh": {
+      "projectTitle": "项目介绍",
+      "lit": "选择决定每日福音读经的基督教传统。",
+      "ind": "每天选读福音书，不依照礼仪日历。",
+      "civil": "只改变日期显示方式，不改变当天的福音读经。历法计算结果可能与当地实际日期不同。",
+      "review": "每种语言使用一个明确标注的圣经版本。默想与界面在人工智能协助下编写和检查，未经外部专家审核，可能存在错误。古典叙利亚语尤其需要注意：《别西大译本》并非耶稣所说的加利利阿拉姆语。默想时不使用人工智能。",
+      "aim": "365hoy 是一个独立的个人项目，希望通过简单的静默、阅读和祈祷空间，让不同语言和基督教传统的使用者将福音融入日常生活。项目由发起人构思和主导，借助人工智能完成。",
+      "structure": "“开启”邀请你以福音开始一天，“放下”邀请你以福音结束一天。两种默想都包含静默、阅读、反思和祈祷。你可以按自己的节奏继续，也可以遵循建议的静默时长。",
+      "scope": "应用包含八个圣经版本（每种语言一个）和九条路线：八个礼仪传统及独立选读。礼仪日历涵盖 2027–2100 年，可能与地方惯例不同，不能替代官方礼仪书。若当日福音不可用，可仅当天选择独立路线，不改变偏好。",
+      "repository": "公开代码库：代码与文档",
+      "software": "原创代码",
+      "content": "默想与其他原创内容",
+      "reuse": "在项目拥有可授权权利的范围内，可依照许可再利用这些材料。署名：365hoy Project。",
+      "third": "圣经版本及其他第三方材料保留各自许可与署名，项目许可不能替代它们。许可不授予商标权，也不代表官方认可。软件不作担保。",
+      "notices": "声明与使用条款",
+      "editions": "圣经版本与署名",
+      "sources": "第三方来源与条款"
+    },
+    "ar": {
+      "projectTitle": "عن المبادرة",
+      "lit": "اختر التقليد المسيحي الذي يحدد قراءة الإنجيل لكل يوم.",
+      "ind": "مختارات يومية من الأناجيل دون اتباع تقويم طقسي.",
+      "civil": "يغيّر طريقة عرض التاريخ فقط، لا إنجيل اليوم. قد تختلف التقاويم المحسوبة عن التواريخ المتبعة محليًا.",
+      "review": "تُستخدم طبعة محددة من الكتاب المقدس لكل لغة. أُعدّت التأملات والواجهة ورُوجعت بمساعدة الذكاء الاصطناعي دون مراجعة خارجية متخصصة، وقد تبقى أخطاء. وهذا مهم خصوصًا في السريانية الكلاسيكية: البشيطتا ليست الآرامية الجليلية التي تكلم بها يسوع. لا يُستخدم الذكاء الاصطناعي أثناء التأمل.",
+      "aim": "365hoy مبادرة شخصية مستقلة تسعى إلى تقريب الإنجيل من الحياة اليومية عبر لغات وتقاليد مسيحية مختلفة، في مساحة بسيطة للصمت والقراءة والصلاة. تصوّرها مؤسسها وأدارها بمساعدة الذكاء الاصطناعي.",
+      "structure": "يدعوك «تواصل» إلى بدء اليوم بالإنجيل و«استرح» إلى ختامه به. تتضمن الجلستان الصمت والقراءة والتأمل والصلاة. يمكنك المتابعة بحسب وتيرتك أو الالتزام بأوقات الصمت المقترحة.",
+      "scope": "يضم التطبيق ثماني طبعات كتابية، واحدة لكل لغة، وتسعة مسارات: ثمانية تقاليد طقسية ومختارات مستقلة. تغطي التقاويم الطقسية 2027–2100 وقد تختلف عن الممارسة المحلية، ولا تحل محل الكتب الرسمية. عند تعذر قراءة الإنجيل يمكنك اختيار المسار المستقل لذلك اليوم دون تغيير تفضيلاتك.",
+      "repository": "المستودع العام: الشيفرة والوثائق",
+      "software": "الشيفرة الأصلية",
+      "content": "التأملات والمحتوى الأصلي الآخر",
+      "reuse": "يمكنك إعادة استخدام هذه المواد وفق تراخيصها في حدود الحقوق التي يملك المشروع منحها. النسبة: 365hoy Project.",
+      "third": "تحتفظ طبعات الكتاب المقدس ومواد الجهات الأخرى بأذونها ونسبها الخاصة؛ لا تحل تراخيص المشروع محلها. لا تمنح حقوق العلامة التجارية ولا تعني اعتمادًا رسميًا. يُقدّم البرنامج دون ضمان.",
+      "notices": "الإشعارات وشروط الاستخدام",
+      "editions": "طبعات الكتاب المقدس ونسبها",
+      "sources": "مصادر الجهات الأخرى وشروطها"
+    },
+    "ru": {
+      "projectTitle": "О нашей инициативе",
+      "lit": "Выберите христианскую традицию, которая определяет Евангелие на каждый день.",
+      "ind": "Ежедневная подборка из Евангелий без привязки к литургическому календарю.",
+      "civil": "Меняет только способ отображения даты, а не Евангелие дня. Расчётные календари могут отличаться от местной практики.",
+      "review": "Для каждого языка используется указанное издание Библии. Размышления и интерфейс подготовлены и проверены с помощью ИИ, без внешней экспертной проверки. Возможны ошибки. Особенно это важно для классического сирийского: Пешитта — не галилейский арамейский язык Иисуса. Во время медитации ИИ не используется.",
+      "aim": "365hoy — независимая личная инициатива, призванная приблизить Евангелие к повседневной жизни людей разных языков и христианских традиций через простое пространство тишины, чтения и молитвы. Проект задуман и создан под руководством его инициатора с помощью ИИ.",
+      "structure": "«Соединись» предлагает начать день с Евангелия, «Отдохни» — завершить его. Обе сессии включают тишину, чтение, размышление и молитву. Можно продолжать в своём темпе или соблюдать предложенное время тишины.",
+      "scope": "В приложении восемь изданий Библии, по одному на язык, и девять маршрутов: восемь литургических традиций и независимая подборка. Литургические календари охватывают 2027–2100 годы, могут отличаться от местной практики и не заменяют официальные книги. Если Евангелие недоступно, можно выбрать независимый маршрут на этот день без изменения предпочтений.",
+      "repository": "Открытый репозиторий: код и документация",
+      "software": "Оригинальный код",
+      "content": "Размышления и другие оригинальные материалы",
+      "reuse": "Материалы можно использовать согласно их лицензиям в пределах прав, которыми проект вправе распоряжаться. Атрибуция: 365hoy Project.",
+      "third": "Издания Библии и другие сторонние материалы сохраняют свои разрешения и атрибуцию; лицензии проекта их не заменяют. Они не предоставляют прав на товарные знаки и не означают официального одобрения. ПО предоставляется без гарантий.",
+      "notices": "Уведомления и условия использования",
+      "editions": "Издания Библии и атрибуция",
+      "sources": "Сторонние источники и условия"
+    },
+    "he": {
+      "projectTitle": "על היוזמה",
+      "lit": "בחרו את המסורת הנוצרית הקובעת את קריאת הבשורה לכל יום.",
+      "ind": "מבחר יומי מן הבשורות, ללא תלות בלוח ליטורגי.",
+      "civil": "משנה רק את אופן הצגת התאריך, לא את קריאת הבשורה של היום. לוחות מחושבים עשויים להיות שונים מהמנהג המקומי.",
+      "review": "לכל שפה מהדורת מקרא מזוהה. ההגות והממשק הוכנו ונבדקו בסיוע בינה מלאכותית, ללא בדיקת מומחים חיצונית. ייתכנו טעויות. הדבר חשוב במיוחד בסורית קלאסית: הפשיטתא אינה הארמית הגלילית של ישוע. אין שימוש בבינה מלאכותית בזמן ההגות.",
+      "aim": "365hoy הוא מיזם אישי ועצמאי המבקש לקרב את הבשורה לחיי היום־יום בשפות ובמסורות נוצריות שונות, באמצעות מרחב פשוט של שקט, קריאה ותפילה. המיזם נהגה ונוהל בידי יוזמו בסיוע בינה מלאכותית.",
+      "structure": "״התחבר״ מזמין לפתוח את היום בבשורה, ו״נוח״ מזמין לסיים אותו בה. שני המפגשים כוללים שקט, קריאה, הגות ותפילה. אפשר להתקדם בקצב אישי או לפי זמני השקט המוצעים.",
+      "scope": "היישום כולל שמונה מהדורות מקרא, אחת לכל שפה, ותשעה מסלולים: שמונה מסורות ליטורגיות ומבחר עצמאי. הלוחות הליטורגיים כוללים את השנים 2027–2100, עשויים להיות שונים מהמנהג המקומי ואינם מחליפים ספרים רשמיים. כאשר הבשורה אינה זמינה אפשר לבחור במסלול העצמאי לאותו יום ללא שינוי ההעדפה.",
+      "repository": "מאגר ציבורי: קוד ותיעוד",
+      "software": "קוד מקורי",
+      "content": "הגות ותוכן מקורי נוסף",
+      "reuse": "אפשר לעשות שימוש חוזר בחומרים לפי רישיונותיהם, ככל שלמיזם זכויות שהוא רשאי להעניק. ייחוס: 365hoy Project.",
+      "third": "מהדורות המקרא וחומרי צד שלישי שומרים על הרשאותיהם וייחוסם; רישיונות המיזם אינם מחליפים אותם. הם אינם מעניקים זכויות בסימני מסחר או אישור רשמי. התוכנה מסופקת ללא אחריות.",
+      "notices": "הודעות ותנאי שימוש",
+      "editions": "מהדורות מקרא וייחוס",
+      "sources": "מקורות צד שלישי ותנאים"
+    },
+    "syc": {
+      "projectTitle": "ܥܠ ܥܒܕܐ ܗܢܐ",
+      "lit": "ܓܒܝ ܛܟܣܐ ܕܥܕܬܐ ܠܩܪܝܢܐ ܕܐܘܢܓܠܝܘܢ ܕܟܠܝܘܡ.",
+      "ind": "ܓܒܝܬܐ ܕܩܪ̈ܝܢܐ ܕܟܠܝܘܡ ܕܠܐ ܛܟܣܐ ܕܥܕܬܐ.",
+      "civil": "ܡܫܚܠܦ ܚܘܝܐ ܕܝܘܡܐ، ܠܐ ܩܪܝܢܐ ܕܐܘܢܓܠܝܘܢ. ܣܕܪ̈ܐ ܕܡܬܚܫܒܝܢ ܒܚܘܫܒܢܐ ܡܫܟܚܝܢ ܕܢܫܬܚܠܦܘܢ ܡܢ ܥܝܕ̈ܐ ܐܬܪ̈ܢܝܐ.",
+      "review": "ܠܟܠ ܠܫܢܐ ܐܝܬ ܚܕ ܢܘܣܚܐ ܝܕܝܥܐ ܕܟܬܒ̈ܐ ܩܕܝ̈ܫܐ. ܡܠ̈ܐ ܕܗܪ̈ܓܐ ܘܕܦܐܬ̈ܐ ܐܬܛܝܒ ܘܐܬܒܩܝ ܒܥܘܕܪܢܐ ܕܡܕܥܐ ܐܘܡܢܝܐ، ܘܠܐ ܐܬܒܩܝ ܒܝܕ ܝܕܘ̈ܥܐ ܡܢ ܠܒܪ. ܡܫܟܚܐ ܕܢܫܬܚܪ̈ܢ ܒܗܝܢ ܦܘ̈ܕܐ، ܝܬܝܪܐܝܬ ܒܣܘܪܝܝܐ ܣܦܪܝܐ. ܠܫܢܐ ܕܦܫܝܛܬܐ ܠܐ ܗܘܐ ܠܫܢܐ ܐܪܡܝܐ ܓܠܝܠܝܐ ܕܡܠܠ ܒܗ ܝܫܘܥ. ܒܥܕܢܐ ܕܗܪܓܐ ܠܐ ܡܬܚܫܚܝܢ ܒܡܕܥܐ ܐܘܡܢܝܐ.",
+      "aim": "ܥܒܕܐ ܗܢܐ ܕܫܡܗ 365hoy ܫܘܪܝܐ ܗܘ ܝܚܝܕܝܐ ܕܩܐܡ ܒܩܢܘܡܗ. ܨܒܐ ܕܢܩܪܒ ܐܘܢܓܠܝܘܢ ܠܚܝ̈ܐ ܕܟܠܝܘܡ ܒܝܕ ܫܠܝܘܬܐ ܘܩܪܝܢܐ ܘܨܠܘܬܐ، ܠܒܢܝ̈ܢܫܐ ܕܠܫܢ̈ܐ ܡܫܚܠܦ̈ܐ ܘܕܡܫܠܡܢ̈ܘܬܐ ܡܫܝܚܝ̈ܬܐ ܡܫܚܠܦ̈ܬܐ. ܡܢ ܕܫܪܝ ܒܗ ܗܘ ܚܫܒܗ ܘܕܒܪܗ ܒܥܘܕܪܢܐ ܕܡܕܥܐ ܐܘܡܢܝܐ.",
+      "structure": "ܒܨܦܪܐ ܫܪܝ ܝܘܡܟ ܥܡ ܐܘܢܓܠܝܘܢ، ܘܒܪܡܫܐ ܫܠܡ ܝܘܡܟ ܩܕܡ ܐܠܗܐ. ܒܬܪ̈ܝܗܘܢ ܥܕ̈ܢܐ ܐܝܬ ܫܠܝܘܬܐ ܘܩܪܝܢܐ ܘܗܪܓܐ ܘܨܠܘܬܐ. ܡܫܟܚ ܐܢܬ ܕܬܥܒܪ ܐܡܬܝ ܕܨܒܐ ܐܢܬ، ܐܘ ܕܬܩܘܐ ܒܫܠܝܘܬܐ ܐܝܟ ܙܒܢ̈ܐ ܕܣܝܡܝܢ ܠܟ.",
+      "scope": "ܐܝܬ ܗܪܟܐ ܬܡܢܝܐ ܢܘܣܚ̈ܐ ܕܟܬܒ̈ܐ ܩܕܝ̈ܫܐ، ܚܕ ܠܟܠ ܠܫܢܐ، ܘܬܫܥ ܐܘܪ̈ܚܬܐ ܕܩܪܝܢܐ. ܬܡܢܐ ܡܢܗܝܢ ܐܙܠ̈ܢ ܒܬܪ ܛܟܣ̈ܐ ܕܥܕ̈ܬܐ، ܘܚܕܐ ܓܒܝܬܐ ܗܝ ܕܩܪ̈ܝܢܐ ܕܠܐ ܬܠܝܐ ܒܛܟܣܐ ܕܥܕܬܐ. ܣܕܪ̈ܐ ܥܕܬܢ̈ܝܐ ܡܢ ܫܢܬ 2027 ܥܕܡܐ ܠܫܢܬ 2100 ܡܫܟܚܝܢ ܕܢܫܬܚܠܦܘܢ ܡܢ ܥܝܕ̈ܐ ܕܐܬܪܐ، ܘܠܐ ܩܝܡܝܢ ܚܠܦ ܟܬܒ̈ܐ ܕܥܕܬܐ. ܐܢ ܠܝܬ ܩܪܝܢܐ ܕܐܘܢܓܠܝܘܢ، ܡܫܟܚ ܐܢܬ ܕܬܓܒܐ ܠܝܘܡܐ ܗܢܐ ܒܠܚܘܕ ܐܘܪܚܐ ܕܠܐ ܬܠܝܐ ܒܛܟܣܐ ܕܥܕܬܐ، ܕܠܐ ܬܫܚܠܦ ܓܒܝܬܟ.",
+      "repository": "ܒܝܬ ܓܙܐ ܓܠܝܐ ܕܟܬܒܐ ܕܬܘܟܢܝܬܐ ܘܕܦܘܫܩܗ",
+      "software": "ܟܬܒܐ ܩܕܡܝܐ ܕܬܘܟܢܝܬܐ",
+      "content": "ܗܪ̈ܓܐ ܘܟܬܝ̈ܒܬܐ ܐܚܪ̈ܢܝܬܐ ܕܐܬܚܒܪ ܠܥܒܕܐ ܗܢܐ",
+      "reuse": "ܡܫܟܚ ܐܢܬ ܕܬܬܚܫܚ ܬܘܒ ܒܗܠܝܢ ܐܝܟ ܦܣ̈ܣܐ ܗܠܝܢ، ܒܙܕܩ̈ܐ ܕܡܫܟܚ ܥܒܕܐ ܗܢܐ ܕܢܬܠ. ܐܕܟܪ ܫܡܐ ܕـ 365hoy Project.",
+      "third": "ܠܢܘܣܚ̈ܐ ܕܟܬܒ̈ܐ ܩܕܝ̈ܫܐ ܘܠܥܒ̈ܕܐ ܕܐܚܪ̈ܢܐ ܐܝܬ ܦܣ̈ܣܐ ܕܝܠܗܘܢ. ܐܕܟܪ ܡܒܘܥ̈ܝܗܘܢ. ܠܐ ܡܬܝܗܒ ܙܕܩܐ ܒܪ̈ܘܫܡܐ ܕܬܓܘܪܬܐ ܐܦܠܐ ܫܘܪܪܐ ܪܫܡܝܐ. ܬܘܟܢܝܬܐ ܡܬܝܗܒܐ ܕܠܐ ܥܪܒܘܬܐ.",
+      "notices": "ܡܘܕܥܢܘ̈ܬܐ ܘܬܢܘ̈ܝ ܚܫܚܬܐ",
+      "editions": "ܢܘܣܚ̈ܐ ܕܟܬܒ̈ܐ ܩܕܝ̈ܫܐ ܘܡܒܘܥ̈ܝܗܘܢ",
+      "sources": "ܡܒܘܥ̈ܐ ܕܐܚܪ̈ܢܐ ܘܬܢܘ̈ܝܗܘܢ"
+    },
+    "cop": {
+      "projectTitle": "Ⲉⲑⲃⲉ 365hoy",
+      "lit": "Ⲥⲱⲧⲡ ⲛ̀ϯⲡⲁⲣⲁⲇⲟⲥⲓⲥ ⲉⲧⲉⲕⲟⲩⲁϣⲥ ⲉⲱϣ ⲙ̀ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̀ⲉϩⲟⲟⲩ ⲛⲓⲃⲉⲛ.",
+      "ind": "Ⲡⲓⲥⲱⲧⲡ ⲉⲃⲟⲗ ϧⲉⲛ ⲛⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙ̀ⲙⲏⲛⲓ ⲭⲱⲣⲓⲥ ⲙⲟϣⲓ ⲛ̀ⲥⲁ ⲛⲓⲉϩⲟⲟⲩ ⲛ̀ⲧⲉ ϯⲗⲓⲧⲟⲩⲣⲅⲓⲁ.",
+      "civil": "Ⲫⲁⲓ ϥϣⲓⲃϯ ⲙ̀ⲡⲓϫⲓⲛⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲙ̀ⲡⲓⲉϩⲟⲟⲩ· ϥϣⲓⲃϯ ⲁⲛ ⲙ̀ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲙ̀ⲡⲓⲉϩⲟⲟⲩ. Ⲛⲓⲉϩⲟⲟⲩ ⲉⲧⲟⲩⲉⲡ ⲙ̀ⲙⲱⲟⲩ ⲥⲉϣϫⲉⲙϫⲟⲙ ⲉⲣϣⲱⲙ ⲉϩⲣⲉⲛ ⲛⲓⲉϩⲟⲟⲩ ⲉⲧⲟⲩⲉⲣ ⲙ̀ⲙⲱⲟⲩ ϧⲉⲛ ⲡⲓⲙⲁ.",
+      "review": "Ⲁⲥⲡⲓ ⲛⲓⲃⲉⲛ ⲉⲣⲭⲣⲓⲁ ⲛ̀ⲟⲩϫⲱⲙ ⲛ̀ⲧⲉ ⲛⲓⲅⲣⲁⲫⲏ ⲉⲧⲟⲩⲧⲁⲙⲟ ⲙ̀ⲙⲟϥ. Ⲁⲩⲥⲉⲃⲧⲉ ⲛ̀ⲛⲓⲙⲉⲩⲓ ⲛⲉⲙ ⲡⲉⲧⲟⲩⲛⲁⲩ ⲉⲣⲟϥ ⲟⲩⲟϩ ⲁⲩⲉⲝⲉⲧⲁⲍⲉ ⲙ̀ⲙⲱⲟⲩ ϧⲉⲛ ϯⲃⲟⲏⲑⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲛⲟⲩⲥ ⲉⲧⲟⲩⲧⲁⲙⲓⲟ ⲙ̀ⲙⲟϥ (AI), ⲭⲱⲣⲓⲥ ϯⲉⲝⲉⲧⲁⲥⲓⲥ ϩⲓⲧⲉⲛ ϩⲁⲛⲥⲟⲫⲟⲥ ⲛ̀ⲥⲁⲃⲟⲗ. Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲉⲣⲉ ϩⲁⲛⲡⲗⲁⲛⲏ ϣⲱⲡⲓ. Ⲫⲁⲓ ϥⲟⲓ ⲛ̀ⲛⲓϣϯ ⲉϩⲟⲩⲟ ϧⲉⲛ ϯⲙⲉⲧⲥⲩⲣⲓⲁ ⲛ̀ⲁⲣⲭⲁⲓⲟⲛ· ϯⲠⲉϣⲓⲧⲧⲁ ⲛ̀ⲑⲟⲥ ⲁⲛ ⲡⲉ ϯⲙⲉⲧⲁⲣⲁⲙⲉⲁ ⲛ̀ⲧⲉ ⲧⲓⲅⲁⲗⲓⲗⲉⲁ ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ. Ⲥⲉⲉⲣⲭⲣⲓⲁ ⲁⲛ ⲛ̀ⲡⲓⲛⲟⲩⲥ ⲉⲧⲟⲩⲧⲁⲙⲓⲟ ⲙ̀ⲙⲟϥ ⲉⲩⲉⲣⲡⲓⲙⲉⲩⲓ.",
+      "aim": "365hoy ⲟⲩⲉⲣⲅⲟⲛ ⲛ̀ⲧⲉ ⲟⲩⲣⲱⲙⲓ ⲙ̀ⲙⲁⲩⲁⲧϥ ⲡⲉ· ⲡⲉϥⲥⲕⲟⲡⲟⲥ ⲡⲉ ⲉⲓⲛⲓ ⲙ̀ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉϧⲟⲩⲛ ⲉⲡⲓⲃⲓⲟⲥ ⲙ̀ⲙⲏⲛⲓ ϧⲉⲛ ϩⲁⲛⲁⲥⲡⲓ ⲛⲉⲙ ϩⲁⲛⲡⲁⲣⲁⲇⲟⲥⲓⲥ ⲛ̀ⲭⲣⲓⲥⲧⲓⲁⲛⲟⲥ, ϧⲉⲛ ⲟⲩⲙⲁ ⲉϥⲟⲓ ⲛ̀ϩⲁⲡⲗⲟⲩⲥ ⲉⲭⲁⲣⲱⲕ, ⲉⲱϣ ⲟⲩⲟϩ ⲉⲉⲣⲡ̀ⲣⲟⲥⲉⲩⲭⲉⲥⲑⲉ. Ⲡⲉϥⲣⲉϥⲥⲉⲛϯ ⲁϥⲙⲉⲩⲓ ⲉⲣⲟϥ ⲟⲩⲟϩ ⲁϥⲉⲣϩⲉⲅⲉⲙⲱⲛ ⲉⲣⲟϥ ϧⲉⲛ ϯⲃⲟⲏⲑⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲛⲟⲩⲥ ⲉⲧⲟⲩⲧⲁⲙⲓⲟ ⲙ̀ⲙⲟϥ (AI).",
+      "structure": "Ⲡⲓϫⲓⲛⲉⲣϩⲏⲧⲥ ⲫ̀ⲣⲱϯ ϥⲙⲟⲩϯ ⲉⲣⲟⲕ ⲉⲉⲣϩⲏⲧⲥ ⲙ̀ⲡⲉⲕⲉϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ· ⲡⲓϫⲓⲛϫⲱⲕ ϥⲙⲟⲩϯ ⲉⲣⲟⲕ ⲉϫⲱⲕ ⲙ̀ⲙⲟϥ. Ⲡⲓⲥⲛⲁⲩ ⲟⲩⲟⲛ ⲛ̀ϧⲏⲧⲟⲩ ⲛ̀ϫⲉ ⲡⲓⲭⲁⲣⲱⲕ, ⲡⲓⲱϣ, ⲡⲓⲙⲉⲩⲓ ⲛⲉⲙ ϯⲡ̀ⲣⲟⲥⲉⲩⲭⲏ. Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲙ̀ⲙⲟⲕ ⲉⲙⲟϣⲓ ⲕⲁⲧⲁ ⲡⲉⲕⲥⲏⲟⲩ ⲓⲉ ⲉⲙⲟϣⲓ ⲛ̀ⲥⲁ ⲛⲓⲥⲏⲟⲩ ⲛ̀ⲧⲉ ⲡⲓⲭⲁⲣⲱⲕ ⲉⲧⲟⲩϯ ⲙ̀ⲙⲱⲟⲩ.",
+      "scope": "Ⲡⲁⲓⲉⲣⲅⲟⲛ ϥⲑⲱⲟⲩϯ ⲛ̀ϣ̀ⲙⲏⲛ ⲛ̀ϫⲱⲙ ⲛ̀ⲧⲉ ⲛⲓⲅⲣⲁⲫⲏ, ⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲁⲥⲡⲓ, ⲛⲉⲙ ⲯⲓϯ ⲙ̀ⲙⲱⲓⲧ· ϣ̀ⲙⲏⲛ ⲙ̀ⲡⲁⲣⲁⲇⲟⲥⲓⲥ ⲛ̀ϯⲗⲓⲧⲟⲩⲣⲅⲓⲁ ⲛⲉⲙ ⲟⲩⲥⲱⲧⲡ ⲙ̀ⲙⲁⲩⲁⲧϥ. Ⲛⲓⲉϩⲟⲟⲩ ⲛ̀ϯⲗⲓⲧⲟⲩⲣⲅⲓⲁ ⲥⲉϧⲉⲛ ⲛⲓⲣⲟⲙⲡⲓ 2027–2100· ⲥⲉϣϫⲉⲙϫⲟⲙ ⲉⲣϣⲱⲙ ⲉϩⲣⲉⲛ ⲛⲓⲥⲩⲛⲏⲑⲓⲁ ⲙ̀ⲡⲓⲙⲁ· ⲥⲉϣⲱⲡⲓ ⲁⲛ ϧⲉⲛ ⲡⲓⲙⲁ ⲛ̀ⲛⲓϫⲱⲙ ⲛ̀ϯⲉⲕⲕⲗⲏⲥⲓⲁ. Ⲉϣⲱⲡ ⲉⲧⲉ ⲙ̀ⲙⲟⲛ ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ, ⲟⲩⲟⲛ ϣϫⲟⲙ ⲙ̀ⲙⲟⲕ ⲉⲥⲉⲧⲡ ⲙ̀ⲡⲓⲥⲱⲧⲡ ⲙ̀ⲙⲁⲩⲁⲧϥ ⲙ̀ⲙⲉⲣⲓⲧ ⲙ̀ⲙⲁⲩ ⲙ̀ⲡⲓⲉϩⲟⲟⲩ ϣⲧⲉⲙϣⲓⲃϯ ⲙ̀ⲡⲉⲕⲥⲱⲧⲡ.",
+      "repository": "Ⲡⲓⲙⲁ ⲉⲧⲟⲩⲱⲛ ⲛ̀ⲛⲓⲥϧⲁⲓ ⲛ̀ⲧⲉ ⲡⲓⲉⲣⲅⲟⲛ ⲛⲉⲙ ⲛⲓϫⲱⲙ",
+      "software": "Ⲛⲓⲥϧⲁⲓ ⲛ̀ⲧⲉ ⲡⲁⲓⲉⲣⲅⲟⲛ ⲉⲧⲁⲩⲥϧⲁⲓ ⲛ̀ϣⲟⲣⲡ",
+      "content": "Ⲛⲓⲙⲉⲩⲓ ⲛⲉⲙ ⲛⲓⲕⲉⲥϧⲁⲓ ⲛ̀ⲧⲉ ⲡⲓⲉⲣⲅⲟⲛ",
+      "reuse": "Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲉⲣⲟⲕ ⲉⲉⲣⲭⲣⲓⲁ ⲙ̀ⲡⲁⲓⲥⲕⲉⲩⲟⲥ ⲟⲛ ⲕⲁⲧⲁ ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲉⲧϣϫⲟⲙ ⲙ̀ⲡⲓⲉⲣⲅⲟⲛ ⲉϯ ⲙ̀ⲙⲱⲟⲩ. Ⲥϧⲁⲓ ⲙ̀ⲡⲓⲣⲁⲛ· 365hoy Project.",
+      "third": "Ⲛⲓϫⲱⲙ ⲛ̀ⲧⲉ ⲛⲓⲅⲣⲁⲫⲏ ⲛⲉⲙ ⲛⲓⲕⲉⲥϧⲁⲓ ⲛ̀ⲛⲓⲕⲉⲣⲱⲙⲓ ⲥⲉⲁⲣⲉϩ ⲉ̀ⲛⲟⲩⲉⲝⲟⲩⲥⲓⲁ ⲛⲉⲙ ⲛⲟⲩⲣⲁⲛ. Ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲉⲣⲅⲟⲛ ⲥⲉϣⲱⲡⲓ ⲁⲛ ϧⲉⲛ ⲡⲟⲩⲙⲁ· ⲥⲉϯ ⲁⲛ ⲛ̀ⲉⲝⲟⲩⲥⲓⲁ ⲉϫⲉⲛ ⲛⲓⲥⲏⲙⲓⲟⲛ ⲛ̀ⲉⲙⲡⲟⲣⲓⲟⲛ ⲟⲩⲇⲉ ⲟⲩⲟⲙⲟⲗⲟⲅⲓⲁ ⲛ̀ⲧⲉ ⲟⲩⲁⲣⲭⲏ. Ⲡⲓⲉⲣⲅⲟⲛ ⲉⲧⲟⲩϯ ⲙ̀ⲙⲟϥ ⲭⲱⲣⲓⲥ ⲟⲩⲁⲛⲁⲇⲓⲁⲧⲁⲝⲓⲥ.",
+      "notices": "Ⲛⲓⲥⲉⲃⲉ ⲛⲉⲙ ⲛⲓⲱⲣⲟⲥ ⲛ̀ⲧⲉ ⲡⲓϫⲓⲛⲉⲣⲭⲣⲓⲁ",
+      "editions": "Ⲛⲓϫⲱⲙ ⲛ̀ⲧⲉ ⲛⲓⲅⲣⲁⲫⲏ",
+      "sources": "Ⲛⲓⲡⲏⲅⲏ ⲛ̀ⲛⲓⲕⲉⲣⲱⲙⲓ ⲛⲉⲙ ⲛⲟⲩⲱⲣⲟⲥ"
+    }
+  },
+  "LICENSE_COPY": {
+    "es": {
+      "mit": "Puedes usar, copiar, modificar y distribuir el código, incluso con fines comerciales, conservando el aviso de copyright y la licencia. Se ofrece sin garantía.",
+      "cc": "Puedes compartir y adaptar estos contenidos, incluso con fines comerciales, dando crédito a 365hoy Project, enlazando la licencia e indicando los cambios.",
+      "combined": "Avisos, fuentes y condiciones de uso",
+      "limits": "Consulta las atribuciones, permisos de terceros y límites de uso. Las licencias del proyecto no sustituyen las de terceros ni conceden derechos de marca o respaldo oficial.",
+      "txt": "texto en inglés (.txt)",
+      "pdEditor": "Dominio público declarado por el editor",
+      "pdDistributor": "Dominio público declarado por el distribuidor",
+      "pdModule": "Dominio público declarado en el módulo",
+      "scope": "Estas licencias solo abarcan los derechos que el proyecto puede conceder.",
+      "sourceRights": "Procedencia y derechos (inglés, .txt)"
+    },
+    "en": {
+      "mit": "You may use, copy, modify and distribute the code, including commercially, keeping the copyright and licence notices. It is provided without warranty.",
+      "cc": "You may share and adapt this content, including commercially, by crediting 365hoy Project, linking the licence and indicating changes.",
+      "combined": "Notices, sources and terms of use",
+      "limits": "See attribution, third-party permissions and limitations. The project licences do not replace third-party licences or grant trademark rights or official endorsement.",
+      "txt": "English text (.txt)",
+      "pdEditor": "Public domain declared by the publisher",
+      "pdDistributor": "Public domain declared by the distributor",
+      "pdModule": "Public domain declared in the module",
+      "scope": "These licences cover only rights the project can grant.",
+      "sourceRights": "Source and rights (.txt)"
+    },
+    "zh": {
+      "mit": "可使用、复制、修改和分发代码，包括商业用途，但须保留版权和许可声明。软件不作担保。",
+      "cc": "可分享和改编内容，包括商业用途，但须注明 365hoy Project、链接许可并说明修改。",
+      "combined": "声明、来源与使用条款",
+      "limits": "查阅署名、第三方许可及使用限制。项目许可不取代第三方许可，也不授予商标权或代表官方认可。",
+      "txt": "英文文本 (.txt)",
+      "pdEditor": "出版者声明为公有领域",
+      "pdDistributor": "分发者声明为公有领域",
+      "pdModule": "模块声明为公有领域",
+      "scope": "这些许可仅适用于项目有权授予的权利。",
+      "sourceRights": "来源与权利（英文 .txt）"
+    },
+    "ar": {
+      "mit": "يمكنك استخدام الشيفرة ونسخها وتعديلها وتوزيعها، حتى لأغراض تجارية، مع الإبقاء على إشعاري حقوق النشر والترخيص. تُقدّم دون ضمان.",
+      "cc": "يمكنك مشاركة هذا المحتوى وتعديله، حتى لأغراض تجارية، مع نسبه إلى 365hoy Project وإرفاق رابط الترخيص وبيان التغييرات.",
+      "combined": "الإشعارات والمصادر وشروط الاستخدام",
+      "limits": "اطّلع على النسب وأذون الجهات الأخرى وحدود الاستخدام. لا تحل تراخيص المشروع محل تراخيص الغير ولا تمنح حقوق العلامات التجارية أو اعتمادًا رسميًا.",
+      "txt": "النص بالإنجليزية (.txt)",
+      "pdEditor": "الملك العام بحسب تصريح الناشر",
+      "pdDistributor": "الملك العام بحسب تصريح الموزع",
+      "pdModule": "الملك العام بحسب تصريح الوحدة",
+      "scope": "تقتصر هذه التراخيص على الحقوق التي يملك المشروع منحها.",
+      "sourceRights": "المصدر والحقوق (بالإنجليزية، .txt)"
+    },
+    "ru": {
+      "mit": "Код можно использовать, копировать, изменять и распространять, в том числе в коммерческих целях, сохраняя уведомления об авторских правах и лицензии. Гарантии не предоставляются.",
+      "cc": "Материалы можно распространять и изменять, в том числе в коммерческих целях, указав 365hoy Project, ссылку на лицензию и внесённые изменения.",
+      "combined": "Уведомления, источники и условия использования",
+      "limits": "Здесь указаны авторство, разрешения третьих лиц и ограничения. Лицензии проекта не заменяют сторонние лицензии, не предоставляют права на товарные знаки и не означают официального одобрения.",
+      "txt": "текст на английском (.txt)",
+      "pdEditor": "Общественное достояние по заявлению издателя",
+      "pdDistributor": "Общественное достояние по заявлению распространителя",
+      "pdModule": "Общественное достояние по заявлению в модуле",
+      "scope": "Эти лицензии охватывают только права, которые проект может предоставить.",
+      "sourceRights": "Источник и права (англ., .txt)"
+    },
+    "he": {
+      "mit": "מותר להשתמש בקוד, להעתיק, לשנות ולהפיץ אותו, גם למטרות מסחריות, תוך שמירה על הודעות זכויות היוצרים והרישיון. הוא ניתן ללא אחריות.",
+      "cc": "מותר לשתף ולעבד את התוכן, גם למטרות מסחריות, תוך מתן קרדיט ל־365hoy Project, קישור לרישיון וציון השינויים.",
+      "combined": "הודעות, מקורות ותנאי שימוש",
+      "limits": "כאן מפורטים הייחוס, ההרשאות של צדדים שלישיים ומגבלות השימוש. רישיונות הפרויקט אינם מחליפים רישיונות של צדדים שלישיים ואינם מעניקים זכויות בסימני מסחר או אישור רשמי.",
+      "txt": "טקסט באנגלית (.txt)",
+      "pdEditor": "נחלת הכלל לפי הצהרת המוציא לאור",
+      "pdDistributor": "נחלת הכלל לפי הצהרת המפיץ",
+      "pdModule": "נחלת הכלל לפי הצהרת המודול",
+      "scope": "רישיונות אלה חלים רק על זכויות שהפרויקט רשאי להעניק.",
+      "sourceRights": "מקור וזכויות (באנגלית, .txt)"
+    },
+    "syc": {
+      "mit": "ܡܫܟܚ ܐܢܬ ܕܬܬܚܫܚ ܒܟܬܒܐ ܕܬܘܟܢܝܬܐ ܘܕܬܥܬܩܝܘܗܝ ܘܕܬܫܚܠܦܝܘܗܝ ܘܕܬܦܪܣܝܘܗܝ، ܐܦ ܠܬܓܘܪܬܐ، ܟܕ ܢܛܪ ܐܢܬ ܡܘܕܥܢܘ̈ܬܐ ܕܙܕܩ̈ܐ ܕܟܬܘܒܐ ܘܕܦܣܣܐ. ܡܬܝܗܒ ܕܠܐ ܥܪܒܘܬܐ.",
+      "cc": "ܡܫܟܚ ܐܢܬ ܕܬܦܪܘܣ ܘܕܬܫܚܠܦ ܟܬܝ̈ܒܬܐ ܗܠܝܢ، ܐܦ ܠܬܓܘܪܬܐ. ܐܕܟܪ ܫܡܐ ܕـ 365hoy Project، ܣܝܡ ܐܣܘܪܐ ܠܦܣܣܐ ܘܚܘܐ ܡܕܡ ܕܫܚܠܦܬ.",
+      "combined": "ܡܘܕܥܢܘ̈ܬܐ ܘܡܒܘܥ̈ܐ ܘܬܢܘ̈ܝ ܚܫܚܬܐ ܒܠܫܢܐ ܐܢܓܠܝܫܐ",
+      "limits": "ܚܙܝ ܡܒܘܥ̈ܐ ܘܦܣ̈ܣܐ ܕܐܚܪ̈ܢܐ ܘܬܚܘ̈ܡܝܗܘܢ. ܦܣ̈ܣܐ ܕܥܒܕܐ ܗܢܐ ܠܐ ܩܝܡܝܢ ܚܠܦ ܦܣ̈ܣܐ ܕܐܚܪ̈ܢܐ ܘܠܐ ܝܗܒܝܢ ܙܕܩܐ ܒܪ̈ܘܫܡܐ ܕܬܓܘܪܬܐ ܐܦܠܐ ܫܘܪܪܐ ܪܫܡܝܐ.",
+      "txt": "ܟܬܒܐ ܒܠܫܢܐ ܐܢܓܠܝܫܐ (.txt)",
+      "pdEditor": "ܐܝܟ ܕܐܘܕܥ ܡܦܩܢܐ ܕܟܬܒܐ، ܩܢܝܢܐ ܗܘ ܓܘܢܝܐ",
+      "pdDistributor": "ܐܝܟ ܕܐܘܕܥ ܡܦܠܓܢܐ، ܩܢܝܢܐ ܗܘ ܓܘܢܝܐ",
+      "pdModule": "ܩܢܝܢܐ ܓܘܢܝܐ ܐܝܟ ܕܟܬܝܒ ܒܡܢܬܐ ܕܬܘܟܢܝܬܐ",
+      "scope": "ܦܣ̈ܣܐ ܗܠܝܢ ܚܒܫܝܢ ܒܠܚܘܕ ܙܕܩ̈ܐ ܕܡܫܟܚ ܥܒܕܐ ܗܢܐ ܕܢܬܠ.",
+      "sourceRights": "ܡܒܘܥܐ ܘܙܕܩ̈ܐ (ܐܢܓܠܝܫܐ، .txt)"
+    },
+    "cop": {
+      "mit": "Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲉⲣⲟⲕ ⲉⲉⲣⲭⲣⲓⲁ ⲛ̀ⲛⲓⲥϧⲁⲓ, ⲉⲥϧⲁⲓ ⲟⲛ ⲙ̀ⲙⲱⲟⲩ, ⲉϣⲓⲃϯ ⲙ̀ⲙⲱⲟⲩ ⲛⲉⲙ ⲉϯ ⲙ̀ⲙⲱⲟⲩ ⲛ̀ϩⲁⲛⲕⲉⲣⲱⲙⲓ ⲓⲉ ⲉϥⲓ ⲛ̀ϩⲟⲙⲛⲧ, ⲉⲣⲉⲕⲁⲣⲉϩ ⲉ̀ⲛⲓⲥϧⲁⲓ ⲛ̀ⲧⲉ ϯⲉⲝⲟⲩⲥⲓⲁ ⲛⲉⲙ ⲡⲓⲣⲁⲛ ⲙ̀ⲡⲓⲣⲉϥⲥϧⲁⲓ. Ⲥⲉϯ ⲙ̀ⲙⲱⲟⲩ ⲭⲱⲣⲓⲥ ⲟⲩⲁⲛⲁⲇⲓⲁⲧⲁⲝⲓⲥ.",
+      "cc": "Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲙ̀ⲙⲟⲕ ⲉϯ ⲛ̀ⲛⲁⲓⲥϧⲁⲓ ⲛ̀ϩⲁⲛⲕⲉⲣⲱⲙⲓ ⲛⲉⲙ ⲉϣⲓⲃϯ ⲙ̀ⲙⲱⲟⲩ, ⲓⲉ ⲉϥⲓ ⲛ̀ϩⲟⲙⲛⲧ, ⲉⲣⲉⲕⲥϧⲁⲓ ⲙ̀ⲡⲓⲣⲁⲛ 365hoy Project, ⲉⲣⲉⲕⲧⲁⲙⲟ ⲉ̀ⲡⲓⲙⲁ ⲛ̀ϯⲉⲝⲟⲩⲥⲓⲁ ⲟⲩⲟϩ ⲉⲣⲉⲕⲧⲁⲙⲟ ⲉ̀ⲛⲏ ⲉⲧⲁⲕϣⲓⲃϯ ⲙ̀ⲙⲱⲟⲩ.",
+      "combined": "Ⲛⲓⲥⲉⲃⲉ, ⲛⲓⲡⲏⲅⲏ ⲛⲉⲙ ⲛⲓⲱⲣⲟⲥ ⲛ̀ⲧⲉ ⲡⲓϫⲓⲛⲉⲣⲭⲣⲓⲁ",
+      "limits": "Ⲁⲛⲁⲩ ⲉ̀ⲛⲓⲣⲁⲛ ⲛ̀ⲛⲓⲣⲉϥⲥϧⲁⲓ, ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲛ̀ⲛⲓⲕⲉⲣⲱⲙⲓ ⲛⲉⲙ ⲛⲓϩⲟⲣⲟⲥ. Ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲉⲣⲅⲟⲛ ⲥⲉϣⲱⲡⲓ ⲁⲛ ϧⲉⲛ ⲡⲓⲙⲁ ⲛ̀ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲛ̀ⲛⲓⲕⲉⲣⲱⲙⲓ, ⲥⲉϯ ⲁⲛ ⲛ̀ⲉⲝⲟⲩⲥⲓⲁ ⲉϫⲉⲛ ⲛⲓⲥⲏⲙⲓⲟⲛ ⲛ̀ⲉⲙⲡⲟⲣⲓⲟⲛ ⲟⲩⲇⲉ ⲟⲩⲟⲙⲟⲗⲟⲅⲓⲁ ⲛ̀ⲧⲉ ⲟⲩⲁⲣⲭⲏ.",
+      "txt": "Ⲡⲓⲥϧⲁⲓ ⲙ̀ⲙⲉⲧⲁⲅⲅⲗⲓⲁ (.txt)",
+      "pdEditor": "Ⲡⲓⲕⲟⲓⲛⲟⲛ· ⲁϥⲧⲁⲙⲟ ⲛ̀ϫⲉ ⲡⲓⲣⲉϥϯ ⲙ̀ⲡⲓϫⲱⲙ",
+      "pdDistributor": "Ⲡⲓⲕⲟⲓⲛⲟⲛ· ⲁϥⲧⲁⲙⲟ ⲛ̀ϫⲉ ⲡⲓⲣⲉϥⲫⲓϣⲓ",
+      "pdModule": "Ⲡⲓⲕⲟⲓⲛⲟⲛ· ⲟⲩⲥϧⲏⲟⲩⲧ ϧⲉⲛ ⲡⲓⲙⲉⲣⲟⲥ ⲛ̀ⲛⲓⲥϧⲁⲓ",
+      "scope": "Ⲛⲁⲓⲉⲝⲟⲩⲥⲓⲁ ⲥⲉⲙⲟⲩⲛ ⲉϫⲉⲛ ⲛⲏ ⲉⲧϣϫⲟⲙ ⲙ̀ⲡⲓⲉⲣⲅⲟⲛ ⲉϯ ⲙ̀ⲙⲱⲟⲩ ⲙ̀ⲙⲁⲩⲁⲧⲟⲩ.",
+      "sourceRights": "Ϯⲡⲏⲅⲏ ⲛⲉⲙ ⲛⲓⲉⲝⲟⲩⲥⲓⲁ (.txt)"
+    }
+  },
+  "INTEGRATION": {
+    "es": {
+      "choose": "Elige un itinerario",
+      "copyright": "Avisos de edición",
+      "details": "Referencia y edición",
+      "gap": "Discontinuidad editorial, no texto bíblico.",
+      "ind": "Selección editorial, no leccionario eclesiástico.",
+      "notice": "Aviso: alcance textual especial; consulta los detalles antes de leer.",
+      "omitted": "Posiciones ausentes de la edición",
+      "physical": "Posiciones físicas presentadas",
+      "tracks": [
+        "Romana posconciliar",
+        "Copta",
+        "Anglicana Episcopal · BCP 1979",
+        "Bizantina eslava · juliano",
+        "Bizantina griega",
+        "Maronita · Bkerké 2004",
+        "Siro-malabar",
+        "Luterana histórica · CSB 1917",
+        "Selección 365hoy"
+      ]
+    },
+    "en": {
+      "choose": "Choose an itinerary",
+      "copyright": "Edition notices",
+      "details": "Reference and edition",
+      "gap": "Editorial gap, not Scripture.",
+      "ind": "Editorial selection, not an ecclesiastical lectionary.",
+      "notice": "Special textual scope; review the details before reading.",
+      "omitted": "Positions absent from the edition",
+      "physical": "Presented physical positions",
+      "tracks": [
+        "Postconciliar Roman",
+        "Coptic",
+        "Episcopal Anglican · BCP 1979",
+        "Slavic Byzantine · Julian",
+        "Greek Byzantine",
+        "Maronite · Bkerké 2004",
+        "Syro-Malabar",
+        "Historical Lutheran · CSB 1917",
+        "365hoy selection"
+      ]
+    },
+    "zh": {
+      "choose": "请选择读经路径",
+      "copyright": "版本声明",
+      "details": "经文出处与版本",
+      "gap": "编辑标记，非圣经正文。",
+      "ind": "独立编辑选读，非教会礼仪读经表。",
+      "notice": "经文范围有特殊说明；阅读前请查看详情。",
+      "omitted": "本版本缺失位置",
+      "physical": "实际呈现位置",
+      "tracks": [
+        "梵二后罗马礼",
+        "科普特礼",
+        "圣公会 · BCP 1979",
+        "斯拉夫拜占庭礼 · 儒略历",
+        "希腊拜占庭礼",
+        "马龙派 · Bkerké 2004",
+        "叙利亚-马拉巴尔礼",
+        "历史路德宗 · CSB 1917",
+        "365hoy 独立选读"
+      ]
+    },
+    "ar": {
+      "choose": "اختر مسار القراءة",
+      "copyright": "إشعارات الطبعة",
+      "details": "المرجع والطبعة",
+      "gap": "علامة تحريرية لفاصل، وليست من النص الكتابي.",
+      "ind": "اختيار تحريري مستقل، وليس كتاب قراءات كنسياً.",
+      "notice": "نطاق نصي خاص؛ راجع التفاصيل قبل القراءة.",
+      "omitted": "المواضع الغائبة من الطبعة",
+      "physical": "المواضع المعروضة فعلياً",
+      "tracks": [
+        "الطقس الروماني بعد المجمع",
+        "الطقس القبطي",
+        "الأنغليكاني الأسقفي · BCP 1979",
+        "البيزنطي السلافي · اليولياني",
+        "البيزنطي اليوناني",
+        "الماروني · Bkerké 2004",
+        "السيرو مالاباري",
+        "اللوثري التاريخي · CSB 1917",
+        "اختيارات 365hoy"
+      ]
+    },
+    "ru": {
+      "choose": "Выберите порядок чтений",
+      "copyright": "Уведомления об издании",
+      "details": "Ссылка и издание",
+      "gap": "Редакционный пропуск, не библейский текст.",
+      "ind": "Редакционная подборка, не церковный лекционарий.",
+      "notice": "Особый объём текста; проверьте подробности перед чтением.",
+      "omitted": "Позиции, отсутствующие в издании",
+      "physical": "Фактически показанные позиции",
+      "tracks": [
+        "Римский послесоборный",
+        "Коптский",
+        "Епископальный англиканский · BCP 1979",
+        "Славянский византийский · юлианский",
+        "Греческий византийский",
+        "Маронитский · Bkerké 2004",
+        "Сиро-малабарский",
+        "Исторический лютеранский · CSB 1917",
+        "Подборка 365hoy"
+      ]
+    },
+    "he": {
+      "choose": "בחרו מסלול קריאה",
+      "copyright": "הודעות המהדורה",
+      "details": "מראה מקום ומהדורה",
+      "gap": "סימן עריכתי לדילוג, לא חלק מהמקרא.",
+      "ind": "מבחר עריכתי, לא סדר קריאות כנסייתי.",
+      "notice": "היקף טקסט מיוחד; יש לעיין בפרטים לפני הקריאה.",
+      "omitted": "מיקומים החסרים במהדורה",
+      "physical": "מיקומים המוצגים בפועל",
+      "tracks": [
+        "רומי לאחר הוועידה",
+        "קופטי",
+        "אנגליקני אפיסקופלי · BCP 1979",
+        "ביזנטי סלאבי · יוליאני",
+        "ביזנטי יווני",
+        "מרוני · Bkerké 2004",
+        "סורי־מלאברי",
+        "לותרני היסטורי · CSB 1917",
+        "מבחר 365hoy"
+      ]
+    },
+    "syc": {
+      "choose": "ܓܒܝ ܐܘܪܚܐ ܕܩܪܝܢܐ",
+      "copyright": "ܡܘܕܥܢܘ̈ܬܐ ܕܢܘܣܚܐ",
+      "details": "ܕܘܟܬܐ ܕܩܪܝܢܐ ܘܢܘܣܚܐ",
+      "gap": "ܒܨܝܪܘܬܐ ܕܚܘܝܐ، ܠܐ ܗܘܬ ܡܢ ܟܬܒܐ ܩܕܝܫܐ",
+      "ind": "ܓܒܝܬܐ ܕـ 365hoy، ܠܐ ܗܘܬ ܣܕܪܐ ܕܩܪ̈ܝܢܐ ܕܥܕܬܐ",
+      "notice": "ܠܩܪܝܢܐ ܗܢܐ ܐܝܬ ܬܚܘܡܐ ܡܝܚܕܐ. ܚܙܝ ܦܘܫܩܐ.",
+      "omitted": "ܕܘܟ̈ܝܬܐ ܕܠܝܬ ܒܢܘܣܚܐ",
+      "physical": "ܕܘܟ̈ܝܬܐ ܕܡܬܚܙ̈ܝܢ",
+      "tracks": [
+        "ܪܗܘܡܝܐ ܕܒܬܪ ܟܢܘܫܝܐ",
+        "ܩܘܦܛܝܐ",
+        "ܐܢܓܠܝܩܢܝܐ ܐܦܣܩܘܦܝܐ · BCP 1979",
+        "ܒܝܙܢܛܝܐ ܣܩܠܒܝܐ · ܝܘܠܝܢܝܐ",
+        "ܒܝܙܢܛܝܐ ܝܘܢܝܐ",
+        "ܡܪܘܢܝܐ · ܒܟܪܟܝ 2004",
+        "ܣܘܪܝܝܐ ܕܡܠܒܪ",
+        "ܠܘܬܪܢܝܐ ܥܬܝܩܐ · CSB 1917",
+        "ܓܒܝܬܐ ܕـ 365hoy"
+      ]
+    },
+    "cop": {
+      "choose": "Ⲥⲱⲧⲡ",
+      "copyright": "Ⲛⲓⲥⲉⲃⲉ ⲛ̀ⲧⲉ ⲡⲓϫⲱⲙ",
+      "details": "Ⲡⲓϫⲱⲙ ⲛⲉⲙ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+      "gap": "Ⲟⲩⲧⲱⲣϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲥϧⲁⲓ· ⲛ̀ⲑⲟϥ ⲁⲛ ⲡⲉ ⲡⲓⲥⲁϫⲓ ⲛ̀ⲧⲉ ⲛⲓⲅⲣⲁⲫⲏ.",
+      "ind": "Ⲡⲓⲥⲱⲧⲡ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥⲥϧⲁⲓ· ⲟⲩϫⲱⲙ ⲛ̀ⲛⲓⲱϣ ⲛ̀ϯⲉⲕⲕⲗⲏⲥⲓⲁ ⲁⲛ ⲡⲉ.",
+      "notice": "Ⲟⲩϩⲟⲣⲟⲥ ⲉϥⲥⲟⲩⲧⲟⲛ ⲛ̀ⲧⲉ ⲡⲓⲥϧⲁⲓ· ⲁⲛⲁⲩ ⲉ̀ⲛⲓⲥⲉⲃⲉ ⲙ̀ⲡⲁⲧⲉⲕⲱϣ.",
+      "omitted": "Ⲛⲓⲧⲟⲡⲟⲥ ⲉⲧⲉ ⲙ̀ⲙⲟⲛ ⲥϧⲁⲓ ⲛ̀ϧⲏⲧⲟⲩ ϧⲉⲛ ⲡⲓϫⲱⲙ",
+      "physical": "Ⲛⲓⲧⲟⲡⲟⲥ ϧⲉⲛ ⲡⲓϫⲱⲙ ⲉⲧⲟⲩⲟⲩⲱⲛϩ ⲉⲃⲟⲗ",
+      "tracks": [
+        "Ⲣⲱⲙⲏ (ⲙⲉⲛⲉⲛⲥⲁ ϯⲥⲩⲛⲟⲇⲟⲥ)",
+        "Ⲛⲓⲣⲉⲙⲛ̀ⲭⲏⲙⲓ",
+        "Ϯⲁⲅⲅⲗⲓⲕⲁⲛⲏ ⲛ̀ⲛⲓⲉⲡⲓⲥⲕⲟⲡⲟⲥ · BCP 1979",
+        "Ⲃⲩⲍⲁⲛⲧⲓⲟⲛ ⲛ̀ⲛⲓⲥⲗⲁⲃⲟⲥ · Ⲓⲟⲩⲗⲓⲁⲛⲟⲥ",
+        "Ⲃⲩⲍⲁⲛⲧⲓⲟⲛ ⲛ̀ⲛⲓⲟⲩⲉⲓⲛⲓⲛ",
+        "Ϯⲙⲁⲣⲱⲛⲓⲧⲏⲥ · Bkerké 2004",
+        "Ϯⲥⲩⲣⲓⲟ-ⲙⲁⲗⲁⲃⲁⲣ",
+        "Ϯⲗⲟⲩⲑⲏⲣⲁⲛⲏ ⲛ̀ⲁⲣⲭⲁⲓⲟⲛ · CSB 1917",
+        "365hoy · Ⲡⲓⲥⲱⲧⲡ"
+      ]
+    }
+  },
+  "HOME_COPY": {
+    "es": {
+      "tagline": "Un encuentro diario con el Evangelio para comenzar el día (Conectar) y terminarlo (Desconectar).",
+      "unavailablePrefix": "Evangelio no disponible",
+      "outside": "fuera del horizonte litúrgico",
+      "continue": "Continuar hoy con el itinerario independiente.",
+      "reasons": [
+        "ausencia litúrgica",
+        "práctica facultativa o local",
+        "fecha futura indeterminada",
+        "insuficiencia documental",
+        "indeterminación normativa"
+      ],
+      "unavailable": "motivo no determinado",
+      "scope": "365hoy es una iniciativa independiente. Los calendarios litúrgicos abarcan 2027–2100 y pueden diferir de las prácticas locales; no sustituyen los libros oficiales."
+    },
+    "en": {
+      "tagline": "A daily encounter with the Gospel to begin the day (Connect) and end it (Disconnect).",
+      "unavailablePrefix": "Gospel unavailable",
+      "outside": "outside the liturgical range",
+      "continue": "Continue today with the independent itinerary.",
+      "reasons": [
+        "liturgical absence",
+        "optional or local practice",
+        "future date not yet determined",
+        "insufficient documentation",
+        "normative uncertainty"
+      ],
+      "unavailable": "reason not determined",
+      "scope": "365hoy is an independent initiative. Liturgical calendars cover 2027–2100 and may differ from local practices; they do not replace official books."
+    },
+    "zh": {
+      "tagline": "每天与福音相遇，开启一天（开启），结束一天（放下）。",
+      "unavailablePrefix": "福音读经暂不可用",
+      "outside": "日期超出礼仪范围",
+      "continue": "今天继续独立默想路线。",
+      "reasons": [
+        "礼仪无指定读经",
+        "可选或地方惯例",
+        "未来日期尚未确定",
+        "文献不足",
+        "礼仪规范未确定"
+      ],
+      "unavailable": "原因尚未确定",
+      "scope": "365hoy 是独立项目。礼仪日历涵盖 2027–2100 年，可能与地方惯例不同，不能替代官方礼仪书。"
+    },
+    "ar": {
+      "tagline": "لقاء يومي مع الإنجيل لبدء النهار (تواصل) وختامه (استرح).",
+      "unavailablePrefix": "قراءة الإنجيل غير متاحة",
+      "outside": "التاريخ خارج النطاق الطقسي",
+      "continue": "تابع اليوم مع المسار المستقل.",
+      "reasons": [
+        "غياب القراءة الطقسية",
+        "ممارسة اختيارية أو محلية",
+        "تاريخ مستقبلي غير محدد",
+        "نقص التوثيق",
+        "عدم تحديد القاعدة الطقسية"
+      ],
+      "unavailable": "سبب غير محدد",
+      "scope": "365hoy مبادرة مستقلة. تغطي التقاويم الطقسية الأعوام 2027–2100 وقد تختلف عن الممارسات المحلية، ولا تحل محل الكتب الرسمية."
+    },
+    "ru": {
+      "tagline": "Ежедневная встреча с Евангелием, чтобы начать день (Соединись) и завершить его (Отдохни).",
+      "unavailablePrefix": "Евангелие недоступно",
+      "outside": "вне литургического диапазона",
+      "continue": "Продолжить сегодня по независимому маршруту.",
+      "reasons": [
+        "отсутствие литургического чтения",
+        "необязательная или местная практика",
+        "будущая дата не определена",
+        "недостаточная документация",
+        "неопределённость литургической нормы"
+      ],
+      "unavailable": "причина не определена",
+      "scope": "365hoy — независимый проект. Литургические календари охватывают 2027–2100 годы и могут отличаться от местной практики; они не заменяют официальные книги."
+    },
+    "he": {
+      "tagline": "מפגש יומי עם הבשורה לפתיחת היום (התחבר) ולסיומו (נוח).",
+      "unavailablePrefix": "קריאת הבשורה אינה זמינה",
+      "outside": "תאריך מחוץ לטווח הליטורגי",
+      "continue": "להמשיך היום במסלול העצמאי.",
+      "reasons": [
+        "היעדר קריאה ליטורגית",
+        "מנהג מקומי או רשות",
+        "תאריך עתידי שטרם נקבע",
+        "תיעוד חסר",
+        "אי־בהירות בכלל הליטורגי"
+      ],
+      "unavailable": "הסיבה אינה ידועה",
+      "scope": "365hoy הוא מיזם עצמאי. הלוחות הליטורגיים כוללים את השנים 2027–2100 ועשויים להיות שונים מהמנהגים המקומיים; הם אינם מחליפים ספרים רשמיים."
+    },
+    "syc": {
+      "tagline": "ܦܓܥܐ ܕܟܠܝܘܡ ܥܡ ܐܘܢܓܠܝܘܢ، ܒܨܦܪܐ ܘܒܪܡܫܐ.",
+      "unavailablePrefix": "ܩܪܝܢܐ ܕܐܘܢܓܠܝܘܢ ܠܐ ܡܬܝܗܒ",
+      "outside": "ܠܒܪ ܡܢ ܙܒܢܐ ܕܩܪ̈ܝܢܐ ܕܥܕܬܐ",
+      "continue": "ܗܠܟ ܝܘܡܢܐ ܒܐܘܪܚܐ ܕܠܐ ܬܠܝܐ ܒܛܟܣܐ ܕܥܕܬܐ.",
+      "reasons": [
+        "ܠܝܬ ܩܪܝܢܐ ܒܛܟܣܐ",
+        "ܥܝܕܐ ܕܐܬܪܐ ܐܘ ܕܨܒܝܢܐ",
+        "ܩܪܝܢܐ ܕܝܘܡܐ ܕܥܬܝܕ ܠܐ ܐܬܦܪܫ",
+        "ܣܗ̈ܕܘܬܐ ܠܐ ܣܦܩ̈ܢ",
+        "ܛܟܣܐ ܠܐ ܐܬܦܪܫ"
+      ],
+      "unavailable": "ܥܠܬܐ ܠܐ ܝܕܝܥܐ",
+      "scope": "ܥܒܕܐ ܗܘ ܕܩܐܡ ܒܩܢܘܡܗ 365hoy. ܣܕܪ̈ܐ ܥܕܬܢ̈ܝܐ ܡܢ ܫܢܬ 2027 ܥܕܡܐ ܠܫܢܬ 2100 ܡܫܟܚܝܢ ܕܢܫܬܚܠܦܘܢ ܡܢ ܥܝܕ̈ܐ ܕܐܬܪܐ ܘܠܐ ܩܝܡܝܢ ܚܠܦ ܟܬܒ̈ܐ ܕܥܕܬܐ."
+    },
+    "cop": {
+      "tagline": "Ⲁⲣⲓϩⲏⲧⲥ ⲙⲡⲉⲕⲉϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ · Ϫⲉⲕ ⲡⲉⲕⲉϩⲟⲟⲩ ⲉⲃⲟⲗ ⲙⲡⲉⲙⲑⲟ ⲙⲫϯ",
+      "unavailablePrefix": "Ⲙ̀ⲙⲟⲛ ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+      "outside": "ⲥⲁⲃⲟⲗ ⲛ̀ⲛⲓⲣⲟⲙⲡⲓ ⲛ̀ϯⲗⲓⲧⲟⲩⲣⲅⲓⲁ",
+      "continue": "Ⲙⲁϣⲉ ⲛⲁⲕ ⲙ̀ⲫⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲥⲱⲧⲡ ⲛ̀ⲧⲉ 365hoy.",
+      "reasons": [
+        "ⲙ̀ⲙⲟⲛ ⲱϣ ϧⲉⲛ ϯⲗⲓⲧⲟⲩⲣⲅⲓⲁ",
+        "ⲟⲩⲥⲩⲛⲏⲑⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲙⲁ ⲓⲉ ⲉϥⲭⲏ ⲉ̀ⲡⲓⲥⲱⲧⲡ",
+        "ⲟⲩⲉϩⲟⲟⲩ ⲉϥⲛⲏⲟⲩ ⲉⲧⲉ ⲙ̀ⲡⲁⲧⲟⲩⲑⲁϣⲧϥ",
+        "ⲙ̀ⲙⲟⲛ ϫⲱⲙ ⲛ̀ⲟⲩⲣⲟϣⲓ",
+        "ⲡⲓⲕⲁⲛⲱⲛ ⲧⲁϫⲣⲏⲟⲩⲧ ⲁⲛ"
+      ],
+      "unavailable": "ⲙ̀ⲡⲁⲧⲟⲩⲉⲙⲓ ⲉ̀ⲧ̀ϩⲉ",
+      "scope": "365hoy ⲟⲩⲉⲣⲅⲟⲛ ⲙ̀ⲙⲁⲩⲁⲧϥ ⲡⲉ. Ⲛⲓⲉϩⲟⲟⲩ ⲛ̀ϯⲗⲓⲧⲟⲩⲣⲅⲓⲁ ⲥⲉϧⲉⲛ ⲛⲓⲣⲟⲙⲡⲓ 2027–2100· ⲥⲉϣϫⲉⲙϫⲟⲙ ⲉⲣϣⲱⲙ ⲉϩⲣⲉⲛ ⲛⲓⲥⲩⲛⲏⲑⲓⲁ ⲙ̀ⲡⲓⲙⲁ· ⲥⲉϣⲱⲡⲓ ⲁⲛ ϧⲉⲛ ⲡⲓⲙⲁ ⲛ̀ⲛⲓϫⲱⲙ ⲛ̀ϯⲉⲕⲕⲗⲏⲥⲓⲁ."
+    }
+  },
+  "CREDIT_COPY": {
+    "es": {
+      "pd": "Dominio público declarado por Digital Bible Society",
+      "digital": "Digitalización propia: CC BY 4.0, en la medida en que existan derechos licenciables. Esta licencia no restringe el dominio público.",
+      "brand": "365hoy · Nombre e identidad visual",
+      "brandText": "Quedan reservados los derechos que correspondan sobre el nombre, el logotipo y demás signos distintivos. Las licencias de código y contenidos no conceden derechos de marca ni respaldo oficial. Se permite la atribución y el uso nominativo lícito.",
+      "guide": "Guía de atribución y reutilización",
+      "guideText": "Identifica la obra, su autor o fuente, la licencia y los cambios realizados. Conserva los avisos exigidos. Para las ediciones bíblicas, respeta sus propias condiciones; no atribuyas sus textos a 365hoy.",
+      "download": "Ejemplos de atribución (inglés, .txt)"
+    },
+    "en": {
+      "pd": "Public domain declared by Digital Bible Society",
+      "digital": "Project digitisation: CC BY 4.0, to the extent licensable rights exist. This licence does not restrict the public domain.",
+      "brand": "365hoy · Name and visual identity",
+      "brandText": "Applicable rights in the name, logo and other distinctive signs are reserved. Code and content licences grant no trademark rights or official endorsement. Lawful attribution and nominative use are permitted.",
+      "guide": "Attribution and reuse guide",
+      "guideText": "Identify the work, author or source, licence and any changes. Retain required notices. Respect the separate terms of each Bible edition; do not attribute its text to 365hoy.",
+      "download": "Attribution examples (English, .txt)"
+    },
+    "zh": {
+      "pd": "Digital Bible Society 声明为公有领域",
+      "digital": "项目数字化成果：适用 CC BY 4.0（仅限可许可的权利），不限制公有领域。",
+      "brand": "365hoy · 名称与视觉标识",
+      "brandText": "保留名称、标志及其他区别性标识相关的合法权利。代码与内容许可不授予商标权或官方认可。允许合法署名及指称性使用。",
+      "guide": "署名与再利用指南",
+      "guideText": "注明作品、作者或来源、许可及修改，保留必要声明。圣经各版本遵循其自身条款，不应将经文归为 365hoy 的创作。",
+      "download": "署名示例（英文 .txt）"
+    },
+    "ar": {
+      "pd": "الملك العام بحسب تصريح Digital Bible Society",
+      "digital": "رقمنة المشروع: CC BY 4.0، في حدود الحقوق القابلة للترخيص، دون تقييد الملك العام.",
+      "brand": "365hoy · الاسم والهوية البصرية",
+      "brandText": "تُحفظ الحقوق القائمة في الاسم والشعار والعلامات المميزة. لا تمنح تراخيص الشيفرة والمحتوى حقوق العلامة التجارية أو اعتمادًا رسميًا. يُسمح بالنسب والاستخدام الاسمي المشروع.",
+      "guide": "دليل النسب وإعادة الاستخدام",
+      "guideText": "اذكر العمل والمؤلف أو المصدر والترخيص وأي تعديلات، واحتفظ بالإشعارات المطلوبة. احترم شروط كل طبعة كتابية ولا تنسب نصها إلى 365hoy.",
+      "download": "أمثلة النسب (بالإنجليزية، .txt)"
+    },
+    "ru": {
+      "pd": "Общественное достояние по заявлению Digital Bible Society",
+      "digital": "Оцифровка проекта: CC BY 4.0, в пределах лицензируемых прав. Лицензия не ограничивает общественное достояние.",
+      "brand": "365hoy · Название и визуальная идентичность",
+      "brandText": "Права на название, логотип и другие отличительные знаки сохраняются в предусмотренных законом пределах. Лицензии на код и материалы не предоставляют права на товарные знаки или официальное одобрение. Допустимы законные указание авторства и употребление названия.",
+      "guide": "Руководство по указанию авторства и повторному использованию",
+      "guideText": "Укажите произведение, автора или источник, лицензию и изменения. Сохраняйте обязательные уведомления. Соблюдайте условия каждого издания Библии и не приписывайте его текст проекту 365hoy.",
+      "download": "Примеры указания авторства (англ., .txt)"
+    },
+    "he": {
+      "pd": "נחלת הכלל לפי הצהרת Digital Bible Society",
+      "digital": "הדיגיטציה של הפרויקט: CC BY 4.0, ככל שקיימות זכויות הניתנות לרישוי. הרישיון אינו מגביל את נחלת הכלל.",
+      "brand": "365hoy · שם וזהות חזותית",
+      "brandText": "הזכויות הקיימות בשם, בסמל ובסימנים המבחינים נשמרות. רישיונות הקוד והתוכן אינם מעניקים זכויות סימן מסחר או אישור רשמי. ייחוס ושימוש שמי כדין מותרים.",
+      "guide": "מדריך ייחוס ושימוש חוזר",
+      "guideText": "ציינו את היצירה, המחבר או המקור, הרישיון והשינויים. שמרו את ההודעות הנדרשות. כבדו את תנאי כל מהדורת המקרא ואל תייחסו את הטקסט שלה ל־365hoy.",
+      "download": "דוגמאות ייחוס (אנגלית, .txt)"
+    },
+    "syc": {
+      "pd": "ܩܢܝܢܐ ܓܘܢܝܐ ܐܝܟ ܡܘܕܥܢܘܬܐ ܕـ Digital Bible Society",
+      "digital": "ܟܬܒܐ ܕܡܝܦܐ ܕـ 365hoy: CC BY 4.0، ܐܝܟ ܙܕܩ̈ܐ ܕܡܬܝܗܒܝܢ. ܠܐ ܟܠܐ ܩܢܝܢܐ ܓܘܢܝܐ.",
+      "brand": "365hoy · ܫܡܐ ܘܨܘܪܬܐ",
+      "brandText": "ܙܕܩ̈ܐ ܕܫܡܐ ܘܕܪܘܫܡܐ ܘܕܐܬܘ̈ܬܐ ܡܬܢܛܪܝܢ ܐܝܟ ܢܡܘܣܐ. ܐܦܣܐ ܕܟܬܒܐ ܠܐ ܝܗܒ ܙܕܩ̈ܐ ܕܪܘܫܡܐ ܐܘ ܫܪܪܐ ܪܫܡܝܐ. ܡܕܟܪܢܘܬܐ ܕܫܡܐ ܐܝܟ ܢܡܘܣܐ ܫܠܝܛܐ.",
+      "guide": "ܡܪܕܝܢܘܬܐ ܕܡܕܟܪܢܘܬܐ ܘܕܚܘܫܚܐ",
+      "guideText": "ܐܕܟܪ ܥܒܕܐ، ܟܬܘܒܐ ܐܘ ܡܒܘܥܐ، ܐܦܣܐ ܘܫܘܚܠܦ̈ܐ. ܢܛܪ ܡܘܕܥܢܘ̈ܬܐ. ܢܛܪ ܢܡܘܣ̈ܐ ܕܟܠ ܟܬܒܐ ܩܕܝܫܐ؛ ܠܐ ܬܝܗܒ ܫܡܗ ܠـ 365hoy.",
+      "download": "ܕܘܡܝ̈ܐ ܕܡܕܟܪܢܘܬܐ (ܐܢܓܠܝܫܐ، .txt)"
+    },
+    "cop": {
+      "pd": "Ⲡⲓⲕⲟⲓⲛⲟⲛ· ⲁϥⲧⲁⲙⲟ ⲛ̀ϫⲉ Digital Bible Society",
+      "digital": "Ⲡⲓⲥϧⲁⲓ ⲉⲧⲁⲩⲥϧⲁⲓ ⲉⲑⲃⲉ 365hoy· CC BY 4.0, ⲕⲁⲧⲁ ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲉⲧⲟⲩϣϫⲉⲙϫⲟⲙ ⲉϯ ⲙ̀ⲙⲱⲟⲩ. Ϥⲧⲉⲣⲧⲉⲣ ⲁⲛ ⲙ̀ⲡⲓⲕⲟⲓⲛⲟⲛ.",
+      "brand": "365hoy · Ⲡⲓⲣⲁⲛ ⲛⲉⲙ ϯϩⲓⲕⲱⲛ",
+      "brandText": "Ⲥⲉⲁⲣⲉϩ ⲉ̀ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲣⲁⲛ ⲛⲉⲙ ⲡⲓⲥⲏⲙⲓⲟⲛ ⲕⲁⲧⲁ ⲡⲓⲛⲟⲙⲟⲥ. Ⲛⲓⲉⲝⲟⲩⲥⲓⲁ ⲛ̀ⲧⲉ ⲛⲓⲥϧⲁⲓ ⲥⲉϯ ⲁⲛ ⲛ̀ⲉⲝⲟⲩⲥⲓⲁ ⲉϫⲉⲛ ⲡⲓⲥⲏⲙⲓⲟⲛ ⲟⲩⲇⲉ ⲟⲩⲧⲁϫⲣⲟ ⲛ̀ⲧⲉ ⲟⲩⲁⲣⲭⲏ. Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲉⲥϧⲁⲓ ⲙ̀ⲡⲓⲣⲁⲛ ⲕⲁⲧⲁ ⲡⲓⲛⲟⲙⲟⲥ.",
+      "guide": "Ⲟⲩⲙⲁϯⲥ̀ⲃⲱ ⲉⲑⲃⲉ ⲛⲓⲣⲁⲛ ⲛⲉⲙ ⲡⲓϫⲓⲛⲉⲣⲭⲣⲓⲁ",
+      "guideText": "Ⲥϧⲁⲓ ⲙ̀ⲡⲓⲉⲣⲅⲟⲛ, ⲡⲓⲣⲉϥⲥϧⲁⲓ ⲓⲉ ϯⲡⲏⲅⲏ, ϯⲉⲝⲟⲩⲥⲓⲁ ⲛⲉⲙ ⲛⲓϣⲓⲃϯ. Ⲁⲣⲉϩ ⲉ̀ⲛⲓⲥⲉⲃⲉ. Ⲁⲣⲉϩ ⲉ̀ⲛⲓⲱⲣⲟⲥ ⲛ̀ⲧⲉ ⲡⲓϫⲱⲙ ⲟⲩⲁⲓ ⲟⲩⲁⲓ· ⲙ̀ⲡⲉⲣϯ ⲙ̀ⲡⲟⲩⲣⲁⲛ ⲉ̀365hoy.",
+      "download": "Ϩⲁⲛⲥ̀ⲙⲟⲧ ⲛ̀ⲧⲉ ⲛⲓⲣⲁⲛ (ⲙ̀ⲙⲉⲧⲁⲅⲅⲗⲓⲁ, .txt)"
+    }
+  },
+  "EDITION_LINKS": {
+    "es": {
+      "url": "https://audiobiblia.org/spabes_ab/spabes.htm",
+      "terms": "https://audiobiblia.org/spabes_ab/copyright.htm",
+      "label": "pdEditor"
+    },
+    "en": {
+      "url": "https://ebible.org/engbsb/",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "label": "CC0 1.0"
+    },
+    "zh": {
+      "url": "https://ebible.org/cmncbs/",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "label": "CC BY-SA 4.0"
+    },
+    "ar": {
+      "url": "https://ebible.org/arbnav/",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "label": "CC BY-SA 4.0"
+    },
+    "ru": {
+      "url": "https://ebible.org/russyn/",
+      "terms": "https://ebible.org/russyn/copyright.htm",
+      "label": "pdDistributor"
+    },
+    "he": {
+      "url": "https://ebible.org/heblb/",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "label": "CC BY-SA 4.0"
+    },
+    "syc": {
+      "url": "https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta",
+      "terms": "https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta",
+      "label": "pdModule"
+    },
+    "cop": {
+      "url": "https://arc.dbs.org/data/scripture/COPNNT/index.html",
+      "terms": "https://arc.dbs.org/data/scripture/COPNNT/index.html",
+      "label": "pd"
+    }
+  },
+  "HORNER_ABOUT": {
+    "es": {
+      "digitized": "Texto de los cuatro Evangelios digitalizado y revisado para 365hoy a partir del facsímil de Horner."
+    },
+    "en": {
+      "digitized": "The text of the four Gospels was digitised and reviewed for 365hoy from Horner’s facsimile."
+    },
+    "zh": {
+      "digitized": "四福音书文本依据霍纳版影印本为 365hoy 进行数字化和复核。"
+    },
+    "ar": {
+      "digitized": "رُقمن نص الأناجيل الأربعة ورُوجع لمشروع 365hoy انطلاقًا من النسخة المصورة لطبعة هورنر."
+    },
+    "ru": {
+      "digitized": "Текст четырёх Евангелий оцифрован и проверен для 365hoy по факсимиле издания Хорнера."
+    },
+    "he": {
+      "digitized": "טקסט ארבע הבשורות עבר דיגיטציה ובדיקה עבור 365hoy מתוך תצלום מהדורת הורנר."
+    },
+    "syc": {
+      "digitized": "ܟܬܒܐ ܕܐܪܒܥܐ ܐܘܢܓܠܝ̈ܘܢ ܡܬܟܬܒ ܘܡܬܒܩܐ ܡܢ ܨܘܪܬܐ ܕܟܬܒܐ ܕـ Horner ܡܛܠ 365hoy."
+    },
+    "cop": {
+      "digitized": "Ⲡⲓⲥϧⲁⲓ ⲛ̀ⲛⲓϥⲧⲟⲩ ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲁⲩⲥϧⲁⲓ ⲙ̀ⲙⲟϥ ⲉϧⲟⲩⲛ ⲉⲡⲓⲥⲕⲉⲩⲟⲥ ⲟⲩⲟϩ ⲁⲩⲉⲝⲉⲧⲁⲍⲉ ⲙ̀ⲙⲟϥ ⲉⲑⲃⲉ 365hoy ⲉⲃⲟⲗ ϧⲉⲛ ϯϩⲓⲕⲱⲛ ⲛ̀ⲧⲉ ⲡⲓϫⲱⲙ ⲛ̀Horner."
+    }
+  },
+  "REFERENCE_BOOKS": {
+    "es": [
+      "Mateo",
+      "Marcos",
+      "Lucas",
+      "Juan"
+    ],
+    "en": [
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "zh": [
+      "马太福音",
+      "马可福音",
+      "路加福音",
+      "约翰福音"
+    ],
+    "ar": [
+      "متى",
+      "مرقس",
+      "لوقا",
+      "يوحنا"
+    ],
+    "ru": [
+      "Мф.",
+      "Мк.",
+      "Лк.",
+      "Ин."
+    ],
+    "he": [
+      "מתי",
+      "מרקוס",
+      "לוקס",
+      "יוחנן"
+    ],
+    "syc": [
+      "ܡܬܝ",
+      "ܡܪܩܘܣ",
+      "ܠܘܩܐ",
+      "ܝܘܚܢܢ"
+    ],
+    "cop": [
+      "Ⲙⲁⲧⲑⲉⲟⲥ",
+      "Ⲙⲁⲣⲕⲟⲥ",
+      "Ⲗⲟⲩⲕⲁⲥ",
+      "Ⲓⲱⲁⲛⲛⲏⲥ"
+    ]
+  },
+  "COP_HEBREW_MONTHS": {
+    "Tishri": "Ⲧⲓϣⲣⲓ",
+    "Tishrei": "Ⲧⲓϣⲣⲓ",
+    "Heshvan": "Ϧⲉϣⲃⲁⲛ",
+    "Cheshvan": "Ϧⲉϣⲃⲁⲛ",
+    "Kislev": "Ⲕⲓⲥⲗⲉⲃ",
+    "Tevet": "Ⲧⲉⲃⲉⲧ",
+    "Shevat": "Ϣⲉⲃⲁⲧ",
+    "Shvat": "Ϣⲉⲃⲁⲧ",
+    "Adar": "Ⲁⲇⲁⲣ",
+    "Adar I": "Ⲁⲇⲁⲣ ⲛ̀ϣⲟⲣⲡ",
+    "Adar II": "Ⲁⲇⲁⲣ ⲙ̀ⲙⲉϩⲥ̀ⲛⲁⲩ",
+    "Nisan": "Ⲛⲓⲥⲁⲛ",
+    "Nissan": "Ⲛⲓⲥⲁⲛ",
+    "Iyar": "Ⲓⲁⲣ",
+    "Iyyar": "Ⲓⲁⲣ",
+    "Sivan": "Ⲥⲓⲃⲁⲛ",
+    "Tamuz": "Ⲧⲁⲙⲟⲩⲍ",
+    "Tammuz": "Ⲧⲁⲙⲟⲩⲍ",
+    "Av": "Ⲁⲃ",
+    "Ab": "Ⲁⲃ",
+    "Elul": "Ⲉⲗⲟⲩⲗ"
+  },
+  "SCRIPTURE_SOURCES": {
+    "es": {
+      "title": "La Biblia en Español Sencillo, 2.ª edición (2026)",
+      "credit": "Irma Flores / AudioBiblia.org"
+    },
+    "en": {
+      "title": "Berean Standard Bible (BSB)",
+      "credit": "BSB Publishing, LLC / Berean Bible Translation Committee"
+    },
+    "zh": {
+      "title": "Biblica® Open Chinese Contemporary Bible™ (Simplified Script) / 圣经当代译本™开放资源",
+      "credit": "© 1979, 2005, 2007, 2011, 2022 Biblica, Inc."
+    },
+    "ar": {
+      "title": "Biblica® Open New Arabic Version 2012 / كتاب الحياة مجانى",
+      "credit": "© 1988, 1997, 2012 Biblica, Inc."
+    },
+    "ru": {
+      "title": "Синодальный перевод — Russian Synodal Bible",
+      "credit": "Russian Synodal Bible"
+    },
+    "he": {
+      "title": "Biblica® Open Hebrew Living New Testament™ / הברית החדשה/הדרך זכויות פתוחות",
+      "credit": "© 1979, 2009 Biblica, Inc."
+    },
+    "syc": {
+      "title": "ܦܫܝܛܬܐ — Syriac Peshitta (1905)",
+      "credit": "British and Foreign Bible Society (1905); CrossWire / John Richards, module 2.0 (2020)"
+    },
+    "cop": {
+      "title": "George Horner — The Coptic Version of the New Testament (Bohairic), 1898",
+      "credit": "George Horner"
+    }
+  },
+  "PRIVACY": {
+    "es": {
+      "remember": "Recordar mis preferencias en este dispositivo",
+      "detail": "Se guardarán el idioma, ambos calendarios y el avance libre. En un dispositivo compartido, otras personas podrían conocer tu tradición litúrgica.",
+      "forget": "Borrar preferencias guardadas",
+      "cleared": "Preferencias borradas. Las opciones actuales se mantienen hasta que recargues la página.",
+      "error": "No se pudo acceder al almacenamiento. Revisa los datos del sitio en tu navegador."
+    },
+    "en": {
+      "remember": "Remember my settings on this device",
+      "detail": "This saves your language, both calendars and free advance. On a shared device, others could see your liturgical tradition.",
+      "forget": "Delete saved settings",
+      "cleared": "Saved settings deleted. Current choices stay active until reload.",
+      "error": "Storage error. Check site data in your browser."
+    },
+    "zh": {
+      "remember": "在此设备上记住我的设置",
+      "detail": "将保存语言、两种日历和自由前进设置。在共用设备上，其他人可能会看到你的礼仪传统。",
+      "forget": "删除已保存的设置",
+      "cleared": "已删除。当前选择会保留到重新加载页面为止。",
+      "error": "无法访问存储空间。请检查浏览器中的网站数据。"
+    },
+    "ar": {
+      "remember": "تذكّر إعداداتي على هذا الجهاز",
+      "detail": "تُحفظ اللغة والتقويمان وخيار التقدّم الحرّ. قد يعرف الآخرون تقليدك الليتورجي إذا شاركتهم الجهاز.",
+      "forget": "حذف الإعدادات المحفوظة",
+      "cleared": "حُذفت الإعدادات. تبقى الخيارات الحالية حتى إعادة تحميل الصفحة.",
+      "error": "تعذّر الوصول إلى التخزين. راجع بيانات الموقع في المتصفّح."
+    },
+    "ru": {
+      "remember": "Запомнить настройки на этом устройстве",
+      "detail": "Сохраняются язык, оба календаря и свободный переход. На общем устройстве другие люди могут узнать вашу богослужебную традицию.",
+      "forget": "Удалить сохранённые настройки",
+      "cleared": "Настройки удалены. Текущий выбор действует до перезагрузки страницы.",
+      "error": "Нет доступа к хранилищу. Проверьте данные сайта в браузере."
+    },
+    "he": {
+      "remember": "שמירת ההעדפות שלי במכשיר זה",
+      "detail": "השפה, שני לוחות השנה והמעבר החופשי יישמרו. במכשיר משותף אחרים עלולים לגלות מהי מסורת התפילה שלך.",
+      "forget": "מחיקת ההעדפות השמורות",
+      "cleared": "ההעדפות נמחקו. הבחירה הנוכחית תישמר עד לטעינה מחדש של הדף.",
+      "error": "אין גישה לאחסון. יש לבדוק את נתוני האתר בדפדפן."
+    },
+    "syc": {
+      "remember": "ܢܛܪ ܓܒܝ̈ܬܝ ܒܗܢܐ ܡܐܢܐ",
+      "detail": "ܡܬܢܛܪܝܢ ܠܫܢܐ ܘܬܪܝܢ ܠܘ̈ܚܐ ܘܗܠܟܬܐ ܚܐܪܬܐ. ܐܢ ܐܚܪ̈ܢܐ ܡܫܬܡܫܝܢ ܒܗܢܐ ܡܐܢܐ ܡܫܟܚܝܢ ܕܢܕܥܘܢ ܛܟܣܐ ܕܨܠܘܬܟ.",
+      "forget": "ܥܛܝ ܓܒܝ̈ܬܐ ܕܢܛܝܪ̈ܢ",
+      "cleared": "ܐܬܥܛܝ ܓܒܝ̈ܬܐ. ܗܠܝܢ ܕܗܫܐ ܡܩܘ̈ܝܢ ܥܕܡܐ ܕܬܦܬܚ ܬܘܒ ܦܐܬܐ.",
+      "error": "ܠܐ ܐܫܟܚܬ ܕܐܡܛܐ ܠܒܝܬ ܢܛܘܪܬܐ. ܒܩܝ ܡܘܕ̈ܥܢܘܬܐ ܕܕܘܟܬܐ."
+    },
+    "cop": {
+      "remember": "Ⲁⲣⲉϩ ⲉⲛⲏ ⲉⲧⲁⲓⲥⲟⲧⲡⲟⲩ ϧⲉⲛ ⲡⲁⲓⲥⲕⲉⲩⲟⲥ",
+      "detail": "Ⲥⲉⲛⲁⲁⲣⲉϩ ⲉϯⲁⲥⲡⲓ ⲛⲉⲙ ⲡⲓⲕⲉⲥⲛⲁⲩ ⲛ̀ⲕⲁⲗⲉⲛⲇⲁⲣⲓⲟⲛ ⲛⲉⲙ ⲡⲓⲙⲟϣⲓ ⲉϧⲣⲏⲓ ⲁⲕϣⲁⲛⲟⲩⲱϣ. Ⲓⲥϫⲉ ϩⲁⲛⲕⲟⲩⲉⲧ ϣⲁⲩⲭⲣⲱ ⲙ̀ⲡⲁⲓⲥⲕⲉⲩⲟⲥ ⲥⲉⲛⲁϣⲉⲙⲓ ⲉⲡⲓⲧⲁⲝⲓⲥ ⲛ̀ⲧⲉ ⲧⲉⲕⲉⲩⲭⲏ.",
+      "forget": "Ⲫⲱⲧ ⲉⲃⲟⲗ ⲛ̀ⲛⲏ ⲉⲧⲁⲩⲁⲣⲉϩ ⲉⲣⲱⲟⲩ",
+      "cleared": "Ⲁⲩⲫⲱⲧⲟⲩ ⲉⲃⲟⲗ. Ⲛⲏ ⲛ̀ϯⲛⲟⲩ ⲥⲉⲛⲁⲟϩⲓ ϣⲁⲧⲉⲕⲟⲩⲱⲛ ⲙ̀ϯⲥⲉⲗⲓⲥ ⲟⲛ.",
+      "error": "Ⲙ̀ⲡⲉϥϣⲱⲡⲓ ⲉⲙⲁⲧⲉ ⲉⲡⲓⲙⲁ ⲛ̀ⲁⲣⲉϩ. Ⲥⲓ ⲙ̀ⲡⲓⲙⲁ ⲉⲧⲁⲩⲁⲣⲉϩ ⲙ̀ⲙⲟϥ."
+    }
+  },
+  "PRIVACY_NOTICE": {
+    "es": {
+      "title": "Tu privacidad",
+      "paragraphs": [
+        "365hoy es un espacio personal de silencio, lectura y oración.",
+        "No necesitas crear una cuenta. No utilizamos herramientas de analítica, cookies de seguimiento, publicidad ni sistemas de elaboración de perfiles.",
+        "Tus preferencias se guardan únicamente en tu dispositivo cuando así lo eliges. Puedes borrarlas en cualquier momento.",
+        "No registramos qué Evangelio lees, qué tradición litúrgica eliges ni cuánto tiempo dedicas a la oración."
+      ]
+    },
+    "en": {
+      "title": "Your privacy",
+      "paragraphs": [
+        "365hoy is a personal space for silence, reading and prayer.",
+        "You don’t need an account. We use no analytics tools, tracking cookies, advertising or profiling.",
+        "Your preferences are saved only on your device and only if you choose to save them. You can delete them at any time.",
+        "We do not record which Gospel passage you read, which liturgical tradition you choose or how long you spend in prayer."
+      ]
+    },
+    "zh": {
+      "title": "你的隐私",
+      "paragraphs": [
+        "365hoy 是一个让你独自安静、阅读和祈祷的空间。",
+        "你无需创建账户。我们不使用分析工具或跟踪型 Cookie，不投放广告，也不建立用户画像。",
+        "只有在你选择保存时，你的偏好才会存储在你的设备上。你随时可以删除这些偏好。",
+        "我们不会记录你阅读的福音段落、选择的礼仪传统或祈祷的时长。"
+      ]
+    },
+    "ru": {
+      "title": "Ваша конфиденциальность",
+      "paragraphs": [
+        "365hoy — ваше личное пространство для тишины, чтения и молитвы.",
+        "Вам не нужно создавать учётную запись. Мы не используем инструменты аналитики и отслеживающие файлы cookie, не показываем рекламу и не составляем профили пользователей.",
+        "Настройки сохраняются только на вашем устройстве и только по вашему желанию. Вы можете удалить их в любой момент.",
+        "Мы не записываем, какой отрывок из Евангелия вы читаете, какую богослужебную традицию выбираете и сколько времени посвящаете молитве."
+      ]
+    },
+    "ar": {
+      "title": "خصوصيتك",
+      "paragraphs": [
+        "365hoy مساحة شخصية للصمت والقراءة والصلاة.",
+        "لا تحتاج إلى إنشاء حساب. لا نستخدم أدوات التحليل أو ملفات تعريف الارتباط للتتبّع، ولا نعرض إعلانات أو ننشئ ملفات شخصية للمستخدمين.",
+        "لا تُحفظ تفضيلاتك إلا على جهازك وفقط إذا اخترت ذلك. يمكنك حذفها في أي وقت.",
+        "لا نسجّل أيّ مقطع من الإنجيل تقرأ، أو أيّ تقليد ليتورجي تختار، أو كم من الوقت تقضي في الصلاة."
+      ]
+    },
+    "he": {
+      "title": "הפרטיות שלך",
+      "paragraphs": [
+        "365hoy הוא מרחב אישי לשקט, לקריאה ולתפילה.",
+        "אין צורך ליצור חשבון. איננו משתמשים בכלי ניתוח נתונים או בעוגיות מעקב, איננו מציגים פרסומות ואיננו יוצרים פרופילים של משתמשים.",
+        "ההעדפות שלך נשמרות רק במכשיר שלך ורק לפי בחירתך. אפשר למחוק אותן בכל עת.",
+        "איננו מתעדים איזה קטע מהבשורה בחרת לקרוא, באיזו מסורת ליטורגית בחרת או כמה זמן הקדשת לתפילה."
+      ]
+    },
+    "syc": {
+      "title": "ܟܣܝܘܬܟ",
+      "paragraphs": [
+        "ܥܒܕܐ ܗܢܐ ܕܫܡܗ 365hoy ܐܬܪܐ ܗܘ ܠܟ ܒܠܚܘܕܝܟ ܠܫܠܝܘܬܐ ܘܠܩܪܝܢܐ ܘܠܨܠܘܬܐ.",
+        "ܠܐ ܣܢܝܩ ܐܢܬ ܕܬܟܬܘܒ ܫܡܟ. ܠܐ ܡܬܚܫܚܝܢܢ ܒܡܐܢ̈ܐ ܕܒܘܚܢܐ ܘܠܐ ܒܪ̈ܘܫܡܐ ܕܡܥܩܒܝܢ ܐܘܪܚܟ. ܠܐ ܡܚܘܝܢܢ ܟܪ̈ܘܙܘܬܐ ܕܬܓܘܪܬܐ ܘܠܐ ܡܟܢܫܝܢܢ ܡܘܕܥܢܘ̈ܬܐ ܥܠ ܥܝ̈ܕܝܟ.",
+        "ܓܒܝ̈ܬܟ ܡܬܢܛܪ̈ܢ ܒܡܐܢܟ ܒܠܚܘܕ ܐܢ ܨܒܐ ܐܢܬ. ܡܫܟܚ ܐܢܬ ܕܬܥܛܐ ܐܢܝܢ ܒܟܠ ܥܕܢ.",
+        "ܠܐ ܟܬܒܝܢܢ ܐܝܕܐ ܩܪܝܬܐ ܡܢ ܐܘܢܓܠܝܘܢ ܩܪܐ ܐܢܬ، ܐܘ ܐܝܢܐ ܛܟܣܐ ܕܥܕܬܐ ܓܒܐ ܐܢܬ، ܐܘ ܟܡܐ ܙܒܢܐ ܡܩܘܐ ܐܢܬ ܒܨܠܘܬܐ."
+      ]
+    },
+    "cop": {
+      "title": "Ⲡⲉⲕϩⲱⲡ",
+      "paragraphs": [
+        "365hoy ⲟⲩⲙⲁ ⲛⲁⲕ ⲡⲉ ⲙ̀ⲙⲁⲩⲁⲧⲕ ⲉⲭⲁⲣⲱⲕ ⲟⲩⲟϩ ⲉⲱϣ ⲟⲩⲟϩ ⲉⲉⲣⲡⲣⲟⲥⲉⲩⲭⲉⲥⲑⲉ.",
+        "Ⲙ̀ⲙⲟⲛ ⲭ̀ⲣⲓⲁ ⲛ̀ⲥϧⲁⲓ ⲙ̀ⲡⲉⲕⲣⲁⲛ. Ⲧⲉⲛⲭⲣⲱ ⲁⲛ ⲛ̀ϩⲁⲛⲥⲕⲉⲩⲟⲥ ⲛ̀ⲙⲉϣϯ ⲟⲩⲇⲉ ϩⲁⲛⲙⲏⲓⲛⲓ ⲉⲙⲟϣⲓ ⲛ̀ⲥⲱⲕ. Ⲧⲉⲛⲟⲩⲱⲛϩ ⲁⲛ ⲉⲃⲟⲗ ⲛ̀ϩⲁⲛⲕⲏⲣⲩⲅⲙⲁ ⲛ̀ⲉⲙⲡⲟⲣⲓⲁ ⲟⲩⲇⲉ ⲧⲉⲛⲥϧⲁⲓ ⲁⲛ ⲛ̀ⲛⲉⲕⲥⲱⲛⲧ.",
+        "Ⲁⲕϣⲁⲛⲟⲩⲱϣ ⲥⲉⲁⲣⲉϩ ⲉ̀ⲛⲉⲕⲥⲱⲧⲡ ϧⲉⲛ ⲡⲉⲕⲥⲕⲉⲩⲟⲥ ⲙ̀ⲙⲁⲩⲁⲧϥ. Ⲟⲩⲟⲛ ϣϫⲟⲙ ⲙ̀ⲙⲟⲕ ⲉⲫⲱⲧⲟⲩ ⲉⲃⲟⲗ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ.",
+        "Ⲧⲉⲛⲥϧⲁⲓ ⲁⲛ ϫⲉ ⲁϣ ⲙ̀ⲙⲉⲣⲟⲥ ⲛ̀ⲧⲉ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉⲧⲉⲕⲱϣ ⲙ̀ⲙⲟϥ، ⲓⲉ ⲁϣ ⲛ̀ⲧⲁⲝⲓⲥ ⲛ̀ⲧⲉ ϯⲉⲕⲕⲗⲏⲥⲓⲁ ⲉⲧⲉⲕⲥⲱⲧⲡ ⲙ̀ⲙⲟϥ، ⲓⲉ ⲟⲩⲏⲣ ⲛ̀ⲥⲏⲟⲩ ⲉⲧⲉⲕⲓ̀ⲣⲓ ⲙ̀ⲙⲟϥ ϧⲉⲛ ϯⲉⲩⲭⲏ."
+      ]
+    }
+  }
+}

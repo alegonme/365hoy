@@ -1,0 +1,35 @@
+365hoy — Peshitta, BFBS 1905; CrossWire module 2.0, 2020-02-08. Public Domain declared in module configuration. Courtesy John Richards. Source archive Peshitta.zip SHA-256 badce0aa0a9b70a9c81891ed48d5a9e86de1e24d12ad4ad378e060e03cabc7b9.
+Evidence: https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta
+https://www.crosswire.org/sword/copyright/ModInfoCopyright.jsp?modName=Peshitta
+Four Gospels only; frozen SWORD 2.0 OSIS payload; only validated empty chapter/div end markers removed for display, no other textual changes; grouped positions preserved; no SWORD runtime, Code2000 font, audio or graphics; JSON container.
+Open provenance issue: exact source of 2020 corrections not independently verified; no global public release approval; no assertion of font licence.
+Original configuration follows as source notice; listed software/font requirements are not part of this test.
+[Peshitta]
+ModDrv=zText
+DataPath=./modules/texts/ztext/peshitta/
+CompressType=ZIP
+BlockType=BOOK
+Encoding=UTF-8
+SourceType=OSIS
+SwordVersionDate=2020-02-08
+Lang=syr
+LCSH=Bible.Syriac
+MinimumVersion=1.5.9
+Versification=KJV
+Direction=RtoL
+Font=Code2000
+Description=Syriac Peshitta
+About=The Peshitta (Classical Syriac: ܦܫܺܝܛܬܳܐ‎ or ܦܫܝܼܛܬܵܐ pšīṭtā) is the standard version of the Bible for churches in the Syriac tradition. The text is that published by the British and Foreign Bible Society in 1905\par Public Domain\par Courtesy John Richards.
+About_fr=La Peshitta (syriaque (araméen) : ܦܫܝܛܬܐ) est la plus ancienne traduction syriaque de l'Ancien et du Nouveau Testament. L'Ancien Testament de la Peshitta a été traduit de l'hébreu. À l'exception du Diatessaron, le Nouveau Testament de la Peshitta a été traduit du grec (bien que cela soit contesté par quelques chercheurs). Le texte est publié par the British and Foreign Bible Society en 1905.
+TextSource=http://www.tertullian.org/rpearse/thesyriaclibrary/new_testament.htm or http://madenkha.net/holy_bible/
+DistributionLicense=Public Domain
+History_1.1=(2002-01-01) tagged as right to left
+Version=2.0
+History_2.0=(2020-02-08) New TextSource, fix emptyvss issues
+InstallSize=636941
+
+
+--- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
+Declaración PD específica CrossWire módulo 2.0 2020-02-08, edición BFBS 1905 y aviso exacto coincidente.
+Fuente exacta de correcciones digitales no resuelta; conservar crédito y retirar solo marcadores OSIS validados; no SWORD, Code2000 ni otros recursos.
+Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

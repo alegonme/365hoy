@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest a change that would improve the reader or make it more accessible.
+title: '[Feature] '
+body:
+- type: markdown
+  attributes:
+    value: |-
+      Please search existing issues first. Write in English and keep quoted text in its original language.
+
+      **Treat this report as public.** Leave out names, contact details, private prayer experiences and personal settings. Remove identifying details from screenshots. For security concerns, follow [the security policy](https://github.com/alegonme/365hoy/security/policy) and report privately.
+- type: textarea
+  id: need
+  attributes:
+    label: What is difficult today?
+    description: Describe a specific task using a fictional example if needed.
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: What would improve it?
+    description: Describe how the reader should work and how someone could tell the change helped.
+  validations:
+    required: true
+- type: textarea
+  id: considerations
+  attributes:
+    label: Alternatives or trade-offs
+    description: Mention any accessibility, privacy, language or offline considerations.
+  validations:
+    required: false

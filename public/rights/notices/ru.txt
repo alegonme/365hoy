@@ -1,0 +1,51 @@
+365hoy — Source and rights information
+
+Edition: Synodal Translation of the Holy Bible in Russian
+Credit: eBible (distributor); historical Synodal translation
+Rights status: Public domain declared by the distributor in the notice dated 2022-11-25. This is not a CC0 dedication or worldwide clearance.
+
+Edition record / reader: https://ebible.org/russyn/
+Licence or rights declaration:
+https://ebible.org/russyn/copyright.htm
+
+Source and provenance
+Source recorded for the frozen text: https://ebible.org/russyn/
+Source archive: russyn_vpl.zip
+Source archive SHA-256: e8f12f3f3e5856a859034ac5614a8a67d112c7afa59c2af9f42be46e45d68198
+Source notice / module date: 2022-11-25
+
+Use in 365hoy
+The four Gospels only; frozen VPL text in JSON, without changes to the text or inclusion of fonts, notes, layout or audio.
+
+Conditions and reservations
+The 2019 Haiola record identifies Orthodox academies and https://archive.org/details/RussianSynodalBible. Identity of that transcription with the 2022 revision has not been demonstrated. The project relies on the distributor's declaration for the identified text only; no other resources or worldwide rights are assumed.
+
+Original source notice follows.
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="haiola.css" type="text/css" />
+<meta name="viewport" content="initial-scale=1, width=device-width"/>
+<title>About russyn_vpl</title>
+</head>
+<body class="mainDoc"
+<p>This archive contains BIBLE TEXT ONLY. All formatting, paragraph breaks, notes, introductions, noncanonical section titles, etc., have been removed. The file ending "_vpl.txt" is designed for import into BibleWorks and similar Bible study programs. The file ending "_vpl.xml" contains the same information, but is in XML format and uses standard SIL/UBS book abbreviations.
+The file ending "_vpl.sql" contains the same information formatted to create a SQL data table.</p>
+<p>Check for updates and other Bible translations in this format at <a href='https:\\eBible.org\Scriptures\'>http:\\eBible.org\Scriptures\</a></p>
+<hr />
+<h1 class='gentium_plus'>Синодальный перевод</h1>
+<h2>Synodal Translation of the Holy Bible in Russian</h2>
+<p><a href='http://en.wikipedia.org/wiki/Public_domain'>Public Domain</a><br />
+Language: <a href='http://www.ethnologue.org/language/rus' class='gentium_plus' target='_blank'>русский (Russian)</a><br />
+</p>
+<p><br/>2022-11-25</p>
+
+</body></html>
+
+
+--- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
+Texto histórico sinodal y declaración PD específica de eBible del 25-11-2022 coincidente con aviso congelado; antecedente 2019.
+Nexo digital 2019–2022 no demostrado; se acepta internamente la declaración expresa del distribuidor para texto sin añadidos. No afirmar PD universal ni copiar otros recursos.
+Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

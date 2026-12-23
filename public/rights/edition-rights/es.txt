@@ -1,0 +1,29 @@
+365hoy — Source and rights information
+
+Edition: The Holy Bible in Simple Spanish (La Biblia en Español Sencillo), second edition, 2026
+Credit: Irma Flores / AudioBiblia.org
+Rights status: Public domain declared by the publisher for this edition. No CC0 designation or worldwide public-domain guarantee is asserted.
+
+Edition record / reader: https://audiobiblia.org/spabes_ab/spabes.htm
+Licence or rights declaration:
+https://audiobiblia.org/spabes_ab/copyright.htm
+
+Source and provenance
+Source recorded for the frozen text: https://audiobiblia.org/spabes_ab/spabes.htm
+Source archive: spabes_vpl.zip
+Source archive SHA-256: b5397717e5031db82ce6c595ae1d3803626aaa3d11ce8750b31d5d766b3568e1
+Source notice / module date: 2026-10-30
+
+Use in 365hoy
+The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
+
+Conditions and reservations
+Retain the credit to Irma Flores / AudioBiblia.org and the literal text; do not present the Bible text as original 365hoy content. The territorial scope of the declaration remains subject to reservations.
+
+About this document
+This is an English summary prepared by 365hoy from its preserved source record. It is not the publisher's original notice, an official translation, a new licence or a grant of rights by 365hoy. The original notices and applicable licence terms prevail. The project does not claim ownership of the Bible text or guarantee worldwide clearance. The source rights status does not establish rights in liturgical selections. Online records may change; they identify the source rather than certify byte-for-byte identity with the frozen archive.
+
+Preserved source record (in the application distribution and repository):
+rights/notices/es.txt
+Source record SHA-256: c8fe8804112e4e81ff47d90c0860031a1dd05508561ca308b7b273085358a7ce
+Further information: rights/NOTICES-AND-TERMS.txt

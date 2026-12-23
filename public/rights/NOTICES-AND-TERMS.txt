@@ -1,0 +1,224 @@
+365hoy — Notices, sources and terms of use
+
+1. The project and its original contributions
+365hoy is an independent contemplative initiative. It was conceived and directed by its founder with AI assistance. It does not imply affiliation, approval or endorsement by any church, publisher or institution. The original software is offered under the MIT License and original meditations and documentation under Creative Commons Attribution 4.0 International, only to the extent that the project holds rights it can grant. Attribution: 365hoy Project (https://365hoy.com/). Preserve the MIT copyright and permission notices; for CC BY 4.0, give appropriate credit, link the licence and indicate changes. The software is provided without warranty. No trademark rights are granted. Third-party materials retain their own applicable terms; the distribution is an aggregation, not a blanket relicensing.
+MIT: https://opensource.org/license/mit
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+2. Bible editions and credits
+The distributed texts contain only the four Gospels, selected from the identified frozen editions, with no translation or rewording by 365hoy. Text is stored in JSON; original physical groupings and documented textual boundaries are retained. For the VPL editions, outer whitespace is trimmed. For the Peshitta, only validated empty chapter/division end markers are removed for display. No audio, facsimiles or source archives are included. Noto Sans Coptic and Noto Sans Syriac are embedded under OFL 1.1. The online editions below identify the source; they are not claims of byte-for-byte identity with the current remote files.
+
+Spanish — La Biblia en Español Sencillo, second edition (2026), Irma Flores / AudioBiblia.org. Public domain declared by the publisher for this edition; no CC0 designation or guarantee of worldwide public-domain status is asserted. Edition: https://audiobiblia.org/spabes_ab/spabes.htm
+Publisher notice: https://audiobiblia.org/spabes_ab/copyright.htm
+Preserved source record: rights/notices/es.txt
+
+English — Berean Standard Bible (BSB), BSB Publishing, LLC / Berean Bible Translation Committee and collaborators. The holder's CC0 dedication and fallback terms apply to the text. Edition: https://ebible.org/engbsb/
+Publisher terms: https://berean.bible/terms.htm
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+Preserved source record: rights/notices/en.txt
+
+Chinese — Biblica® Open Chinese Contemporary Bible™ (Simplified Script), 2022. Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc. Edition: https://ebible.org/cmncbs/
+Publisher notice: https://ebible.org/cmncbs/copyright.htm
+Preserved source record: rights/notices/zh.txt
+
+Arabic — Biblica® Open New Arabic Version 2012 (Biblica® Ketab El Hayat Majani). Copyright © 1988, 1997, 2012 by Biblica, Inc. Edition: https://ebible.org/arbnav/
+Publisher source: https://open.bible/bibles/biblica-open-new-arabic-version-2012
+Preserved source record: rights/notices/ar.txt
+
+Hebrew — Biblica® Open Hebrew Living New Testament™, 2009. Copyright © 1979, 2009 by Biblica, Inc. Edition: https://ebible.org/heblb/
+Publisher source: https://www.ebible.org/Scriptures/details.php?id=heblb
+Preserved source record: rights/notices/he.txt
+
+For the three Biblica textual components, and any adaptations of those components, CC BY-SA 4.0 applies: https://creativecommons.org/licenses/by-sa/4.0/. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; they do not imply endorsement or grant permission to use a trademark for this product. The original publisher notices are retained unchanged in the distribution; the original copyright notices and applicable share-alike obligations must be preserved.
+
+Russian — Synodal Translation, eBible russyn, notice dated 2022-11-25. Public domain declared by the distributor; digital provenance and territorial scope remain subject to reservations. Edition: https://ebible.org/russyn/
+Notice: https://ebible.org/russyn/copyright.htm
+Preserved source record: rights/notices/ru.txt
+
+Classical Syriac — Syriac Peshitta, British and Foreign Bible Society (1905), CrossWire SWORD module 2.0 (2020-02-08), courtesy John Richards. Public domain declared in the module; the precise provenance of the 2020 corrections and territorial scope remain subject to reservations. Exact edition record: https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta
+Preserved source record: rights/notices/syc.txt
+
+Coptic — George Horner (ed.), The Coptic Version of the New Testament in the Northern Dialect (Bohairic), Oxford: Clarendon Press, 1898.
+Edition and facsimile catalogue: https://arc.dbs.org/data/scripture/COPNNT/index.html
+Rights status of historical edition: public domain as declared by Digital Bible Society in its edition record. This does not constitute a guarantee of worldwide clearance or a licence to unrelated digital editions or facsimiles.
+The four Gospels were digitised and reviewed for 365hoy Project from Horner's facsimile. CC BY 4.0 International applies only to original contributions to the digitisation that the project has the right to license: https://creativecommons.org/licenses/by/4.0/. This does not create rights in public-domain material or impose conditions on its independent use.
+Textual reservations: some readings, overlines, character encoding, boundaries and marginal provenance remain subject to uncertainty; printed omissions are identified and are not supplied from another edition. This is not a critical edition or a specialist certification.
+Suggested credit: George Horner (ed.), 1898; digitisation and review by 365hoy Project (https://365hoy.com/). See rights/ATTRIBUTION.txt.
+
+3. Other third-party sources and credits
+Historical Common Service Book (1917): General Synod, General Council and United Synod in the South; facsimile Princeton Theological Seminary / Internet Archive. Reference: https://archive.org/details/commonserviceboo00phil
+Book of Common Prayer (1979): The Episcopal Church, Church Publishing, certified January 2007 edition; institutional public-domain declaration of the BCP, not of the Revised Common Lectionary. Reference: https://www.episcopalchurch.org/wp-content/uploads/2021/02/book-of-common-prayer-2006.pdf
+Daily Office, Reuben L. Lillie (2018), MIT contributions to derived indexing and BCP cross-checks; rights/LICENSES/daily-office-MIT.txt.
+Coptic.IO, MIT adapted code and reference data; https://github.com/abanobmikaeel/coptic.io ; rights/LICENSES/coptic.io-main.txt. No NKJV text. Coptic.IO identifies a port of ICU cecal.cpp; the Unicode and earlier ICU notices are retained in rights/LICENSES/ICU-Unicode.txt; https://github.com/unicode-org/icu/blob/main/LICENSE.
+Orthocal, MIT contributions and JavaScript adaptation of calendar rules; https://github.com/brianglass/orthocal-python ; rights/LICENSES/orthocal-python-main.txt. Reference data are limited to operational fields; OCA and GOARCH source reservations remain.
+Orthodox Calendar, Paul Kachur, MIT, comparative reference for pericopes; rights/LICENSES/orthodox_calendar-master.txt. Full tables are not redistributed.
+LiturgicalCalendarAPI, Apache 2.0, reference data from licensed contributions; https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI ; rights/LICENSES/LiturgicalCalendarAPI-development.txt. Reference data have been transformed for this project; underlying selection reservations remain.
+Ambo Liturgical Calendars, MIT contributions and data; https://github.com/igorlaguiar/ambo-liturgical-calendars ; rights/LICENSES/ambo-liturgical-calendars-main.txt. Derived operational references, not translated titles or liturgical texts. Episcopal conference reading references are documented in the project source archive.
+Romcal, Julian Pereira (2018), MIT, indirect calendar reference via Ambo; rights/LICENSES/romcal-dev.txt. This is not a claim that the entire Romcal project is included.
+Maronite and Syro-Malabar sources: Maronite Ordo 2018–21 based on Bkerke 2004 and separate Syro-Malabar calendar series; sources and limitations are documented in the project source archive.
+
+Upstream licences do not automatically extend to underlying data that upstream projects cannot license. Attributing sources from Rome, Bkerke and the Syro-Malabar Synod does not imply institutional authorisation or sponsorship. Only references, keys, operational data and applicable licensed code are included, not complete lectionaries, facsimiles, rubrics, liturgical prayers or other underlying texts.
+
+4. Limits of use and reuse
+The liturgical calendars cover 2027–2100 and may differ from local practice, jurisdiction, later decisions or office options. They do not replace official liturgical books. Editorial and interface texts were prepared and reviewed with AI assistance without external specialist review; errors may remain, particularly in Classical Syriac and Coptic. The Peshitta is not Galilean Aramaic. The legal evaluation focuses on Spain and the EU and does not guarantee worldwide clearance or the absence of claims. Residual risks remain for the modern Roman, Maronite and Syro-Malabar selections, and the provenance and territorial scope of certain Bible texts. These statements do not grant rights held by others, replace necessary permissions or restrict rights independently granted under open licences.
+
+5. Attribution and documentation
+This English summary brings together notices, sources and terms without replacing the original notices or full licences. See LICENSE, LICENSE-CONTENT and the edition records and original licence texts in rights/. For attribution examples and reuse guidance, see rights/ATTRIBUTION.txt. Original notices and licence texts prevail where this summary differs. Each edition has a separate English source and rights summary in rights/edition-rights/; these are project-authored summaries, not replacements or official translations of the preserved source records. The project is designed for personal contemplation; it is not an official liturgical or scholarly authority.
+
+
+Noto Sans Coptic and Noto Sans Syriac, unmodified embedded fonts. Copyright Google Inc./Google LLC; SIL Open Font License 1.1. Full notice: rights/LICENSES/Noto-OFL-1.1.txt.
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Noto
+Upstream-Contact: https://github.com/googlei18n/noto-fonts/issues
+ http://groups.google.com/group/noto-font
+Source: https://github.com/googlei18n/noto-fonts
+
+Files: *
+Copyright:
+  2010,2012-2020, Google Inc.
+  2015-2020, Google LLC.
+License-Grant:
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+License: OFL-1.1
+
+Files:
+ debian/*
+Copyright:
+  2013-2020, Jonas Smedegaard <dr@jones.dk>
+  2020, Purism, SPC
+  2013, Vasudev Kamath <kamathvasudev@gmail.com>
+License-Grant:
+ This program is free software;
+ you can redistribute it and/or modify it
+ under the terms of the GNU General Public License
+ as published by the Free Software Foundation;
+ either version 3, or (at your option) any later version.
+License: GPL-3+
+
+Files:
+ debian/NotoMono/NotoMono-Regular.ttf
+Copyright:
+  2007, Google Inc.
+License-Grant:
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+License: OFL-1.1
+
+License: OFL-1.1
+ PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects,
+ to support the font creation efforts
+ of academic and linguistic communities,
+ and to provide a free and open framework
+ in which fonts may be shared and improved
+ in partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied,
+ modified and redistributed freely
+ as long as they are not sold by themselves.
+ The fonts, including any derivative works,
+ can be bundled, embedded,
+ redistributed and/or sold with any software
+ provided that any reserved names are not used
+ by derivative works.
+ The fonts and derivatives, however,
+ cannot be released under any other type of license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ "Font Software" refers to the set of files
+ released by the Copyright Holder(s) under this license
+ and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such
+ after the copyright statement(s).
+ .
+ "Original Version" refers to the collection
+ of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative
+ made by adding to, deleting, or substituting --
+ in part or in whole --
+ any of the components of the Original Version,
+ by changing formats
+ or by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer,
+ technical writer or other person
+ who contributed to the Font Software.
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge,
+ to any person obtaining a copy of the Font Software,
+ to use, study, copy, merge, embed, modify, redistribute,
+ and sell modified and unmodified copies of the Font Software,
+ subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,
+ in Original or Modified Versions,
+ may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software
+ may be bundled, redistributed and/or sold with any software,
+ provided that each copy contains the above copyright notice
+ and this license.
+ These can be included either as stand-alone text files,
+ human-readable headers or in the appropriate
+ machine-readable metadata fields within text or binary files
+ as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use
+ the Reserved Font Name(s)
+ unless explicit written permission is granted
+ by the corresponding Copyright Holder.
+ This restriction only applies to the primary font name
+ as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s)
+ or the Author(s) of the Font Software
+ shall not be used to promote,
+ endorse or advertise any Modified Version,
+ except to acknowledge the contribution(s)
+ of the Copyright Holder(s) and the Author(s)
+ or with their explicit written permission.
+ .
+ 5) The Font Software,
+ modified or unmodified, in part or in whole,
+ must be distributed entirely under this license,
+ and must not be distributed under any other license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void
+ if any of the above conditions are not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS",
+ WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+ INCLUDING BUT NOT LIMITED TO
+ ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+ INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+ THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+License: GPL-3+
+License-Reference: /usr/share/common-licenses/GPL-3

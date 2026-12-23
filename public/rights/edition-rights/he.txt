@@ -1,0 +1,30 @@
+365hoy — Source and rights information
+
+Edition: Biblica Open Hebrew Living New Testament, 2009
+Credit: Copyright © 1979, 2009 by Biblica, Inc.
+Rights status: CC BY-SA 4.0
+
+Edition record / reader: https://ebible.org/heblb/
+Licence or rights declaration:
+https://creativecommons.org/licenses/by-sa/4.0/
+https://www.ebible.org/Scriptures/details.php?id=heblb
+
+Source and provenance
+Source recorded for the frozen text: https://www.ebible.org/Scriptures/details.php?id=heblb
+Source archive: heblb_vpl.zip
+Source archive SHA-256: f7ceff02bec4b026cf924b98ee33a053b4dedeaf9bc86ad7a7242705c4107dca
+Source notice / module date: 2023-04-09
+
+Use in 365hoy
+The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
+
+Conditions and reservations
+The textual component and adaptations of that component are subject to CC BY-SA 4.0. Preserve copyright and source information, identify changes and distribute adaptations under the same licence. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; the original notice requires written permission for trademark use and removal of the trademark from derivative works. No endorsement or trademark permission is claimed for 365hoy. Pictures and other resources are outside the scope of this textual component. The original multilingual copyright and trademark statements remain in the preserved source notice.
+
+About this document
+This is an English summary prepared by 365hoy from its preserved source record. It is not the publisher's original notice, an official translation, a new licence or a grant of rights by 365hoy. The original notices and applicable licence terms prevail. The project does not claim ownership of the Bible text or guarantee worldwide clearance. The source rights status does not establish rights in liturgical selections. Online records may change; they identify the source rather than certify byte-for-byte identity with the frozen archive.
+
+Preserved source record (in the application distribution and repository):
+rights/notices/he.txt
+Source record SHA-256: ccba184528a4268ac6097ca3b064e516a5739a89f4b9cde0acabaf346bf18a45
+Further information: rights/NOTICES-AND-TERMS.txt

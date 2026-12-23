@@ -1,0 +1,45 @@
+365hoy — Source and rights information
+
+Edition: The Holy Bible in Simple Spanish (La Biblia en Español Sencillo), second edition, 2026
+Credit: Irma Flores / AudioBiblia.org
+Rights status: Public domain declared by the publisher for this edition. No CC0 designation or worldwide public-domain guarantee is asserted.
+
+Edition record / reader: https://audiobiblia.org/spabes_ab/spabes.htm
+Licence or rights declaration:
+https://audiobiblia.org/spabes_ab/copyright.htm
+
+Source and provenance
+Source recorded for the frozen text: https://audiobiblia.org/spabes_ab/spabes.htm
+Source archive: spabes_vpl.zip
+Source archive SHA-256: b5397717e5031db82ce6c595ae1d3803626aaa3d11ce8750b31d5d766b3568e1
+Source notice / module date: 2026-10-30
+
+Use in 365hoy
+The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
+
+Conditions and reservations
+Retain the credit to Irma Flores / AudioBiblia.org and the literal text; do not present the Bible text as original 365hoy content. The territorial scope of the declaration remains subject to reservations.
+
+Original source notice follows.
+
+About spabes_vpl
+This archive contains BIBLE TEXT ONLY. All formatting, paragraph breaks, notes, introductions, noncanonical section titles, etc., have been removed. The file ending "_vpl.txt" is designed for import into BibleWorks and similar Bible study programs. The file ending "_vpl.xml" contains the same information, but is in XML format and uses standard SIL/UBS book abbreviations.
+The file ending "_vpl.sql" contains the same information formatted to create a SQL data table.
+Check for updates and other Bible translations in this format at http:\\eBible.org\Scriptures\
+La Biblia en Español Sencillo 2026
+The Holy Bible in Simple Spanish, 2026
+Public Domain
+Language: Español (Spanish)
+Dialect: Latin America/Mexico
+Translation by: AudioBiblia.org
+La Biblia en Español Sencillo 2026
+traducido y editado por Irma Flores
+email: info@audiobiblia.org
+audiobiblia.org
+2026-10-30
+
+
+--- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
+Declaración del propio editor para segunda edición 2026, coincidente con aviso exacto de octubre 2026; no indicio contrario específico de esta edición.
+Renuncia no universal demostrada; preservar reconocimiento Irma Flores/AudioBiblia.org y literalidad; no afirmar CC0 ni licenciar texto como propio.
+Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

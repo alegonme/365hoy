@@ -1,0 +1,55 @@
+name: Bug report
+description: Report an error, broken interaction or display problem.
+title: '[Bug] '
+body:
+- type: markdown
+  attributes:
+    value: |-
+      Please search existing issues first. Write in English and keep quoted text in its original language.
+
+      **Treat this report as public.** Leave out names, contact details, private prayer experiences and personal settings. Remove identifying details from screenshots. For security concerns, follow [the security policy](https://github.com/alegonme/365hoy/security/policy) and report privately.
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: List the actions in order. Include a test date and itinerary if relevant.
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: What happened?
+    description: Describe the result and include any relevant error message with sensitive details removed.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What should have happened?
+  validations:
+    required: true
+- type: input
+  id: environment
+  attributes:
+    label: Browser and screen
+    description: For example, Safari on iOS in landscape, or Firefox on a 1366 × 768 screen. Omit serial
+      numbers and device names.
+  validations:
+    required: false
+- type: dropdown
+  id: language
+  attributes:
+    label: Language shown
+    options:
+    - Spanish
+    - English
+    - Simplified Chinese
+    - Arabic
+    - Russian
+    - Hebrew
+    - Classical Syriac
+    - Bohairic Coptic
+    - Multiple languages
+    - Unsure
+  validations:
+    required: true

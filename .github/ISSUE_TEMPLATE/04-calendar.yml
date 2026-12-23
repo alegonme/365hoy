@@ -1,0 +1,73 @@
+name: Liturgical calendar
+description: Report an unexpected daily reading, missing observance or calendar discrepancy.
+title: '[Calendar] '
+body:
+- type: markdown
+  attributes:
+    value: |-
+      Please search existing issues first. Write in English and keep quoted text in its original language.
+
+      **Treat this report as public.** Leave out names, contact details, private prayer experiences and personal settings. Remove identifying details from screenshots. For security concerns, follow [the security policy](https://github.com/alegonme/365hoy/security/policy) and report privately.
+- type: input
+  id: reading-date
+  attributes:
+    label: Reading date
+    description: Use the Gregorian date in YYYY-MM-DD format, even if the display uses another calendar.
+  validations:
+    required: true
+- type: dropdown
+  id: itinerary
+  attributes:
+    label: Reading itinerary
+    description: Select the option that reproduces the issue. No personal background is needed.
+    options:
+    - Postconciliar Roman
+    - Coptic
+    - Episcopal Anglican · BCP 1979
+    - Slavic Byzantine · Julian
+    - Greek Byzantine
+    - Maronite · Bkerké 2004
+    - Syro-Malabar
+    - Historical Lutheran · CSB 1917
+    - 365hoy selection
+    - Multiple itineraries
+    - Unsure
+  validations:
+    required: true
+- type: dropdown
+  id: display
+  attributes:
+    label: Date display calendar
+    options:
+    - Gregorian
+    - Traditional Chinese (lunisolar)
+    - Hebrew
+    - Tabular Hijri (civil)
+    - Julian
+    - Coptic
+    - Unsure
+  validations:
+    required: false
+- type: textarea
+  id: shown
+  attributes:
+    label: What did the reader show?
+    description: Give the displayed date, Gospel reference or unavailable message.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What did you expect?
+    description: Give the expected date, observance or passage. Mention any relevant regional calendar
+      or local exception without naming your parish.
+  validations:
+    required: true
+- type: textarea
+  id: source
+  attributes:
+    label: Supporting reference
+    description: A public source link or a publication title, edition and page is enough. Please do not
+      upload scans or entire passages.
+  validations:
+    required: false

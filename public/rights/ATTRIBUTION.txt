@@ -1,0 +1,80 @@
+365hoy — Attribution and reuse guide
+https://365hoy.com/
+
+This guide helps you acknowledge the work and its sources. It does not impose
+additional conditions or license rights not held by 365hoy Project. The
+applicable license and original notices control; where an item is in the public
+domain, credit is recommended as good scholarly practice, not imposed as a
+copyright condition.
+
+1. Original software (MIT)
+Keep the original copyright and MIT permission notice with copies or substantial
+portions of the software. Suggested accompanying credit:
+"Based on 365hoy by 365hoy Project (https://365hoy.com/).
+MIT License (https://opensource.org/license/mit). Changes: [describe changes]."
+Retain the complete LICENSE; the example is not a substitute for it.
+
+2. Original meditations and other original editorial contributions (CC BY 4.0)
+"Morning meditation for [date] on [Gospel reference], by 365hoy Project
+(https://365hoy.com/). CC BY 4.0 International
+(https://creativecommons.org/licenses/by/4.0/). Unchanged."
+
+Replace the session, date and reference with those of the work you used.
+For an adaptation, replace "Unchanged" with a description of your changes.
+The homepage shows the current day. Include a direct source link when available.
+Retain supplied copyright, licence
+and disclaimer notices as required. Do not imply endorsement. The licence only
+covers the rights the project can lawfully grant.
+
+3. Coptic Gospels (Horner)
+"George Horner (ed.), The Coptic Version of the New Testament in the Northern
+Dialect (Bohairic), Oxford: Clarendon Press, 1898.
+https://arc.dbs.org/data/scripture/COPNNT/index.html — Four Gospels digitised
+and reviewed for 365hoy Project (https://365hoy.com/).
+Original contributions to the digitisation, where licensable, are under
+CC BY 4.0 International (https://creativecommons.org/licenses/by/4.0/)."
+The historical edition is identified as public domain by Digital Bible Society.
+For the project digitisation, CC BY 4.0 International applies
+only to any licensable original contributions: https://creativecommons.org/licenses/by/4.0/
+Indicate modifications where applicable. This policy does not create copyright
+in a faithful transcription of public-domain material, restrict public-domain
+elements, or license third-party material.
+
+4. Bible editions from other sources
+Use the exact edition, copyright, source and licences in each edition's notice
+and preserve the required terms. Illustrative credits:
+- Spanish: La Biblia en Español Sencillo, 2nd edition (2026), Irma Flores /
+  AudioBiblia.org. Public domain declared by publisher.
+  https://audiobiblia.org/spabes_ab/copyright.htm
+- English: Berean Standard Bible, BSB Publishing, LLC / Berean Bible Translation
+  Committee and collaborators. CC0 1.0.
+  https://berean.bible/terms.htm ; https://creativecommons.org/publicdomain/zero/1.0/
+- Chinese: Biblica® Open Chinese Contemporary Bible™ (Simplified Script), 2022.
+  © 1979, 2005, 2007, 2011, 2022 Biblica, Inc. CC BY-SA 4.0.
+  https://ebible.org/cmncbs/
+- Arabic: Biblica® Open New Arabic Version 2012.
+  © 1988, 1997, 2012 Biblica, Inc. CC BY-SA 4.0.
+  https://open.bible/bibles/biblica-open-new-arabic-version-2012
+- Hebrew: Biblica® Open Hebrew Living New Testament™, 2009.
+  © 1979, 2009 Biblica, Inc. CC BY-SA 4.0.
+  https://www.ebible.org/Scriptures/details.php?id=heblb
+- Russian: Russian Synodal Bible, eBible russyn. Public domain declared by the distributor.
+  https://ebible.org/russyn/copyright.htm
+- Syriac: Syriac Peshitta, British and Foreign Bible Society (1905);
+  CrossWire module 2.0 (2020), courtesy John Richards. Public domain declared in module.
+  https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta
+
+For Biblica, retain the exact original notices, identify changes and license
+adaptations of the material under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+The original work by Biblica, Inc. is available for free at www.biblica.com
+and open.bible. For public-domain declarations, check the applicable territory
+and the specific source; 365hoy does not guarantee worldwide clearance.
+Other third-party code, calendar sources and fonts retain their own attribution
+and terms: see the combined notices and original licences.
+
+5. Identity
+Applicable rights in the name 365hoy, logo and other distinctive signs are
+reserved. Lawful attribution, nominative
+use and exercise of the applicable open licences are not restricted. Avoid
+suggesting that your reuse is official or endorsed by 365hoy Project.
