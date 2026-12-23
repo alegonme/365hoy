@@ -4,21 +4,34 @@ import { readFileSync } from 'node:fs';
 
 const read = path => readFileSync(path, 'utf8');
 const site = 'https://365hoy.com/';
+const projectCredit = text => text.match(/365hoy Project\s+\(([^()\s]+)\)/)?.[1];
+
+function sourceUrls(section) {
+  return Array.from(section.matchAll(/https?:\/\/[^\s)]+/g), match => new URL(match[0]));
+}
 
 test('project credits use the canonical domain and retain independent sources', () => {
   assert.equal(JSON.parse(read('package.json')).homepage, site);
-  assert(read('README.md').includes(site));
+  const links = [...read('README.md').matchAll(/\[365hoy\.com\]\(([^)\s]+)\)/g)];
+  assert.ok(links.length > 0);
+  for (const [, target] of links) assert.equal(target, site);
+
   const guide = read('dist/rights/ATTRIBUTION.txt');
   const sections = guide.split(/^\d+\. /m);
   assert.equal(sections.length, 6);
   for (const section of sections.slice(1, 4)) {
     const example = section.match(/"([^"]+)"/)?.[1];
-    assert(example?.includes(site));
-    assert(example.includes('365hoy Project'));
+    assert.ok(example);
+    assert.equal(projectCredit(example), site);
   }
-  assert(sections[3].includes('https://arc.dbs.org/data/scripture/COPNNT/index.html'));
-  assert(!sections[4].includes(site));
+  const horner = 'https://arc.dbs.org/data/scripture/COPNNT/index.html';
+  assert.ok(sourceUrls(sections[3]).some(url => url.href === horner));
+
+  const independent = sourceUrls(sections[4]);
+  assert.ok(independent.length > 0);
+  for (const url of independent) assert.notEqual(url.hostname, new URL(site).hostname);
+
   for (const file of ['NOTICES-AND-TERMS.txt', 'edition-rights/cop.txt']) {
-    assert(read('dist/rights/' + file).includes('365hoy Project (' + site + ')'));
+    assert.equal(projectCredit(read('dist/rights/' + file)), site);
   }
 });
