@@ -1,0 +1,30 @@
+365hoy — Source and rights information
+
+Edition: Berean Standard Bible (BSB)
+Credit: BSB Publishing, LLC; Berean Bible Translation Committee and collaborators
+Rights status: CC0 1.0 / public-domain dedication; the holder's 2023 declaration and fallback terms apply to the frozen text.
+
+Edition record / reader: https://ebible.org/engbsb/
+Licence or rights declaration:
+https://berean.bible/terms.htm
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source and provenance
+Source recorded for the frozen text: https://berean.bible/terms.htm
+Source archive: engbsb_vpl.zip
+Source archive SHA-256: 72ecd9e0131e82737b76e1f2d706c85771d6054b6350673f80f49c839133f45e
+Source notice / module date: 2026-10-30
+
+Use in 365hoy
+The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
+
+Conditions and reservations
+Source and credit are retained. The source notice records public-domain status; no byte-for-byte comparison with current remote files is claimed. Do not attribute project changes to the publisher.
+
+About this document
+This is an English summary prepared by 365hoy from its preserved source record. It is not the publisher's original notice, an official translation, a new licence or a grant of rights by 365hoy. The original notices and applicable licence terms prevail. The project does not claim ownership of the Bible text or guarantee worldwide clearance. The source rights status does not establish rights in liturgical selections. Online records may change; they identify the source rather than certify byte-for-byte identity with the frozen archive.
+
+Preserved source record (in the application distribution and repository):
+rights/notices/en.txt
+Source record SHA-256: 531c1fe3a7bfdae34cfd52abc2be620756ed9e7ba688fad44569345967ed0961
+Further information: rights/NOTICES-AND-TERMS.txt

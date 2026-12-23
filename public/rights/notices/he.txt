@@ -1,0 +1,78 @@
+365hoy — Source and rights information
+
+Edition: Biblica Open Hebrew Living New Testament, 2009
+Credit: Copyright © 1979, 2009 by Biblica, Inc.
+Rights status: CC BY-SA 4.0
+
+Edition record / reader: https://ebible.org/heblb/
+Licence or rights declaration:
+https://creativecommons.org/licenses/by-sa/4.0/
+https://www.ebible.org/Scriptures/details.php?id=heblb
+
+Source and provenance
+Source recorded for the frozen text: https://www.ebible.org/Scriptures/details.php?id=heblb
+Source archive: heblb_vpl.zip
+Source archive SHA-256: f7ceff02bec4b026cf924b98ee33a053b4dedeaf9bc86ad7a7242705c4107dca
+Source notice / module date: 2023-04-09
+
+Use in 365hoy
+The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
+
+Conditions and reservations
+The textual component and adaptations of that component are subject to CC BY-SA 4.0. Preserve copyright and source information, identify changes and distribute adaptations under the same licence. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; the original notice requires written permission for trademark use and removal of the trademark from derivative works. No endorsement or trademark permission is claimed for 365hoy. Pictures and other resources are outside the scope of this textual component. The original multilingual copyright and trademark statements remain in the preserved source notice.
+
+Original source notice follows.
+
+About heblb_vpl
+This archive contains BIBLE TEXT ONLY. All formatting, paragraph breaks, notes, introductions, noncanonical section titles, etc., have been removed. The file ending "_vpl.txt" is designed for import into BibleWorks and similar Bible study programs. The file ending "_vpl.xml" contains the same information, but is in XML format and uses standard SIL/UBS book abbreviations.
+The file ending "_vpl.sql" contains the same information formatted to create a SQL data table.
+Check for updates and other Bible translations in this format at http:\\eBible.org\Scriptures\
+Biblica®‎ ‫הברית החדשה/הדרך זכויות פתוחות
+The New Tesatment in Modern Hebrew: Biblica®‎ ‫הברית החדשה/הדרך זכויות פתוחות
+copyright © 2009 Biblica, Inc.
+Language: עברית (Hebrew)
+Dialect: Modern
+Contributor: Biblica, Inc.
+עבודה זאת זמינה תחת רישיון בין לאומי של
+Creative Commons Attribution-ShareAlike 4‪.0 International License (CC BY-SA).
+‫על מנת לראות העתק של רישיון ניתן לבקר זה באתר:
+http://creativecommons.org/licenses/by-sa/4‪.0
+‫או לשלוח מכתב לכתובת:
+Creative Commons, PO Box 1866, Mountain View, CA 94042, USA
+‫Biblica® הינו סמל מסחרי רשום מטעם ביבליקה ,בע״מ. על מנת להשתמש בסמל המסחרי הרשום Biblica®, יש צורך באישור בכתב מטעם ביבליקה, בע״מ. במסגרת תנאי הרישיון שלCC BY-SA , ניתן להעתיק ולהפיץ מחדש את עבודה זאת כל עוד אתה שומר על הסמל המסחרי הרשום Biblica® בשלומותו. במידה ואתה עורך העתק או מתרגם את עבודה זאת, ובזאת אתה יוצר עבודה מועתקת, עליך להסיר את הסמל המסחרי הרשום Biblica®. בעבודה המועתקת, עליך לציין את השינויים אשר ביצעת ולשייך את העבודה כדלקמן: ״העבודה המקורית מטעם ביבליקה, בע״מ זמינה בחינם באתר www.biblica.com www.open.bible
+הודעה על זכויות יוצרים חייבת להופיע בכותרת או בדף זכויות היוצרים‫ של העבודה כדלקמן:
+‫Biblica®‎ ‫הברית החדשה/הדרך זכויות פתוחות™‎
+‫זכויות יוצרים © 1979, 2009 על ידי ‫Biblica, Inc‎.‎
+Biblica® Open Hebrew Living New Testament™‎
+Copyright © 1979, 2009 by Biblica, Inc‎.‎®‎
+‏ ״ביבליקה״ הינו סמל מסחרי הרשום במשרד הפטנטים והסמלים המסחריים של ארה"ב מטעם ביבליקה בע"מ. השימוש ברשות.
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.‎
+חובה עליך גם להפוך את עבודתך המועתקת לזמינה תחת אותו‫ הרישיון (CC BY-SA).
+‫העבודה הזאת, במידה ואתה רוצה ליידע את ביבליקה בע"מ בנוגע לתרגום של עבודה זאת אשר ביצעת, נא ליצור אתנו קשר ב https://open.bible/contact-us.
+This work is made available under the Creative Commons Attribution-ShareAlike 4‪.0 International License (CC BY-SA). To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4‪.0 or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+‪Biblica® is a trademark registered by Biblica, Inc., and use of the Biblica® trademark requires the written permission of Biblica, Inc. Under the terms of the CC BY-SA license, you may copy and redistribute this unmodified work as long as you keep the Biblica® trademark intact. If you modify a copy or translate this work, thereby creating a derivative work, you must remove the Biblica® trademark. On the derivative work, you must indicate what changes you have made and attribute the work as follows: “The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.”
+‪Notice of copyright must appear on the title or copyright page of the work as follows:
+‫Biblica®‎ ‫הברית החדשה/הדרך זכויות פתוחות™‎
+‫זכויות יוצרים © 1979, 2009 על ידי ‫Biblica, Inc‎.‎
+Biblica® Open Hebrew Living New Testament™‎
+Copyright © 1979, 2009 by Biblica, Inc‎.‎®‎
+‏ ״ביבליקה״ הינו סמל מסחרי הרשום במשרד הפטנטים והסמלים המסחריים של ארה"ב מטעם ביבליקה בע"מ. השימוש ברשות.
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.‎
+‪You must also make your derivative work available under the same license (CC BY-SA).
+If you would like to notify Biblica, Inc. regarding your translation of this work, please contact us at https://open.bible/contact-us.
+This translation is made available to you under the terms of the
+Creative Commons Attribution Share-Alike license 4.0.
+You have permission to share and redistribute this Bible translation in any format and to make reasonable revisions and adaptations of this translation, provided that:
+You include the above copyright and source information.
+If you make any changes to the text, you must indicate that you did so in a way that makes it clear that the original licensor is not necessarily endorsing your changes.
+If you redistribute this text, you must distribute your contributions under the same license as the original.
+Pictures included with Scriptures and other documents on this site are licensed just for use with those Scriptures and documents.
+For other uses, please contact the respective copyright owners.
+Note that in addition to the rules above, revising and adapting God's Word involves a great responsibility to be true to God's Word. See Revelation 22:18-19.
+2023-04-09
+
+
+--- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
+Aviso textual congelado de Biblica CC BY-SA 4.0; expediente anterior identifica edición textual 1979/2009.
+La apertura directa del aviso web falló; copia original local verificada. No audio; atribución, formato, BY-SA y marca.
+Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

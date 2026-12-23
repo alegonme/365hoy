@@ -1,0 +1,30 @@
+365hoy — Source and rights information
+
+Edition: Biblica Open New Arabic Version (Ketab El Hayat Majani), 2012
+Credit: Copyright © 1988, 1997, 2012 by Biblica, Inc.
+Rights status: CC BY-SA 4.0
+
+Edition record / reader: https://ebible.org/arbnav/
+Licence or rights declaration:
+https://creativecommons.org/licenses/by-sa/4.0/
+https://open.bible/bibles/biblica-open-new-arabic-version-2012
+
+Source and provenance
+Source recorded for the frozen text: https://open.bible/bibles/biblica-open-new-arabic-version-2012
+Source archive: arbnav_vpl.zip
+Source archive SHA-256: 9dedaaee3bc973c8f915e671ef3b1e057e6d5b92e7f0f60f16c7d2bd0afbcf89
+Source notice / module date: 2025-04-25
+
+Use in 365hoy
+The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
+
+Conditions and reservations
+The textual component and adaptations of that component are subject to CC BY-SA 4.0. Preserve copyright and source information, identify changes and distribute adaptations under the same licence. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; the original notice requires written permission for trademark use and removal of the trademark from derivative works. No endorsement or trademark permission is claimed for 365hoy. Pictures and other resources are outside the scope of this textual component. The original multilingual copyright and trademark statements remain in the preserved source notice.
+
+About this document
+This is an English summary prepared by 365hoy from its preserved source record. It is not the publisher's original notice, an official translation, a new licence or a grant of rights by 365hoy. The original notices and applicable licence terms prevail. The project does not claim ownership of the Bible text or guarantee worldwide clearance. The source rights status does not establish rights in liturgical selections. Online records may change; they identify the source rather than certify byte-for-byte identity with the frozen archive.
+
+Preserved source record (in the application distribution and repository):
+rights/notices/ar.txt
+Source record SHA-256: b78728e1501243f07faad92447144c4b346a841b1410290cf27465ba9299c2c9
+Further information: rights/NOTICES-AND-TERMS.txt

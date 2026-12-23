@@ -1,0 +1,1718 @@
+/* 365hoy — SPDX-License-Identifier: MIT. See LICENSE. */
+:root {
+  --bg:#dce4df;
+  --sky:#f7f6ed;
+  --mid:#e9ede6;
+  --ink:#303c37;
+  --muted:#56635c;
+  --accent:#53695c;
+  --line:#bec9c0;
+  --light:#a7a37a;
+  --orb1:#f9edce;
+  --orb2:#77938b;
+  --halo:#c5c4a0;
+  --button:#354b40;
+  --buttonink:#fffdf6;
+  --ring:1;
+  --f:1;
+  color-scheme:light;
+}
+* {
+  box-sizing:border-box;
+}
+html,body {
+  margin:0;
+  min-height:100%;
+}
+body {
+  background:radial-gradient(ellipse at 50% 26%,var(--sky) 0%,var(--mid) 48%,var(--bg) 100%);
+  color:var(--ink);
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
+}
+button,a {
+  font:inherit;
+  color:inherit;
+}
+button {
+  cursor:pointer;
+}
+button:disabled {
+  cursor:default;
+}
+button:focus-visible,a:focus-visible {
+  outline:2px solid var(--accent);
+  outline-offset:4px;
+}
+a {
+  text-underline-offset:3px;
+}
+[hidden] {
+  display:none!important;
+}
+main {
+  height:100vh;
+  height:100dvh;
+  min-height:350px;
+  max-width:850px;
+  margin:auto;
+  display:grid;
+  grid-template-rows:auto minmax(0,1fr);
+  padding:max(12px,env(safe-area-inset-top)) 18px max(12px,env(safe-area-inset-bottom));
+  gap:0;
+}
+.identity {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  flex:none;
+}
+.brand {
+  background:none;
+  border:0;
+  padding:0;
+  display:block;
+}
+.brand .logo {
+  display:block;
+  width:clamp(96px, min(35vw,19dvh),190px);
+  height:auto;
+  color:var(--ink);
+  overflow:visible;
+}
+.logo .center {
+  fill:var(--light);
+  filter:drop-shadow(0 0 5px var(--light));
+}
+.date {
+  margin:4px 0 0;
+  text-align:center;
+  color:var(--muted);
+  font-size:clamp(12px,1.8dvh,15px);
+}
+.scene {
+  width:100%;
+  height:clamp(65px,21dvh,185px);
+  display:grid;
+  place-items:center;
+  position:relative;
+  isolation:isolate;
+  flex:none;
+  overflow:hidden;
+}
+.halo {
+  position:absolute;
+  width:clamp(120px,34dvh,310px);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:radial-gradient(circle,var(--halo) 0%,transparent 69%);
+  opacity:.36;
+  animation:none;
+}
+.orb {
+  position:relative;
+  width:clamp(42px,9dvh,84px);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:radial-gradient(circle at 36% 30%,var(--orb1),var(--orb2));
+  border:1px solid var(--light);
+  box-shadow:0 0 28px color-mix(in srgb,var(--halo),transparent 55%);
+}
+.panel {
+  min-height:0;
+  width:100%;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  gap:clamp(4px,1.3dvh,12px);
+}
+.homebody {
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(6px,2dvh,18px);
+  width:100%;
+}
+.reference {
+  color:var(--muted);
+  font-size:calc(14px * var(--f));
+  margin:0;
+}
+.reference strong {
+  display:block;
+  color:var(--ink);
+  font-size:calc(23px * var(--f));
+  font-weight:400;
+}
+.actions {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  width:min(100%,370px);
+  gap:12px;
+}
+.action {
+  border:1px solid #c6bda5;
+  background:#f6f1e5a6;
+  color:#403d32;
+  border-radius:18px;
+  min-height:clamp(48px,10dvh,86px);
+  padding:6px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:4px;
+  font-size:calc(16px * var(--f));
+}
+.action svg {
+  width:clamp(18px,3dvh,25px);
+  height:auto;
+}
+.action[data-mode=disconnect] {
+  background:#33483f;
+  color:#f5f3e9;
+  border-color:#33483f;
+}
+.action:disabled {
+  opacity:.48;
+}
+.note,.editorial {
+  font-size:calc(12px * var(--f));
+  line-height:1.45;
+  color:var(--muted);
+  max-width:450px;
+  margin:0;
+  text-wrap:pretty;
+}
+.subtle {
+  border:0;
+  background:transparent;
+  text-decoration:underline;
+  color:var(--muted);
+  font-size:calc(13px * var(--f));
+  padding:2px 8px;
+}
+.sample {
+  font-size:12px;
+  color:var(--muted);
+  margin:0;
+}
+.mode {
+  margin:0;
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.3;
+}
+.journey {
+  position:relative;
+  width:100%;
+  height:clamp(40px,6dvh,58px);
+  flex:none;
+  overflow:hidden;
+  mask-image:linear-gradient(90deg,transparent,black 8%,black 92%,transparent);
+}
+.track {
+  display:flex;
+  position:absolute;
+  align-items:center;
+  gap:clamp(12px,2.3vw,22px);
+  width:max-content;
+  left:0;
+  top:0;
+  height:100%;
+  white-space:nowrap;
+  transition:transform .6s cubic-bezier(.2,.7,.2,1);
+}
+.journey-item {
+  font-size:clamp(11px,1.7vw,14px);
+  color:var(--muted);
+  opacity:.76;
+  line-height:1.15;
+}
+.journey-item.active {
+  font-size:clamp(25px,5vw,40px);
+  font-weight:400;
+  letter-spacing:-.045em;
+  color:var(--ink);
+  opacity:1;
+}
+.step {
+  flex:1;
+  min-height:0;
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  outline:none;
+  gap:8px;
+}
+.step p {
+  font-size:calc(clamp(18px,3.4vw,25px) * var(--f));
+  line-height:1.52;
+  max-width:640px;
+  margin:0;
+  text-wrap:pretty;
+}
+.step p.secondary {
+  font-size:calc(15px * var(--f));
+  color:var(--muted);
+}
+.step .scripture {
+  font-family:Georgia,serif;
+  font-size:calc(clamp(18px,3.1vw,24px) * var(--f));
+  line-height:1.55;
+}
+.bottom {
+  width:min(100%,340px);
+  display:grid;
+  gap:8px;
+  flex:none;
+}
+.timer {
+  height:4px;
+  position:relative;
+  background:var(--line);
+  border-radius:5px;
+  overflow:hidden;
+}
+.timer-fill {
+  position:absolute;
+  inset:0;
+  background:var(--accent);
+  border-radius:5px;
+  transform-origin:center;
+}
+.next {
+  border:0;
+  border-radius:100px;
+  background:var(--button);
+  color:var(--buttonink);
+  min-height:clamp(44px,7dvh,54px);
+  padding:8px 18px;
+  font-weight:500;
+}
+.next:disabled {
+  opacity:.38;
+}
+.sr {
+  position:absolute;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+}
+.overflow-ok {
+  height:auto;
+  min-height:100dvh;
+  grid-template-rows:auto auto;
+}
+.overflow-ok .step {
+  min-height:max-content;
+}
+.overflow-ok .panel {
+  min-height:max-content;
+}
+.overflow-ok .homebody {
+  flex:initial;
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation:none!important;
+    transition:none!important;
+  }
+}
+@media(max-height:500px) {
+  main {
+    padding-top:7px;
+    padding-bottom:7px;
+  }
+  .brand .logo {
+    width:clamp(70px,16dvh,100px);
+  }
+  .scene {
+    height:clamp(42px,14dvh,68px);
+  }
+  .orb {
+    width:clamp(30px,8dvh,45px);
+  }
+  .date {
+    font-size:12px;
+  }
+  .journey {
+    height:36px;
+  }
+  .panel {
+    gap:3px;
+  }
+}
+.identity {
+  grid-area:1/1;
+  position:relative;
+  z-index:2;
+}
+.panel {
+  grid-area:2/1;
+  position:relative;
+  z-index:1;
+}
+.panel[inert] {
+  pointer-events:none;
+}
+.scene {
+  overflow:visible;
+  isolation:auto;
+}
+.halo {
+  width:clamp(145px,39dvh,340px);
+  background:radial-gradient(circle,color-mix(in srgb,var(--halo),transparent 24%) 0%,color-mix(in srgb,var(--halo),transparent 75%) 31%,transparent 67%);
+  opacity:.48;
+  pointer-events:none;
+}
+.orb {
+  border:0;
+  box-shadow:none;
+  border-radius:50%;
+  background:radial-gradient(circle at 37% 31%,var(--orb1) 0%,color-mix(in srgb,var(--orb1),var(--orb2) 32%) 34%,var(--orb2) 80%);
+  mask-image:radial-gradient(circle,black 0%,black 57%,rgba(0,0,0,.83) 65%,transparent 73%);
+  pointer-events:none;
+}
+.homebody {
+  justify-content:flex-start;
+  gap:clamp(6px,1.5dvh,13px);
+}
+.reference {
+  margin-top:clamp(5px,5dvh,44px);
+  text-align:center;
+  font-size:calc(14px * var(--f));
+}
+.reference strong {
+  font-size:calc(clamp(23px,4vw,30px) * var(--f));
+  line-height:1.3;
+  letter-spacing:-.025em;
+  margin-top:5px;
+}
+.actions {
+  margin-top:auto;
+  margin-bottom:clamp(4px,3dvh,26px);
+}
+.editorial {
+  padding-bottom:3px;
+}
+.note:not([hidden]) {
+  margin-bottom:2px;
+}
+@media(max-height:500px) {
+  .reference {
+    margin-top:2px;
+  }
+  .actions {
+    margin-bottom:0;
+  }
+  .halo {
+    width:clamp(80px,28dvh,170px);
+  }
+  .homebody {
+    gap:3px;
+  }
+  .reference strong {
+    margin-top:1px;
+  }
+  .editorial {
+    padding-bottom:0;
+  }
+}
+.overflow-ok .panel {
+  grid-area:2/1;
+}
+.overflow-ok .actions {
+  margin-top:8px;
+}
+.panel {
+  --f:1;
+}
+.panel.frozen {
+  position:fixed!important;
+  grid-area:auto!important;
+  z-index:3;
+  min-height:0!important;
+  max-height:none!important;
+  max-width:none!important;
+  margin:0!important;
+  pointer-events:none;
+}
+.editorial a {
+  color:inherit;
+}
+.homefooter {
+  flex:none;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:clamp(3px,1dvh,9px);
+  width:100%;
+}
+.languages {
+  display:flex;
+  justify-content:center;
+  gap:clamp(8px,2vw,18px);
+  align-items:center;
+}
+.languages button {
+  background:none;
+  border:0;
+  color:var(--muted);
+  font-size:12px;
+  padding:5px 4px;
+  line-height:1.3;
+  white-space:nowrap;
+  border-bottom:1px solid transparent;
+}
+.languages button[aria-pressed=true] {
+  color:var(--ink);
+  border-bottom-color:var(--accent);
+  font-weight:600;
+}
+.languages button:focus-visible {
+  outline-offset:1px;
+}
+html[lang^=zh] body {
+  font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;
+}
+html[lang^=zh] .step .scripture {
+  font-family:'Songti SC','Noto Serif CJK SC','SimSun',serif;
+}
+html[lang^=zh] .journey-item.active {
+  letter-spacing:.02em;
+}
+@media(max-height:500px) {
+  .homefooter {
+    gap:2px;
+  }
+  .languages button {
+    padding:2px 4px;
+    font-size:11px;
+  }
+}
+@property --core {
+  syntax:'<percentage>';
+  inherits:true;
+  initial-value:15%;
+}
+@property --spread {
+  syntax:'<percentage>';
+  inherits:true;
+  initial-value:35%;
+}
+body {
+  font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
+  letter-spacing:-.012em;
+  font-weight:400;
+}
+html[lang^=zh] body {
+  font-family:'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif;
+  letter-spacing:0;
+}
+.step .scripture {
+  font-family:'Source Serif 4',Georgia,'Times New Roman',serif;
+  line-height:1.6;
+  letter-spacing:0;
+}
+html[lang^=zh] .step .scripture {
+  font-family:'Noto Serif SC','Noto Serif CJK SC','Songti SC','SimSun',serif;
+  line-height:1.75;
+}
+.scene {
+  overflow:visible;
+  isolation:auto;
+  pointer-events:none;
+}
+.halo {
+  width:clamp(145px,39dvh,340px);
+  opacity:1;
+  animation:none;
+  transform:none;
+  background:radial-gradient(circle,color-mix(in srgb,var(--halo),transparent 58%) 0%,color-mix(in srgb,var(--halo),transparent 77%) 39%,transparent 72%);
+}
+.orb {
+  width:clamp(145px,39dvh,340px);
+  max-width:none;
+  position:absolute;
+  mask-image:none;
+  border:0;
+  box-shadow:none;
+  border-radius:50%;
+  background:radial-gradient(circle,var(--orb1) 0%,color-mix(in srgb,var(--orb1),var(--orb2) 42%) var(--core,15%),color-mix(in srgb,var(--orb2),transparent 52%) var(--spread,35%),transparent 70%);
+  opacity:var(--glow-opacity,.88);
+  transition:opacity 1.2s ease,--core 1.2s ease,--spread 1.2s ease;
+}
+.homebody {
+  position:relative;
+  justify-content:center;
+  gap:clamp(10px,2dvh,20px);
+}
+.reference {
+  margin:0;
+  line-height:1.4;
+}
+.reference strong {
+  margin-top:4px;
+  font-weight:450;
+}
+.actions {
+  margin-top:0;
+  margin-bottom:0;
+  gap:clamp(10px,2vw,16px);
+  width:min(100%,380px);
+}
+.action,.action[data-mode=disconnect] {
+  background:rgba(255,255,255,.13);
+  border:1px solid var(--accent);
+  color:var(--ink);
+  border-radius:100px;
+  min-height:clamp(48px,8.5dvh,70px);
+  flex-direction:row;
+  gap:8px;
+  transition:background .3s,box-shadow .3s;
+}
+.action svg {
+  flex:none;
+  width:22px;
+}
+.action:hover {
+  background:rgba(255,255,255,.36);
+  box-shadow:0 0 20px rgba(255,255,255,.1);
+}
+.homefooter {
+  gap:clamp(4px,1.2dvh,10px);
+}
+.editorial {
+  font-size:12px;
+  max-width:520px;
+  line-height:1.4;
+}
+.languages button {
+  min-height:32px;
+  padding:4px 8px;
+  font-size:13px;
+}
+.languages {
+  gap:clamp(5px,1.4vw,12px);
+}
+.about-link {
+  border:0;
+  background:none;
+  color:var(--muted);
+  font-size:12px;
+  text-decoration:underline;
+  text-underline-offset:3px;
+  padding:1px 8px;
+}
+.journey {
+  mask-image:linear-gradient(90deg,transparent,black 12%,black 88%,transparent);
+  height:clamp(40px,6dvh,58px);
+}
+.track {
+  transition:transform .72s cubic-bezier(.22,.75,.25,1);
+}
+.journey-item {
+  opacity:1;
+  font-size:clamp(11px,1.7vw,14px);
+  transition:color .65s ease,opacity .65s ease,transform .65s ease;
+}
+.journey-item.active {
+  opacity:1;
+  font-weight:450;
+  letter-spacing:-.035em;
+}
+.journey-item:not(.active) {
+  color:var(--muted);
+}
+.identity .brand,.identity .date,.session-copy,.journey,.step,.mode,.bottom {
+  opacity:1;
+}
+.journey-item {
+  transition:opacity .65s ease,transform .65s ease;
+}
+.step p {
+  font-size:calc(clamp(19px,3.4vw,25px) * var(--f));
+  line-height:1.55;
+}
+.step .scripture {
+  font-size:calc(clamp(19px,3.1vw,24px) * var(--f));
+}
+.step p.secondary {
+  font-size:calc(15px * var(--f));
+}
+.dialog {
+  width:min(92vw,440px);
+  max-height:90dvh;
+  overflow:auto;
+  border:1px solid #c0cbc0;
+  border-radius:24px;
+  background:#f3f5ef;
+  color:#303c37;
+  padding:26px;
+  box-shadow:0 16px 65px #17251c25;
+  text-align:left;
+}
+.dialog::backdrop {
+  background:#293c3470;
+  backdrop-filter:blur(5px);
+}
+.dialog h2 {
+  font-size:23px;
+  font-weight:500;
+  margin:0 0 12px;
+}
+.dialog p {
+  font-size:14px;
+  line-height:1.6;
+}
+.dialog label {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  font-size:15px;
+  margin:22px 0 8px;
+}
+.dialog input {
+  accent-color:#354b40;
+  margin-top:4px;
+  min-width:18px;
+  min-height:18px;
+}
+.dialog .done {
+  width:100%;
+  border:0;
+  border-radius:100px;
+  background:#354b40;
+  color:white;
+  padding:12px;
+  margin-top:14px;
+}
+.dialog a {
+  color:#354b40;
+}
+.dialog .detail {
+  color:#56635c;
+  font-size:13px;
+  margin:0 0 12px;
+}
+@media(max-height:500px) {
+  .halo,.orb {
+    width:clamp(80px,28dvh,170px);
+  }
+  .homebody {
+    gap:5px;
+  }
+  .languages button {
+    min-height:27px;
+    padding:2px 6px;
+  }
+  .homefooter {
+    gap:2px;
+  }
+  .editorial {
+    font-size:11px;
+  }
+  .action {
+    min-height:44px;
+  }
+  .reference strong {
+    margin-top:1px;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .orb,.track,.journey-item {
+    transition:none!important;
+  }
+}
+/* touch targets, local contrast support, and stable-contrast preference. */
+.languages button,.about-link,.subtle {
+  min-height:44px;
+  min-width:44px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:6px 8px;
+}
+.homefooter {
+  gap:0;
+}
+.dialog label {
+  min-height:44px;
+  align-items:center;
+}
+.dialog input {
+  flex:none;
+}
+.dialog .detail {
+  margin-top:0;
+}
+.dialog .done {
+  min-height:44px;
+}
+.next:disabled {
+  opacity:.65;
+}
+@media(forced-colors:active) {
+  .halo,.orb {
+    display:none;
+  }
+  .action,.next,.dialog {
+    border:1px solid ButtonText;
+  }
+  .journey {
+    mask-image:none;
+  }
+  .journey-item {
+    color:CanvasText;
+  }
+  .timer-fill {
+    background:Highlight;
+  }
+  .timer {
+    background:Canvas;
+    border:1px solid CanvasText;
+  }
+}
+/* explicitly identify provisional summaries without adding anything to the home screen. */
+.step .reading-notice {
+  font-family:inherit;
+  font-size:13px;
+  line-height:1.4;
+  color:var(--muted);
+  font-weight:400;
+}
+#aboutCredits h3 {
+  font-size:15px;
+  font-weight:600;
+  margin:20px 0 6px;
+}
+#aboutCredits p {
+  font-size:12px;
+  overflow-wrap:anywhere;
+}
+.step .scripture {
+  white-space:pre-line;
+}
+/* readable adaptive Scripture, using the full step area. */
+.step .scripture {
+  width:100%;
+  max-width:720px;
+  line-height:1.44;
+  text-wrap:wrap;
+  overflow-wrap:anywhere;
+  flex:none;
+}
+html[lang^=zh] .step .scripture {
+  line-height:1.6;
+}
+/* one optical treatment for the wordmark and all scene typography.
+   Preserve the glyph shape; never animate stroke thickness or a halo ring. */
+.brand .logo,.date,.mode,.reference,.note,.editorial,.subtle,.journey-item,.step p,.action-label,.languages button,.about-link {
+  filter:var(--glyph-halo,none);
+  text-shadow:none;
+  -webkit-text-stroke:0;
+}
+.next {
+  text-shadow:var(--button-edge,none);
+  -webkit-text-stroke:0;
+}
+@media(forced-colors:active) {
+  .brand .logo,.date,.mode,.reference,.note,.editorial,.subtle,.journey-item,.step p,.action-label,.languages button,.about-link {
+    filter:none;
+  }
+  .next {
+    text-shadow:none;
+  }
+}
+/* License section only; no change to meditation layout. */
+#aboutLicense {
+  margin:18px 0;
+  padding:12px 0;
+  border-top:1px solid #c5cec4;
+  border-bottom:1px solid #c5cec4;
+}
+#aboutLicense h3 {
+  font-size:15px;
+  font-weight:600;
+  margin:0 0 8px;
+}
+#aboutLicense p {
+  margin:8px 0;
+}
+/* a quiet superscript in the existing wordmark viewBox; no layout changes. */
+.logo .brand-year {
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-size:21px;
+  font-weight:400;
+  letter-spacing:1.15px;
+  opacity:.78;
+  pointer-events:none;
+}
+/* Arabic: preserve the Latin logo and symmetric geometry; mirror the reading journey. */
+html[dir=rtl] body {
+  font-family:'Noto Sans Arabic','Noto Sans','Segoe UI',Arial,sans-serif;
+}
+html[dir=rtl] .logo,html[dir=rtl] .languages {
+  direction:ltr;
+}
+html[dir=rtl] .track {
+  direction:rtl;
+}
+html[dir=rtl] .journey-item,html[dir=rtl] .journey-item.active,html[dir=rtl] .step p {
+  letter-spacing:0;
+}
+html[dir=rtl] .step p {
+  line-height:1.65;
+}
+html[dir=rtl] .step .scripture {
+  font-family:'Noto Naskh Arabic','Amiri','Traditional Arabic',Arial,serif;
+  line-height:1.65;
+  overflow-wrap:break-word;
+}
+html[dir=rtl] .dialog {
+  text-align:start;
+}
+.languages {
+  flex-wrap:wrap;
+  max-width:100%;
+}
+@media(max-width:360px) {
+  .languages {
+    gap:4px;
+  }
+  .languages button {
+    padding-inline:5px;
+  }
+}
+/* keep the seven language labels compact; independent bidi shaping. */
+.languages {
+  column-gap:clamp(5px,1.1vw,12px);
+  row-gap:0;
+  direction:ltr;
+}
+.languages button {
+  min-width:44px;
+}
+#syriacPending {
+  font-family:'Noto Sans Syriac','Estrangelo Edessa','Serto Jerusalem',sans-serif;
+  opacity:.7;
+  letter-spacing:0;
+}
+html[lang^=he] body {
+  font-family:'Noto Sans Hebrew','Arial Hebrew',Arial,sans-serif;
+  letter-spacing:0;
+}
+html[lang^=he] .step .scripture {
+  font-family:'Noto Serif Hebrew','David','Times New Roman',serif;
+  line-height:1.65;
+}
+html[dir=rtl] .reference strong {
+  letter-spacing:0;
+  unicode-bidi:plaintext;
+}
+@media(max-height:500px) {
+  .languages button {
+    min-height:30px;
+  }
+}
+/* accessible native disclosure and settings, no external fonts. */
+.dialog #settingsTitle {
+  font-size:16px;
+  font-weight:600;
+  margin:20px 0 4px;
+}
+.dialog #settings label {
+  margin:10px 0 4px;
+}
+.dialog #settings .select-label {
+  display:block;
+  min-height:0;
+  margin-top:16px;
+}
+.dialog select {
+  display:block;
+  width:100%;
+  min-height:44px;
+  font:inherit;
+  color:inherit;
+  background:#fffdf8;
+  border:1px solid #bac5b9;
+  border-radius:10px;
+  padding:8px;
+}
+.dialog details {
+  border-top:1px solid #c5cec3;
+  margin-top:12px;
+  padding-top:4px;
+}
+.dialog summary {
+  cursor:pointer;
+  font-size:15px;
+  font-weight:500;
+  min-height:44px;
+  padding-block:12px;
+}
+.dialog details p {
+  overflow-wrap:anywhere;
+}
+.dialog .done {
+  margin-top:18px;
+}
+.dialog #litDetail,.dialog #civilDetail {
+  font-size:12px;
+  margin-top:6px;
+}
+.dialog #translationDisclaimer {
+  font-size:14px;
+}
+.dialog summary:focus-visible,.dialog select:focus-visible {
+  outline:2px solid #53695c;
+  outline-offset:3px;
+}
+html[lang=syc] body,html[lang=syc] .step .scripture,button[lang=syc] {
+  font-family:'Noto Sans Syriac','Estrangelo Edessa','Serto Jerusalem','East Syriac Adiabene','FreeSans',sans-serif;
+}
+html[lang=syc] .step p {
+  line-height:1.6;
+}
+html[lang=syc] .date {
+  unicode-bidi:isolate;
+}
+html[lang=syc] .dialog p {
+  font-size:15px;
+}
+html[lang=syc] .step .scripture {
+  overflow-wrap:normal;
+}
+/* Integration v98: preserve palette, mark candidate/read-only and editorial gaps. */
+.track-name,.candidate-status {
+  margin:0;
+  color:var(--muted);
+  font-size:calc(11px * var(--f));
+  line-height:1.35;
+}
+.track-name {
+  font-weight:500;
+}
+.candidate-status {
+  font-size:10px;
+}
+.editorial-gap {
+  color:var(--muted);
+  font-family:system-ui,sans-serif;
+  font-style:normal;
+  font-size:.86em;
+  unicode-bidi:isolate;
+}
+.source-notice {
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  font-size:12px;
+}
+.session-details {
+  font-size:12px;
+  padding:0 6px;
+  flex:none;
+}
+#readingDetails p {
+  overflow-wrap:anywhere;
+}
+#readingDetails h3 {
+  margin:.5em 0;
+}
+.homebody {
+  gap:clamp(3px,1.1dvh,10px);
+}
+.step .reading-notice {
+  max-height:22vh;
+  overflow-y:auto;
+  flex:none;
+}
+.step .scripture {
+  white-space:pre-wrap;
+}
+.candidate-status {
+  padding-inline:6px;
+}
+.dialog {
+  max-height:85dvh;
+  overflow:auto;
+}
+.read-only .journey {
+  display:none;
+}
+.reading-active .reading-notice {
+  margin:0;
+}
+/* a quiet home screen and an always single-line language selector. */
+.reference-choice {
+  border:0;
+  background:none;
+  color:var(--ink);
+  font-size:calc(13px * var(--f));
+  line-height:1.45;
+  padding:8px 2px;
+  min-height:44px;
+  max-width:min(100%,560px);
+  cursor:pointer;
+  text-wrap:pretty;
+}
+.reference-choice .reference-status,.reference-choice .reference-continue {
+  display:block;
+}
+.reference-choice .reference-continue {
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.reference-reason {
+  margin:0;
+  max-width:390px;
+}
+#reference:focus {
+  outline:none;
+}
+#note {
+  max-width:380px;
+}
+.languages {
+  display:flex;
+  flex-wrap:nowrap;
+  gap:clamp(0px,1vw,10px);
+  width:max-content;
+  max-width:100%;
+  overflow-x:auto;
+  justify-content:safe center;
+  align-items:center;
+  padding:4px 2px;
+  scrollbar-width:thin;
+}
+.languages button {
+  flex:0 0 auto;
+  min-width:24px;
+  min-height:44px;
+  padding:5px clamp(2px,0.8vw,8px);
+  font-size:clamp(11px,3.15vw,13px);
+  white-space:nowrap;
+}
+.languages button:focus-visible {
+  outline-offset:-2px;
+}
+@media(max-width:390px) {
+  .languages {
+    gap:0;
+  }
+  .languages button {
+    padding-inline:2px;
+  }
+}
+/* Prevent intrinsic grid width or the decorative halo from widening a narrow viewport. */
+main {
+  grid-template-columns:minmax(0,1fr);
+}
+.panel,.homefooter,.identity,.homebody {
+  min-width:0;
+}
+@media(max-width:420px) {
+  .scene {
+    overflow:clip;
+  }
+  .languages {
+    gap:2px;
+  }
+  .languages button {
+    padding-inline:3px;
+  }
+}
+@media(max-width:340px) {
+  .languages {
+    gap:0;
+  }
+  .languages button {
+    padding-inline:2px;
+  }
+}
+/* Keep the original soft halo; cap its width instead of clipping the glow. */
+@media(max-width:420px) {
+  .scene {
+    overflow:visible;
+  }
+  .scene .halo,.scene .orb {
+    max-width:100%;
+  }
+}
+@media(max-width:340px) {
+  main {
+    padding-inline:10px;
+  }
+  .actions {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .action {
+    min-width:0;
+    font-size:calc(14px * var(--f));
+    gap:4px;
+    padding-inline:4px;
+  }
+  .action svg {
+    width:18px;
+  }
+}
+/* Fit the usable viewport before reducing text; no scroll in ordinary meditation.
+   Do not lock document overflow: zoom and exceptional sizes must remain accessible. */
+main {
+  min-height:0;
+  padding-inline:max(12px,env(safe-area-inset-left),env(safe-area-inset-right));
+}
+.identity,.panel,.homebody,.homefooter,.step,.bottom,.reference,.mode {
+  min-width:0;
+  max-width:100%;
+}
+.date,.mode,.reference,.note,.step p,.action-label {
+  overflow-wrap:anywhere;
+}
+.scene {
+  max-width:100%;
+}
+.scene .halo,.scene .orb {
+  max-width:100%;
+}
+.languages {
+  width:max-content;
+  max-width:100%;
+  gap:clamp(0px,.6vw,8px);
+  padding:0;
+  overflow:visible;
+  justify-content:center;
+}
+.languages button {
+  flex:0 0 auto;
+  min-width:0;
+  min-height:44px;
+  padding-inline:clamp(0px,.5vw,5px);
+  font-size:var(--lang-size,13px);
+}
+.action {
+  min-width:0;
+  gap:4px;
+  padding-inline:4px;
+}
+.actions {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+.step .reading-notice {
+  max-height:none;
+  overflow:visible;
+  overflow-wrap:anywhere;
+}
+.step .scripture {
+  overflow-wrap:anywhere;
+}
+.dialog {
+  max-width:calc(100% - 16px);
+  overflow-wrap:anywhere;
+}
+@media(max-width:340px) {
+  main {
+    padding-inline:max(8px,env(safe-area-inset-left),env(safe-area-inset-right));
+  }
+  .languages {
+    gap:0;
+  }
+  .languages button {
+    padding-inline:1px;
+  }
+  .action svg {
+    width:18px;
+  }
+}
+@media(max-height:650px) {
+  .scene {
+    height:clamp(32px,15dvh,100px);
+  }
+  .homebody {
+    gap:5px;
+  }
+  .homefooter {
+    gap:0;
+  }
+  .panel {
+    gap:4px;
+  }
+  .actions {
+    margin:0;
+  }
+  .action {
+    min-height:44px;
+  }
+  .brand .logo {
+    width:clamp(76px,16dvh,130px);
+  }
+}
+@media(max-height:480px) {
+  main {
+    padding-block:max(5px,env(safe-area-inset-top)) max(5px,env(safe-area-inset-bottom));
+  }
+  .identity {
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    gap:8px;
+    min-height:44px;
+  }
+  .identity .brand {
+    min-height:44px;
+  }
+  .identity .brand .logo {
+    width:76px;
+  }
+  .identity .date {
+    margin:0;
+    text-align:end;
+  }
+  .scene {
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    height:100%;
+    pointer-events:none;
+  }
+  .scene .halo,.scene .orb {
+    width:min(110px,30dvh);
+    opacity:.28;
+  }
+  .journey {
+    height:32px;
+  }
+  .journey-item.active {
+    font-size:clamp(20px,4vw,27px);
+  }
+  .panel {
+    gap:3px;
+  }
+  .homebody {
+    gap:4px;
+  }
+  .step {
+    gap:3px;
+  }
+  .step p {
+    line-height:1.35;
+  }
+  .note {
+    line-height:1.3;
+  }
+  .reference-choice {
+    padding-block:3px;
+  }
+  .languages button {
+    min-height:40px;
+  }
+  .about-link {
+    min-height:40px;
+  }
+  .bottom {
+    gap:3px;
+  }
+}
+/* Measured compact mode for long localized strings, small screens and browser chrome. */
+main.compact .identity {
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  min-height:44px;
+  padding-block:0;
+}
+main.compact .identity .brand {
+  min-height:44px;
+}
+main.compact .identity .brand .logo {
+  width:76px;
+}
+main.compact .identity .date {
+  margin:0;
+  text-align:end;
+}
+main.compact .scene {
+  display:none;
+}
+main.compact .panel,main.compact .homebody,main.compact .homefooter {
+  gap:3px;
+}
+main.compact .action {
+  min-height:44px;
+}
+main.compact .journey {
+  height:30px;
+}
+main.compact .journey-item.active {
+  font-size:clamp(20px,4vw,27px);
+}
+main.compact .step {
+  gap:3px;
+}
+main.compact .step p {
+  line-height:1.35;
+}
+main.compact .reference-choice {
+  padding-block:3px;
+}
+main.compact .note {
+  line-height:1.3;
+}
+main.compact .bottom {
+  gap:3px;
+}
+/* long auxiliary documents have explicit page controls and an always visible close button.
+   Native scrolling is retained as an accessibility fallback, not required for navigation. */
+.dialog[open] {
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  padding:clamp(10px,3vw,26px);
+  max-height:calc(100dvh - 16px);
+  min-height:0;
+  gap:6px;
+}
+.dialog h2 {
+  flex:none;
+  font-size:clamp(17px,4vw,23px);
+  line-height:1.25;
+  margin:0;
+  overflow-wrap:anywhere;
+}
+.dialog-pages {
+  flex:1 1 auto;
+  min-height:0;
+  min-width:0;
+  overflow-y:auto;
+  overflow-x:hidden;
+  scrollbar-width:none;
+  overscroll-behavior:contain;
+}
+.dialog-pages::-webkit-scrollbar {
+  display:none;
+}
+.dialog-pages:focus-visible {
+  outline:2px solid #53695c;
+  outline-offset:-2px;
+}
+.dialog-pages p,.dialog-pages a,.dialog-pages summary,.dialog-pages label {
+  overflow-wrap:anywhere;
+}
+.dialog-pages select {
+  max-width:100%;
+  min-width:0;
+}
+.dialog-footer {
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  flex:none;
+}
+.dialog-pagination {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+.dialog-pagination button {
+  background:transparent;
+  border:1px solid #53695c;
+  border-radius:100px;
+  padding:4px 8px;
+  min-height:44px;
+  font-size:13px;
+  overflow-wrap:anywhere;
+}
+.dialog-pagination button:disabled {
+  opacity:.42;
+}
+.dialog .dialog-footer .done {
+  margin:0;
+  min-height:44px;
+  padding:6px 12px;
+}
+@media(max-height:400px) {
+  .dialog[open] {
+    padding:10px;
+    gap:4px;
+  }
+  .dialog-pagination button,.dialog .dialog-footer .done {
+    min-height:38px;
+  }
+  .dialog-footer {
+    gap:4px;
+  }
+}
+/* Match the dynamic visible viewport; preserve browser zoom and accessible overflow. */
+html,body {
+  min-height:0;
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+/* use the available width for even inter-language spacing, without wrapping. */
+.languages {
+  width:100%;
+  max-width:500px;
+  justify-content:space-between;
+  gap:clamp(2px,1vw,8px);
+  padding:0;
+}
+@media(max-width:340px) {
+  .languages {
+    gap:2px;
+  }
+}
+/* About uses its native vertical scroll; keep the closing control outside the scrolling region. */
+#about .dialog-pages {
+  scrollbar-width:auto;
+  scrollbar-color:#9ca99e transparent;
+}
+#about .dialog-pages::-webkit-scrollbar {
+  display:block;
+  width:6px;
+}
+#about .dialog-pages::-webkit-scrollbar-thumb {
+  background:#9ca99e;
+  border-radius:8px;
+}
+#about #settingsTitle {
+  margin:8px 0 4px;
+}
+#about #litDetail,#about #civilDetail {
+  font-size:13px;
+}
+#about #aboutLicense h3,#about #aboutCredits h3 {
+  font-size:14px;
+  font-weight:600;
+  margin:12px 0 4px;
+}
+#about #aboutLicense h3 + p {
+  margin-top:0;
+}
+#about .edition-credit {
+  margin:12px 0;
+}
+#about .edition-meta {
+  display:block;
+  margin-top:3px;
+  font-size:12px;
+  line-height:1.45;
+  overflow-wrap:anywhere;
+}
+#about #aboutLicense a,#about #aboutCredits a {
+  overflow-wrap:anywhere;
+}
+/* Scripture uses one layout in both modes and at every viewport size.
+   The reading region alone grows/shrinks; page metadata and navigation stay anchored. */
+.reading-active .step {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:auto minmax(0,1fr) auto;
+  justify-items:center;
+  align-items:stretch;
+  gap:clamp(3px,1dvh,10px);
+}
+.reading-active .reading-heading,.reading-active .reading-footer {
+  width:100%;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:2px;
+}
+.reading-active .step .reading-reference {
+  font-size:clamp(15px,2.4vw,20px);
+  font-weight:500;
+  line-height:1.3;
+  color:var(--ink);
+  unicode-bidi:isolate;
+}
+.reading-active .reading-area {
+  width:100%;
+  max-width:720px;
+  min-height:0;
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.reading-active .step .scripture {
+  font-size:clamp(18px,3.1vw,24px);
+  margin:0;
+  flex:none;
+}
+.reading-active .step .reading-page {
+  font-size:13px;
+  line-height:1.3;
+  color:var(--muted);
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.reading-active .session-details {
+  min-height:44px;
+  line-height:1.3;
+  padding:2px 6px;
+  max-width:100%;
+}
+@media(max-height:400px) {
+  .reading-active .step {
+    gap:2px;
+  }
+  .reading-active .step .scripture {
+    font-size:17px;
+  }
+  .reading-active .step .reading-reference {
+    font-size:15px;
+  }
+  .reading-active .step .reading-notice {
+    font-size:11px;
+  }
+  .reading-active .reading-footer {
+    gap:0;
+  }
+}
+.reading-active.overflow-ok .step {
+  display:flex;
+  min-height:max-content;
+}
+.reading-active.overflow-ok .reading-area {
+  min-height:max-content;
+}
+/* The header follows the same responsive rules on home and all session steps.
+   At short heights or in measured compact mode it uses the shared horizontal
+   brand/date layout; the ordinary header remains centered. */
+main.session-active .panel {
+  gap:clamp(4px,1.3dvh,12px);
+}
+main.session-active .journey {
+  height:clamp(40px,6dvh,58px);
+}
+main.session-active .journey-item.active {
+  font-size:clamp(25px,5vw,40px);
+}
+main.session-active .bottom {
+  gap:8px;
+}
+main.session-active .timer[hidden] {
+  display:block!important;
+  visibility:hidden;
+}
+@media (min-height:481px) and (max-height:650px) {
+  main.session-active:not(.compact) .scene {
+    height:clamp(25px,10dvh,65px);
+  }
+}
+@media(max-height:650px) {
+  main.session-active .panel {
+    gap:4px;
+  }
+  main.session-active .bottom {
+    gap:3px;
+  }
+}
+@media(max-height:480px) {
+  main.session-active .panel {
+    gap:3px;
+  }
+  main.session-active .journey {
+    height:30px;
+  }
+  main.session-active .journey-item.active {
+    font-size:clamp(20px,4vw,27px);
+  }
+  main.session-active .reading-heading,.reading-active .reading-footer {
+    gap:0;
+  }
+  main.session-active .reading-reference {
+    font-size:15px;
+  }
+  main.session-active .step .reading-notice {
+    font-size:11px;
+    line-height:1.25;
+  }
+  main.session-active .step {
+    gap:2px;
+  }
+}
+/* The reading column must never widen its enclosing grid. */
+.reading-active .reading-area,.reading-active .reading-heading,.reading-active .reading-footer,.reading-active .scripture {
+  max-width:100%;
+  min-width:0;
+}
+.reading-active .reading-area {
+  max-width:720px;
+}
+/* reserve breathing room around the About scroll region. Keep focus rings
+   inside the clipping boundary and away from both classic and overlay scrollbars. */
+#about .dialog-pages {
+  margin-inline:-6px;
+  padding:6px 16px 8px;
+  scrollbar-gutter:stable;
+  scroll-padding-block:8px;
+}
+#about .dialog-pages :is(select,input,summary,a,button) {
+  scroll-margin-block:8px;
+}
+#about .dialog-pages select:focus {
+  outline:2px solid #53695c;
+  outline-offset:3px;
+}
+@media(forced-colors:active) {
+  #about .dialog-pages select:focus {
+    outline-color:Highlight;
+  }
+}
+html[lang=cop] body,html[lang=cop] .step .scripture,button[lang=cop] {
+  font-family:'Noto Sans Coptic','Antinoou','New Athena Unicode','FreeSerif',serif;
+  line-height:1.55;
+}
+.source-segment {
+  text-decoration:underline dotted;
+  text-underline-offset:.2em;
+}
+.languages {
+  flex-wrap:wrap;
+  justify-content:center;
+  max-width:100%;
+}
+@font-face {
+  font-family:'365hoy Noto Coptic';
+  src:url(./fonts/coptic.ttf) format('truetype');
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+@font-face {
+  font-family:'365hoy Noto Syriac';
+  src:url(./fonts/syriac.ttf) format('truetype');
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+html[lang=cop] body,html[lang=cop] .step .scripture,button[lang=cop] {
+  font-family:'365hoy Noto Coptic','Noto Sans Coptic','Antinoou',serif;
+}
+html[lang=syc] body,html[lang=syc] .step .scripture,button[lang=syc] {
+  font-family:'365hoy Noto Syriac','Noto Sans Syriac','Estrangelo Edessa',sans-serif;
+}
+
+#forget {
+  min-height:44px;
+  max-width:100%;
+  white-space:normal;
+  text-align:start;
+  overflow-wrap:anywhere;
+}
+#storageStatus:empty {
+  margin:0;
+}

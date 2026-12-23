@@ -1,0 +1,101 @@
+365hoy — Source and rights information
+
+Edition: Biblica Open New Arabic Version (Ketab El Hayat Majani), 2012
+Credit: Copyright © 1988, 1997, 2012 by Biblica, Inc.
+Rights status: CC BY-SA 4.0
+
+Edition record / reader: https://ebible.org/arbnav/
+Licence or rights declaration:
+https://creativecommons.org/licenses/by-sa/4.0/
+https://open.bible/bibles/biblica-open-new-arabic-version-2012
+
+Source and provenance
+Source recorded for the frozen text: https://open.bible/bibles/biblica-open-new-arabic-version-2012
+Source archive: arbnav_vpl.zip
+Source archive SHA-256: 9dedaaee3bc973c8f915e671ef3b1e057e6d5b92e7f0f60f16c7d2bd0afbcf89
+Source notice / module date: 2025-04-25
+
+Use in 365hoy
+The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
+
+Conditions and reservations
+The textual component and adaptations of that component are subject to CC BY-SA 4.0. Preserve copyright and source information, identify changes and distribute adaptations under the same licence. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; the original notice requires written permission for trademark use and removal of the trademark from derivative works. No endorsement or trademark permission is claimed for 365hoy. Pictures and other resources are outside the scope of this textual component. The original multilingual copyright and trademark statements remain in the preserved source notice.
+
+Original source notice follows.
+
+About arbnav_vpl
+This archive contains BIBLE TEXT ONLY. All formatting, paragraph breaks, notes, introductions, noncanonical section titles, etc., have been removed. The file ending "_vpl.txt" is designed for import into BibleWorks and similar Bible study programs. The file ending "_vpl.xml" contains the same information, but is in XML format and uses standard SIL/UBS book abbreviations.
+The file ending "_vpl.sql" contains the same information formatted to create a SQL data table.
+Check for updates and other Bible translations in this format at http:\\eBible.org\Scriptures\
+Ketab El Hayat Majani/كتاب الحياة مجانى
+Biblica® Open New Arabic Version 2012
+copyright © 1988, 1997, 2012 Biblica, Inc.® ح‫قوق الطبع
+Language: العربية (Arabic, Standard)
+Translation by: Biblica
+Contributor: Biblica, Inc.
+أتيح هذا العمل بموجب ترخيص دولي‫ (CC BY-SA)، كما يمكن الاطلاع على نسخة من هذا الترخيص بزيارة الرابط الإلكتروني: http://creativecommons.org/licenses/by-sa/4‪.0 أو من خلال إرسال خطاب للعنوان التالي: Creative Commons, PO Box 1866, Mountain View, CA 94042, USA
+‫Biblica® هي علامة تجارية مسجلة بواسطة مؤسسة بيبلكا، واستخدامها كعلامة تجارية يتطلب موافقة كتابية من المؤسسة وبموجب الشروط الواردة في الترخيص الدولي CC BY-SA. كما يجوز نسخ وإعادة توزيع هذا العمل دون أي تعديل طالما تبقي على العلامة التجارية لبيبلكا صحيحة دون مساس.
+‫إذا أجري أي تعديل لنسخة ما أو ترجمة هذا العمل مما يوجد عمل مشتق (من النسخة الأصلية) فلابد من إزالة العلامة التجارية Biblica® لبيبلكا. كما يلزم الإشارة إلى التغييرات التي أجريت على الأصل ووصف العمل المشتق بما يلي: "بيبلكا تمتلك حقوق العمل الأصلي والذي يتوفر للتحميل المجاني من خلال موقع بيبلكا : www.biblica.com and open.bible."
+يجب أن يظهر الإشعار الخاص بحقوق التأليف والنشر على صفحة العنوان أو صفحة‫ حقوق التأليف والنشر في العمل على النحو التالي:
+كتاب الحياة مجانى
+ح‫قوق الطبع © 1988، 1997، 2012 Biblica, Inc.®‎
+Biblica® Open New Arabic Version
+Biblica® Ketab El Hayat Majani
+‪‪Copyright © 1988, 1997, 2012 by Biblica, Inc.®‎
+‫Biblica علامة تجارية مسجلة في مكتب براءات الاختراع والعلامات التجارية في الولايات المتحدة من خلال هيئة بيبليكا. ولا يحق استخدامها إلا بإذن مسبق.
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.‏
+كما يتعين إدراج العمل المشتق من الأصل أيضًا تحت مظلة نفس الترخيص‫.
+‫إذا كنت ترغب في إبلاغ مؤسسة ببليكا بشأن ترجمة هذا العمل، يرجى الاتصال بنا من خلال الرابط: https://open.bible/contact-us.
+‪This work is made available under the Creative Commons Attribution-ShareAlike 4‪.0 International License (CC BY-SA). To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4‪.0 or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+‪Biblica® is a trademark registered by Biblica, Inc., and use of the Biblica® trademark requires the written permission of Biblica, Inc. Under the terms of the CC BY-SA license, you may copy and redistribute this unmodified work as long as you keep the Biblica® trademark intact. If you modify a copy or translate this work, thereby creating a derivative work, you must remove the Biblica® trademark. On the derivative work, you must indicate what changes you have made and attribute the work as follows: “The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.”
+‪Notice of copyright must appear on the title or copyright page of the work as follows:
+كتاب الحياة مجانى
+ح‫قوق الطبع © 1988، 1997، 2012 Biblica, Inc.®‎
+Biblica® Open New Arabic Version
+Biblica® Ketab El Hayat Majani
+‪‪Copyright © 1988, 1997, 2012 by Biblica, Inc.®‎
+‫Biblica ‮علامة تجارية مسجلة في مكتب براءات الاختراع والعلامات التجارية في الولايات المتحدة من خلال هيئة بيبليكا. ولا يحق استخدامها إلا بإذن مسبق.
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.‏
+‪You must also make your derivative work available under the same license (CC BY-SA).
+‪If you would like to notify Biblica, Inc. regarding your translation of this work, please contact us at https://open.bible/contact-us.
+أتيح هذا العمل بموجب ترخيص دولي‫ (CC BY-SA)، كما يمكن الاطلاع على نسخة من هذا الترخيص بزيارة الرابط الإلكتروني: http://creativecommons.org/licenses/by-sa/4‪.0 أو من خلال إرسال خطاب للعنوان التالي: Creative Commons, PO Box 1866, Mountain View, CA 94042, USA
+‫Biblica® هي علامة تجارية مسجلة بواسطة مؤسسة بيبلكا، واستخدامها كعلامة تجارية يتطلب موافقة كتابية من المؤسسة وبموجب الشروط الواردة في الترخيص الدولي CC BY-SA. كما يجوز نسخ وإعادة توزيع هذا العمل دون أي تعديل طالما تبقي على العلامة التجارية لبيبلكا صحيحة دون مساس.
+‫إذا أجري أي تعديل لنسخة ما أو ترجمة هذا العمل مما يوجد عمل مشتق (من النسخة الأصلية) فلابد من إزالة العلامة التجارية Biblica® لبيبلكا. كما يلزم الإشارة إلى التغييرات التي أجريت على الأصل ووصف العمل المشتق بما يلي: "بيبلكا تمتلك حقوق العمل الأصلي والذي يتوفر للتحميل المجاني من خلال موقع بيبلكا : www.biblica.com and open.bible."
+يجب أن يظهر الإشعار الخاص بحقوق التأليف والنشر على صفحة العنوان أو صفحة‫ حقوق التأليف والنشر في العمل على النحو التالي:
+كتاب الحياة مجانى
+ح‫قوق الطبع © 1988، 1997، 2012 Biblica, Inc.®‎
+Biblica® Open New Arabic Version
+Biblica® Ketab El Hayat Majani
+‪‪Copyright © 1988, 1997, 2012 by Biblica, Inc.®‎
+‫Biblica علامة تجارية مسجلة في مكتب براءات الاختراع والعلامات التجارية في الولايات المتحدة من خلال هيئة بيبليكا. ولا يحق استخدامها إلا بإذن مسبق.
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.‏
+كما يتعين إدراج العمل المشتق من الأصل أيضًا تحت مظلة نفس الترخيص‫.
+‫إذا كنت ترغب في إبلاغ مؤسسة ببليكا بشأن ترجمة هذا العمل، يرجى الاتصال بنا من خلال الرابط: https://open.bible/contact-us.
+‪This work is made available under the Creative Commons Attribution-ShareAlike 4‪.0 International License (CC BY-SA). To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4‪.0 or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+‪Biblica® is a trademark registered by Biblica, Inc., and use of the Biblica® trademark requires the written permission of Biblica, Inc. Under the terms of the CC BY-SA license, you may copy and redistribute this unmodified work as long as you keep the Biblica® trademark intact. If you modify a copy or translate this work, thereby creating a derivative work, you must remove the Biblica® trademark. On the derivative work, you must indicate what changes you have made and attribute the work as follows: “The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.”
+‪Notice of copyright must appear on the title or copyright page of the work as follows:
+كتاب الحياة مجانى
+ح‫قوق الطبع © 1988، 1997، 2012 Biblica, Inc.®‎
+Biblica® Open New Arabic Version
+Biblica® Ketab El Hayat Majani
+‪‪Copyright © 1988, 1997, 2012 by Biblica, Inc.®‎
+‫Biblica ‮علامة تجارية مسجلة في مكتب براءات الاختراع والعلامات التجارية في الولايات المتحدة من خلال هيئة بيبليكا. ولا يحق استخدامها إلا بإذن مسبق.
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.‏
+‪You must also make your derivative work available under the same license (CC BY-SA).
+‪If you would like to notify Biblica, Inc. regarding your translation of this work, please contact us at https://open.bible/contact-us.
+This translation is made available to you under the terms of the
+Creative Commons Attribution Share-Alike license 4.0.
+You have permission to share and redistribute this Bible translation in any format and to make reasonable revisions and adaptations of this translation, provided that:
+You include the above copyright and source information.
+If you make any changes to the text, you must indicate that you did so in a way that makes it clear that the original licensor is not necessarily endorsing your changes.
+If you redistribute this text, you must distribute your contributions under the same license as the original.
+Pictures included with Scriptures and other documents on this site are licensed just for use with those Scriptures and documents.
+For other uses, please contact the respective copyright owners.
+Note that in addition to the rules above, revising and adapting God's Word involves a great responsibility to be true to God's Word. See Revelation 22:18-19.
+2025-04-25
+
+
+--- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
+Aviso textual exacto de Biblica y licencia CC BY-SA 4.0 corroborados.
+Identificar modificaciones de formato, conservar atribución y misma licencia del módulo; marca solo como identificación de fuente.
+Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

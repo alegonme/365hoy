@@ -1,0 +1,83 @@
+365hoy — Source and rights information
+
+Edition: Biblica Open Chinese Contemporary Bible (Simplified Script), 2022
+Credit: Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc.
+Rights status: CC BY-SA 4.0
+
+Edition record / reader: https://ebible.org/cmncbs/
+Licence or rights declaration:
+https://creativecommons.org/licenses/by-sa/4.0/
+https://ebible.org/cmncbs/copyright.htm
+
+Source and provenance
+Source recorded for the frozen text: https://preview.open.bible/bibles/chinese_mandarin_simplified-biblica-text-bible
+Source archive: cmncbs_vpl.zip
+Source archive SHA-256: dfdf45fd409dc8faaaf91bf6d2d3f9e9000a29826042001b4b29adc940c60104
+Source notice / module date: 2025-05-01
+
+Use in 365hoy
+The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
+
+Conditions and reservations
+The textual component and adaptations of that component are subject to CC BY-SA 4.0. Preserve copyright and source information, identify changes and distribute adaptations under the same licence. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; the original notice requires written permission for trademark use and removal of the trademark from derivative works. No endorsement or trademark permission is claimed for 365hoy. Pictures and other resources are outside the scope of this textual component. The original multilingual copyright and trademark statements remain in the preserved source notice.
+
+Original source notice follows.
+
+About cmncbs_vpl
+This archive contains BIBLE TEXT ONLY. All formatting, paragraph breaks, notes, introductions, noncanonical section titles, etc., have been removed. The file ending "_vpl.txt" is designed for import into BibleWorks and similar Bible study programs. The file ending "_vpl.xml" contains the same information, but is in XML format and uses standard SIL/UBS book abbreviations.
+The file ending "_vpl.sql" contains the same information formatted to create a SQL data table.
+Check for updates and other Bible translations in this format at http:\\eBible.org\Scriptures\
+Biblica® 圣经当代译本开放资源
+Chinese, Mandarin: Biblica® 圣经当代译本开放资源 Open Contemporary Bible, simplified scrip
+copyright © 1979,2005,2007,2011,2022 Biblica, Inc.
+Language: 中文 (Mandarin Chinese)
+Dialect: Simplified
+Contributor: Biblica, Inc.
+Biblica® 圣经当代译本™开放资源
+版权所有©1979, 2005, 2007, 2011, 2022 Biblica, Inc.
+Biblica® Open Chinese Contemporary Bible™ (Simplified Script)
+Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc.
+“Biblica”是国际圣经协会在美国专利和商标局注册的商标。获得授权使用。
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.
+――――――
+Creative Commons License
+本《圣经/新约/音频》或“作品”是按照知识共享协议-同样分享4.0国际许可证（CC BY-SA）提供的。许可证详情，请访问https://creativecommons.org/licenses/by-sa/4.0，或发邮件到Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+“Biblica”是国际圣经协会注册的商标。若使用Biblica®商标，必须先获得国际圣经协会的书面许可。只要保持内容不变，包括“Biblica®”商标，就可以获准拷贝和分发本作品。改变或翻译本作品将产生衍生作品，生产方需要删除Biblica®商标。若出版衍生作品，则必须在可查阅的地方，如网站列出修改内容。也必须提供原作品的来源：原作品属于国际圣经协会，“在www.biblica.com and open.bible可以免费使用.”
+无论是保持本作品原貌，还是创造了衍生作品，必须在作品书名页或版权页写上如下版权声明：
+Biblica® 圣经当代译本™开放资源
+版权所有©1979, 2005, 2007, 2011, 2022 Biblica, Inc.
+Biblica® Open Chinese Contemporary Bible™ (Simplified Script)
+Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc.
+“Biblica”是国际圣经协会在美国专利和商标局注册的商标。获得授权使用。
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.
+必须同意按照同样的许可证（CC BY-SA）和规则提供您的衍生作品。
+如果想通知国际圣经协会有关您对本作品的翻译，请通过https://open.bible/#feedback联系我们。
+――――――
+This work is made available under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA). To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0 or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+Biblica® is a trademark registered by Biblica, Inc., and use of the Biblica® trademark requires the written permission of Biblica, Inc. Under the terms of the CC BY-SA license, you may copy and redistribute this unmodified work as long as you keep the Biblica® trademark intact. If you modify a copy or translate this work, thereby creating a derivative work, you must remove the Biblica® trademark. On the derivative work, you must indicate what changes you have made and attribute the work as follows: “The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.”
+Notice of copyright must appear on the title or copyright page of the work as follows:
+Biblica® 圣经当代译本™开放资源
+版权所有©1979, 2005, 2007, 2011, 2022 Biblica, Inc.
+Biblica® Open Chinese Contemporary Bible™ (Simplified Script)
+Copyright © 1979, 2005, 2007, 2011, 2022 by Biblica, Inc.
+“Biblica”是国际圣经协会在美国专利和商标局注册的商标。获得授权使用。
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.
+You must also make your derivative work available under the same license (CC BY-SA).
+If you would like to notify Biblica, Inc. regarding your translation of this work, please contact us at https://open.bible/#feedback.
+“Biblica” is a trademark registered in the United States Patent and Trademark Office by Biblica, Inc. Used with permission.
+This translation is made available to you under the terms of the
+Creative Commons Attribution Share-Alike license 4.0.
+You have permission to share and redistribute this Bible translation in any format and to make reasonable revisions and adaptations of this translation, provided that:
+You include the above copyright and source information.
+If you make any changes to the text, you must indicate that you did so in a way that makes it clear that the original licensor is not necessarily endorsing your changes.
+If you redistribute this text, you must distribute your contributions under the same license as the original.
+Pictures included with Scriptures and other documents on this site are licensed just for use with those Scriptures and documents.
+For other uses, please contact the respective copyright owners.
+Note that in addition to the rules above, revising and adapting God's Word involves a great responsibility to be true to God's Word. See Revelation 22:18-19.
+2025-05-01
+
+
+--- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
+Aviso textual exacto de Biblica y licencia CC BY-SA 4.0 corroborados.
+Identificar modificaciones de formato, conservar atribución y misma licencia del módulo; marca solo como identificación de fuente.
+Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

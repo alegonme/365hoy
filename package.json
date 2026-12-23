@@ -1,0 +1,17 @@
+{
+  "name": "365hoy",
+  "homepage": "https://365hoy.com/",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "npm run build && node --test tests/*.test.js",
+    "check": "node tools/security.js && npm test && node tools/verify.js"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
