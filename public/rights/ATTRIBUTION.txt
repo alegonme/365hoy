@@ -68,8 +68,8 @@ For Biblica, retain the exact original notices, identify changes and license
 adaptations of the material under CC BY-SA 4.0:
 https://creativecommons.org/licenses/by-sa/4.0/
 The original work by Biblica, Inc. is available for free at www.biblica.com
-and open.bible. For public-domain declarations, check the applicable territory
-and the specific source; 365hoy does not guarantee worldwide clearance.
+and open.bible. Public-domain status can vary by jurisdiction. Check
+the specific edition and the law that applies where you plan to use it.
 Other third-party code, calendar sources and fonts retain their own attribution
 and terms: see the combined notices and original licences.
 

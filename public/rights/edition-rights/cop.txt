@@ -2,7 +2,7 @@
 
 Coptic — George Horner (ed.), The Coptic Version of the New Testament in the Northern Dialect (Bohairic), Oxford: Clarendon Press, 1898.
 Edition and facsimile catalogue: https://arc.dbs.org/data/scripture/COPNNT/index.html
-Rights status of historical edition: public domain as declared by Digital Bible Society in its edition record. This does not constitute a guarantee of worldwide clearance or a licence to unrelated digital editions or facsimiles.
+Rights status of historical edition: public domain as declared by Digital Bible Society in its edition record. Public-domain status may vary by jurisdiction. Check the terms for any separate digital edition or facsimile.
 The four Gospels were digitised and reviewed for 365hoy Project from Horner's facsimile. CC BY 4.0 International applies only to original contributions to the digitisation that the project has the right to license: https://creativecommons.org/licenses/by/4.0/. This does not create rights in public-domain material or impose conditions on its independent use.
-Textual reservations: some readings, overlines, character encoding, boundaries and marginal provenance remain subject to uncertainty; printed omissions are identified and are not supplied from another edition. This is not a critical edition or a specialist certification.
+Transcription notes: Some readings, overlines, character encodings, passage boundaries and sources of marginal readings remain uncertain. The transcription marks omissions in the printed edition without filling them from other editions. This transcription is intended for reading. It is not a critical edition or a specialist certification.
 Suggested credit: George Horner (ed.), 1898; digitisation and review by 365hoy Project (https://365hoy.com/). See rights/ATTRIBUTION.txt.

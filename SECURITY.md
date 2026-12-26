@@ -46,9 +46,10 @@ Referrer-Policy: no-referrer
 Permissions-Policy: camera=(), microphone=(), geolocation=()
 ```
 
-Retain the existing document policy. If the chosen Pages endpoint lacks server
-protection, document the residual framing risk and decide whether to use a
-header-capable edge before release. See [MDN on frame ancestors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-ancestors).
+Keep the document policy in place. If the Pages endpoint does not send
+anti-framing headers, the reader relies on its top-level window check.
+A host or edge service with header support can enforce the restriction
+before scripts run. See [MDN on frame ancestors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-ancestors).
 
 ## Repository controls
 

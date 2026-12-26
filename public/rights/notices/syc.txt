@@ -2,8 +2,8 @@
 Evidence: https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta
 https://www.crosswire.org/sword/copyright/ModInfoCopyright.jsp?modName=Peshitta
 Four Gospels only; frozen SWORD 2.0 OSIS payload; only validated empty chapter/div end markers removed for display, no other textual changes; grouped positions preserved; no SWORD runtime, Code2000 font, audio or graphics; JSON container.
-Open provenance issue: exact source of 2020 corrections not independently verified; no global public release approval; no assertion of font licence.
-Original configuration follows as source notice; listed software/font requirements are not part of this test.
+The exact source of the 2020 corrections remains unverified. The public-domain declaration applies to the module text. Its territorial scope may vary. Check software and font licences separately.
+The original module configuration follows. 365hoy does not distribute the software or fonts listed in it.
 [Peshitta]
 ModDrv=zText
 DataPath=./modules/texts/ztext/peshitta/
@@ -27,9 +27,3 @@ History_1.1=(2002-01-01) tagged as right to left
 Version=2.0
 History_2.0=(2020-02-08) New TextSource, fix emptyvss issues
 InstallSize=636941
-
-
---- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
-Declaración PD específica CrossWire módulo 2.0 2020-02-08, edición BFBS 1905 y aviso exacto coincidente.
-Fuente exacta de correcciones digitales no resuelta; conservar crédito y retirar solo marcadores OSIS validados; no SWORD, Code2000 ni otros recursos.
-Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

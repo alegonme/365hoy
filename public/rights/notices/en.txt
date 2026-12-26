@@ -18,8 +18,8 @@ Source notice / module date: 2026-10-30
 Use in 365hoy
 The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
 
-Conditions and reservations
-Source and credit are retained. The source notice records public-domain status; no byte-for-byte comparison with current remote files is claimed. Do not attribute project changes to the publisher.
+Scope of reuse
+The source notice identifies the text as public domain. The files now available online may differ from the archived text. Do not attribute changes made by 365hoy to the publisher.
 
 Original source notice follows.
 
@@ -33,9 +33,3 @@ Public Domain
 Language: English
 Contributor: BSB Publishing, LLC
 2026-10-30
-
-
---- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
-Declaración del titular CC0 de 2023, aviso exacto del archivo congelado y módulo cotejado.
-No cotejo binario remoto; identificación de texto y créditos; conservar CC0 y evitar atribuir cambios al editor.
-Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

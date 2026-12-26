@@ -14,8 +14,9 @@ Run `npm run check` to repeat the following suite against the included snapshot.
 | Build | Two matching file manifests, JS syntax, element IDs, static references, data and notice hashes |
 
 The exported variants preserve profile-specific differences for shared contexts.
-An unavailable day is an expected outcome. These checks do not certify translations,
-rights clearance, accessibility or ecclesiastical accuracy.
+An unavailable day is an expected outcome. The tests verify file integrity and
+application behaviour. Translation quality, permissions for reuse, accessibility
+and alignment with local liturgical practice require separate review.
 
 ## Browser and hosting checks
 
