@@ -1,6 +1,79 @@
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright-core');
 
+async function checkSharing(browser, origin) {
+  const page = await browser.newPage({
+    locale: 'es-ES', timezoneId: 'UTC', reducedMotion: 'reduce',
+    viewport: { width: 360, height: 640 }
+  });
+  page.setDefaultTimeout(8000);
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  await page.clock.setFixedTime(new Date('2027-05-05T12:00:00Z'));
+  await page.goto(origin + '/365hoy/');
+  await page.click('#aboutLink');
+  await page.check('#freeAdvance');
+  await page.selectOption('#litCalendar', 'anglican');
+  await page.click('#aboutDone');
+  const button = page.locator('#shareMeditation');
+  for (const mode of ['connect', 'disconnect']) {
+    await page.evaluate(() => {
+      window.sent = [];
+      window.copies = [];
+      Object.defineProperty(navigator, 'share', {
+        configurable: true, value: async ({ text }) => { window.sent.push(text); }
+      });
+      Object.defineProperty(navigator, 'clipboard', {
+        configurable: true, value: { writeText: async text => { window.copies.push(text); } }
+      });
+    });
+    assert(await button.isHidden());
+    await page.click('[data-mode="' + mode + '"]');
+    const date = await page.textContent('#date');
+    const seen = new Set();
+    const last = mode === 'connect' ? 'Comienza' : 'Descansa';
+    for (let i = 0; i < 80; i++) {
+      const label = await page.textContent('#step h1');
+      seen.add(label);
+      if (label === last) break;
+      assert(await button.isHidden());
+      await page.click('#next');
+    }
+    assert.equal(seen.size, 7);
+    assert(await button.isVisible());
+    const box = await button.boundingBox();
+    assert(box.x >= -1 && box.x + box.width <= page.viewportSize().width + 1);
+    assert(box.height >= 44);
+    await button.click();
+    const [text] = await page.evaluate(() => window.sent);
+    assert(text.startsWith(date + '\n\nHAZ SILENCIO\n'));
+    assert(text.includes('\n\n' + last.toUpperCase() + '\n'));
+    assert.doesNotMatch(text, /BCP 1979|BCPonline|certificación normativa/);
+    assert.equal(text.split('\n\n-----\n\n')[1],
+      '365hoy Project — https://365hoy.com/\nMás información: https://365hoy.com/rights/NOTICES-AND-TERMS.txt');
+    await page.evaluate(() => {
+      Object.defineProperty(navigator, 'share', {
+        configurable: true, value: async () => { throw new DOMException('Cancel', 'AbortError'); }
+      });
+    });
+    await button.click();
+    assert.deepEqual(await page.evaluate(() => window.copies), []);
+    assert.equal(await page.textContent('#step h1'), last);
+    await page.evaluate(() => {
+      Object.defineProperty(navigator, 'share', { value: undefined });
+    });
+    await button.click();
+    assert.deepEqual(await page.evaluate(() => window.copies), [text]);
+    assert.equal(await page.textContent('#shareStatus'), 'Meditación copiada.');
+    assert.equal(await page.textContent('#step h1'), last);
+    await page.click('#next');
+    await page.waitForSelector('#home');
+    assert(await button.isHidden());
+  }
+  assert.deepEqual(errors, []);
+  await page.close();
+}
+
 async function run() {
   const browser = await chromium.launch({ channel: 'chrome' });
   try {
@@ -80,6 +153,8 @@ async function run() {
     assert(frame && await frame.locator('body').isHidden());
     assert.equal(await frame.locator('#aboutLink').isDisabled(), true);
     assert.deepEqual(errors, []);
+
+    await checkSharing(browser, origin);
 
     // Isolate deliberate network failures from the clean session checks.
     const recovery = await browser.newPage({ locale: 'en', timezoneId: 'UTC' });

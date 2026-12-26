@@ -9,12 +9,12 @@ export const SHARE_COPY = {
   syc: ['ܫܘܬܦ ܗܪܓܐ', 'ܗܪܓܐ ܐܬܢܣܟ.', 'ܠܐ ܐܫܬܘܬܦ ܘܠܐ ܐܬܢܣܟ.'],
   cop: ['Ϯⲙⲉⲣⲓ ⲙ̀ⲡⲓⲙⲉⲩⲓ', 'Ⲁⲩⲥϧⲁⲓ ⲙ̀ⲡⲓⲙⲉⲩⲓ.', 'Ⲙ̀ⲡⲟⲩϫⲉⲙϫⲟⲙ.']
 };
-export function meditationText({ date, steps, reading, reference, notices, lang }) {
+export function meditationText({ date, steps, reading, reference, lang }) {
   if (steps.length !== 7 || !reading || !SHARE_FOOTER[lang]) throw new Error('Incomplete meditation');
   const sections = steps.map(s => {
     const label = s.label.toUpperCase();
     const heading = s.reading && reference ? `${label} (${reference})` : label;
-    return [heading, s.reading ? [reading, ...notices].filter(Boolean).join('\n') : s.text, s.extra].filter(Boolean).join('\n');
+    return [heading, s.reading ? reading : s.text, s.extra].filter(Boolean).join('\n');
   });
   return [date, ...sections, '-----', SHARE_FOOTER[lang]].filter(Boolean).join('\n\n');
 }

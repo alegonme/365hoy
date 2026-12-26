@@ -1146,12 +1146,10 @@ $('brand').onclick = exit;
 $('shareMeditation').onclick = async () => {
   if (!['connect', 'disconnect'].includes(mode) || index !== steps.length - 1 || !activeReading) return;
   const r = activeReading, copy = SHARE_COPY[lang], button = $('shareMeditation');
-  const notices = [r.calendarDecision, r.planNotice?.message, r.documentaryNote,
-    ...(r.sourceMarkers || []), ...(r.omittedPositions?.length ? [I().omitted + ': ' + r.omittedPositions.join(', ')] : []),
-    ...(r.requiresStructuredPresentation ? [I().gap] : []),
-    ...r.readingParts.flatMap(p => [p.provenanceLabel, ...(p.notices || [])])].filter(Boolean);
-  const text = meditationText({ date: fmt(r.date),
-    steps, reading: r.reading, reference: formatReference(r), notices: [...new Set(notices)], lang });
+  // Source notes stay in the reader. Preserve the passage, including its gap markers.
+  const text = meditationText({
+    date: fmt(r.date), steps, reading: r.reading, reference: formatReference(r), lang
+  });
   button.disabled = true;
   try {
     const result = await shareMeditation(navigator, text);
