@@ -18,13 +18,13 @@ Source notice / module date: 2025-05-01
 Use in 365hoy
 The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
 
-Conditions and reservations
+Scope of reuse
 The textual component and adaptations of that component are subject to CC BY-SA 4.0. Preserve copyright and source information, identify changes and distribute adaptations under the same licence. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; the original notice requires written permission for trademark use and removal of the trademark from derivative works. No endorsement or trademark permission is claimed for 365hoy. Pictures and other resources are outside the scope of this textual component. The original multilingual copyright and trademark statements remain in the preserved source notice.
 
 About this document
-This is an English summary prepared by 365hoy from its preserved source record. It is not the publisher's original notice, an official translation, a new licence or a grant of rights by 365hoy. The original notices and applicable licence terms prevail. The project does not claim ownership of the Bible text or guarantee worldwide clearance. The source rights status does not establish rights in liturgical selections. Online records may change; they identify the source rather than certify byte-for-byte identity with the frozen archive.
+365hoy prepared this English guide from the source record below. The original notices and licences govern reuse. This guide is neither an official translation nor a licence. 365hoy claims no ownership of the biblical text. Check the terms for liturgical selections separately. Online editions may change over time.
 
 Preserved source record (in the application distribution and repository):
 rights/notices/zh.txt
-Source record SHA-256: 77fc6d7441cd26c6ec94790bf0ebadee7f00ce35a8c3b1a1ee7498f7bfb4d6a1
+Source record SHA-256: defea191f1aade022208d6aae928f846f966bd016d6d5f01cd03f3a25a1bf56b
 Further information: rights/NOTICES-AND-TERMS.txt

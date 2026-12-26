@@ -18,7 +18,7 @@ Source notice / module date: 2025-05-01
 Use in 365hoy
 The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
 
-Conditions and reservations
+Scope of reuse
 The textual component and adaptations of that component are subject to CC BY-SA 4.0. Preserve copyright and source information, identify changes and distribute adaptations under the same licence. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; the original notice requires written permission for trademark use and removal of the trademark from derivative works. No endorsement or trademark permission is claimed for 365hoy. Pictures and other resources are outside the scope of this textual component. The original multilingual copyright and trademark statements remain in the preserved source notice.
 
 Original source notice follows.
@@ -75,9 +75,3 @@ Pictures included with Scriptures and other documents on this site are licensed 
 For other uses, please contact the respective copyright owners.
 Note that in addition to the rules above, revising and adapting God's Word involves a great responsibility to be true to God's Word. See Revelation 22:18-19.
 2025-05-01
-
-
---- Adenda 365hoy 2026-12-06 (no altera el aviso del titular) ---
-Aviso textual exacto de Biblica y licencia CC BY-SA 4.0 corroborados.
-Identificar modificaciones de formato, conservar atribución y misma licencia del módulo; marca solo como identificación de fuente.
-Evaluación interna favorable para preparación del módulo textual; las etiquetas históricas de prueba no son restricciones añadidas a los derechos otorgados por los titulares. No autorización de calendario, no garantía territorial mundial.

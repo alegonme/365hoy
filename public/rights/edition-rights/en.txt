@@ -18,13 +18,13 @@ Source notice / module date: 2026-10-30
 Use in 365hoy
 The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
 
-Conditions and reservations
-Source and credit are retained. The source notice records public-domain status; no byte-for-byte comparison with current remote files is claimed. Do not attribute project changes to the publisher.
+Scope of reuse
+The source notice identifies the text as public domain. The files now available online may differ from the archived text. Do not attribute changes made by 365hoy to the publisher.
 
 About this document
-This is an English summary prepared by 365hoy from its preserved source record. It is not the publisher's original notice, an official translation, a new licence or a grant of rights by 365hoy. The original notices and applicable licence terms prevail. The project does not claim ownership of the Bible text or guarantee worldwide clearance. The source rights status does not establish rights in liturgical selections. Online records may change; they identify the source rather than certify byte-for-byte identity with the frozen archive.
+365hoy prepared this English guide from the source record below. The original notices and licences govern reuse. This guide is neither an official translation nor a licence. 365hoy claims no ownership of the biblical text. Check the terms for liturgical selections separately. Online editions may change over time.
 
 Preserved source record (in the application distribution and repository):
 rights/notices/en.txt
-Source record SHA-256: 531c1fe3a7bfdae34cfd52abc2be620756ed9e7ba688fad44569345967ed0961
+Source record SHA-256: 0233a11381fb182fe3decf6c59d9aa00c0559f2388dff5c1c75833a3efea6f23
 Further information: rights/NOTICES-AND-TERMS.txt

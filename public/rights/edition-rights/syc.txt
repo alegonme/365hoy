@@ -2,7 +2,7 @@
 
 Edition: Syriac Peshitta, British and Foreign Bible Society (1905)
 Credit: British and Foreign Bible Society; CrossWire SWORD module 2.0 (2020-02-08); courtesy John Richards
-Rights status: Public domain declared in the module configuration. This is not a CC0 dedication or worldwide clearance.
+Rights status: Public domain declared in the module configuration. This declaration is distinct from a CC0 dedication. Public-domain status may vary by jurisdiction.
 
 Edition record / reader: https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta
 Licence or rights declaration:
@@ -17,13 +17,13 @@ Source notice / module date: 2020-02-08
 Use in 365hoy
 The four Gospels only; frozen SWORD 2.0 OSIS payload; only validated empty chapter/division end markers removed for display, no other textual changes; grouped positions preserved; JSON container. No SWORD runtime, Code2000 font, audio or graphics.
 
-Conditions and reservations
-The exact source of the 2020 digital corrections has not been independently established. The declaration concerns the identified module text, not the SWORD runtime, Code2000 font or other resources. No worldwide public-domain status is asserted. The edition link is the exact module record, not an online reader.
+Scope of reuse
+The exact source of the 2020 digital corrections has not been independently established. The declaration concerns the identified module text, not the SWORD runtime, Code2000 font or other resources. The edition link is the exact module record, not an online reader.
 
 About this document
-This is an English summary prepared by 365hoy from its preserved source record. It is not the publisher's original notice, an official translation, a new licence or a grant of rights by 365hoy. The original notices and applicable licence terms prevail. The project does not claim ownership of the Bible text or guarantee worldwide clearance. The source rights status does not establish rights in liturgical selections. Online records may change; they identify the source rather than certify byte-for-byte identity with the frozen archive.
+365hoy prepared this English guide from the source record below. The original notices and licences govern reuse. This guide is neither an official translation nor a licence. 365hoy claims no ownership of the biblical text. Check the terms for liturgical selections separately. Online editions may change over time.
 
 Preserved source record (in the application distribution and repository):
 rights/notices/syc.txt
-Source record SHA-256: 97296dbb4cad9ae33acdf950b8b6669d05cfdae4e2acaea0aacab4bcab56debe
+Source record SHA-256: c793502a0ff600cf1a9b912d2560cb6b69f99c9ccae33cb752f43b02845a502d
 Further information: rights/NOTICES-AND-TERMS.txt

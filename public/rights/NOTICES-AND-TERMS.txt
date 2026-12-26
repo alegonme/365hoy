@@ -6,9 +6,9 @@ MIT: https://opensource.org/license/mit
 CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 
 2. Bible editions and credits
-The distributed texts contain only the four Gospels, selected from the identified frozen editions, with no translation or rewording by 365hoy. Text is stored in JSON; original physical groupings and documented textual boundaries are retained. For the VPL editions, outer whitespace is trimmed. For the Peshitta, only validated empty chapter/division end markers are removed for display. No audio, facsimiles or source archives are included. Noto Sans Coptic and Noto Sans Syriac are embedded under OFL 1.1. The online editions below identify the source; they are not claims of byte-for-byte identity with the current remote files.
+The distributed texts contain only the four Gospels, selected from the identified frozen editions, with no translation or rewording by 365hoy. Text is stored in JSON; original physical groupings and documented textual boundaries are retained. For the VPL editions, outer whitespace is trimmed. For the Peshitta, only validated empty chapter/division end markers are removed for display. No audio, facsimiles or source archives are included. Noto Sans Coptic and Noto Sans Syriac are embedded under OFL 1.1. Online editions may have changed since the copies used by 365hoy were archived.
 
-Spanish — La Biblia en Español Sencillo, second edition (2026), Irma Flores / AudioBiblia.org. Public domain declared by the publisher for this edition; no CC0 designation or guarantee of worldwide public-domain status is asserted. Edition: https://audiobiblia.org/spabes_ab/spabes.htm
+Spanish — La Biblia en Español Sencillo, second edition (2026), Irma Flores / AudioBiblia.org. The publisher declares this edition public domain without a CC0 designation. Edition: https://audiobiblia.org/spabes_ab/spabes.htm
 Publisher notice: https://audiobiblia.org/spabes_ab/copyright.htm
 Preserved source record: rights/notices/es.txt
 
@@ -31,18 +31,18 @@ Preserved source record: rights/notices/he.txt
 
 For the three Biblica textual components, and any adaptations of those components, CC BY-SA 4.0 applies: https://creativecommons.org/licenses/by-sa/4.0/. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible. Biblica trademarks identify the source only; they do not imply endorsement or grant permission to use a trademark for this product. The original publisher notices are retained unchanged in the distribution; the original copyright notices and applicable share-alike obligations must be preserved.
 
-Russian — Synodal Translation, eBible russyn, notice dated 2022-11-25. Public domain declared by the distributor; digital provenance and territorial scope remain subject to reservations. Edition: https://ebible.org/russyn/
+Russian — Synodal Translation, eBible russyn, notice dated 2022-11-25. The distributor declares this text public domain. It is unclear whether the 2019 transcription matches the 2022 revision. Edition: https://ebible.org/russyn/
 Notice: https://ebible.org/russyn/copyright.htm
 Preserved source record: rights/notices/ru.txt
 
-Classical Syriac — Syriac Peshitta, British and Foreign Bible Society (1905), CrossWire SWORD module 2.0 (2020-02-08), courtesy John Richards. Public domain declared in the module; the precise provenance of the 2020 corrections and territorial scope remain subject to reservations. Exact edition record: https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta
+Classical Syriac — Syriac Peshitta, British and Foreign Bible Society (1905), CrossWire SWORD module 2.0 (2020-02-08), courtesy John Richards. The module declares the text public domain. The exact source of the 2020 corrections remains unverified. Exact edition record: https://ftp.crosswire.org/sword/modules/ModInfo.jsp?modName=Peshitta
 Preserved source record: rights/notices/syc.txt
 
 Coptic — George Horner (ed.), The Coptic Version of the New Testament in the Northern Dialect (Bohairic), Oxford: Clarendon Press, 1898.
 Edition and facsimile catalogue: https://arc.dbs.org/data/scripture/COPNNT/index.html
-Rights status of historical edition: public domain as declared by Digital Bible Society in its edition record. This does not constitute a guarantee of worldwide clearance or a licence to unrelated digital editions or facsimiles.
+Rights status of historical edition: public domain as declared by Digital Bible Society in its edition record. Public-domain status may vary by jurisdiction. Check the terms for any separate digital edition or facsimile.
 The four Gospels were digitised and reviewed for 365hoy Project from Horner's facsimile. CC BY 4.0 International applies only to original contributions to the digitisation that the project has the right to license: https://creativecommons.org/licenses/by/4.0/. This does not create rights in public-domain material or impose conditions on its independent use.
-Textual reservations: some readings, overlines, character encoding, boundaries and marginal provenance remain subject to uncertainty; printed omissions are identified and are not supplied from another edition. This is not a critical edition or a specialist certification.
+Transcription notes: Some readings, overlines, character encodings, passage boundaries and sources of marginal readings remain uncertain. The transcription marks omissions in the printed edition without filling them from other editions. This transcription is intended for reading. It is not a critical edition or a specialist certification.
 Suggested credit: George Horner (ed.), 1898; digitisation and review by 365hoy Project (https://365hoy.com/). See rights/ATTRIBUTION.txt.
 
 3. Other third-party sources and credits
@@ -50,9 +50,9 @@ Historical Common Service Book (1917): General Synod, General Council and United
 Book of Common Prayer (1979): The Episcopal Church, Church Publishing, certified January 2007 edition; institutional public-domain declaration of the BCP, not of the Revised Common Lectionary. Reference: https://www.episcopalchurch.org/wp-content/uploads/2021/02/book-of-common-prayer-2006.pdf
 Daily Office, Reuben L. Lillie (2018), MIT contributions to derived indexing and BCP cross-checks; rights/LICENSES/daily-office-MIT.txt.
 Coptic.IO, MIT adapted code and reference data; https://github.com/abanobmikaeel/coptic.io ; rights/LICENSES/coptic.io-main.txt. No NKJV text. Coptic.IO identifies a port of ICU cecal.cpp; the Unicode and earlier ICU notices are retained in rights/LICENSES/ICU-Unicode.txt; https://github.com/unicode-org/icu/blob/main/LICENSE.
-Orthocal, MIT contributions and JavaScript adaptation of calendar rules; https://github.com/brianglass/orthocal-python ; rights/LICENSES/orthocal-python-main.txt. Reference data are limited to operational fields; OCA and GOARCH source reservations remain.
+Orthocal, MIT contributions and JavaScript adaptation of calendar rules; https://github.com/brianglass/orthocal-python ; rights/LICENSES/orthocal-python-main.txt. 365hoy uses only the fields needed to identify readings. Check the terms of OCA and GOARCH separately before reusing their source material.
 Orthodox Calendar, Paul Kachur, MIT, comparative reference for pericopes; rights/LICENSES/orthodox_calendar-master.txt. Full tables are not redistributed.
-LiturgicalCalendarAPI, Apache 2.0, reference data from licensed contributions; https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI ; rights/LICENSES/LiturgicalCalendarAPI-development.txt. Reference data have been transformed for this project; underlying selection reservations remain.
+LiturgicalCalendarAPI, Apache 2.0, reference data from licensed contributions; https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI ; rights/LICENSES/LiturgicalCalendarAPI-development.txt. 365hoy adapted the reference data. Check the terms for the underlying selection of readings separately.
 Ambo Liturgical Calendars, MIT contributions and data; https://github.com/igorlaguiar/ambo-liturgical-calendars ; rights/LICENSES/ambo-liturgical-calendars-main.txt. Derived operational references, not translated titles or liturgical texts. Episcopal conference reading references are documented in the project source archive.
 Romcal, Julian Pereira (2018), MIT, indirect calendar reference via Ambo; rights/LICENSES/romcal-dev.txt. This is not a claim that the entire Romcal project is included.
 Maronite and Syro-Malabar sources: Maronite Ordo 2018–21 based on Bkerke 2004 and separate Syro-Malabar calendar series; sources and limitations are documented in the project source archive.
@@ -60,7 +60,11 @@ Maronite and Syro-Malabar sources: Maronite Ordo 2018–21 based on Bkerke 2004 
 Upstream licences do not automatically extend to underlying data that upstream projects cannot license. Attributing sources from Rome, Bkerke and the Syro-Malabar Synod does not imply institutional authorisation or sponsorship. Only references, keys, operational data and applicable licensed code are included, not complete lectionaries, facsimiles, rubrics, liturgical prayers or other underlying texts.
 
 4. Limits of use and reuse
-The liturgical calendars cover 2027–2100 and may differ from local practice, jurisdiction, later decisions or office options. They do not replace official liturgical books. Editorial and interface texts were prepared and reviewed with AI assistance without external specialist review; errors may remain, particularly in Classical Syriac and Coptic. The Peshitta is not Galilean Aramaic. The legal evaluation focuses on Spain and the EU and does not guarantee worldwide clearance or the absence of claims. Residual risks remain for the modern Roman, Maronite and Syro-Malabar selections, and the provenance and territorial scope of certain Bible texts. These statements do not grant rights held by others, replace necessary permissions or restrict rights independently granted under open licences.
+The liturgical calendars cover 2027–2100 and may differ from local practice, jurisdiction, later decisions or office options. They do not replace official liturgical books. Editorial and interface texts were prepared and reviewed with AI assistance without external specialist review; errors may remain, particularly in Classical Syriac and Coptic. The Peshitta is not Galilean Aramaic.
+
+Before reusing third-party material, check the terms for the specific edition and the law that applies where you plan to use it. Public-domain status can vary by jurisdiction. For liturgical calendars, check the terms for the selection of readings separately from those for the biblical text and the calendar software.
+
+365hoy grants only the rights it holds. Obtain any additional permissions your use requires. These notes do not limit rights you already have under an open licence.
 
 5. Attribution and documentation
 This English summary brings together notices, sources and terms without replacing the original notices or full licences. See LICENSE, LICENSE-CONTENT and the edition records and original licence texts in rights/. For attribution examples and reuse guidance, see rights/ATTRIBUTION.txt. Original notices and licence texts prevail where this summary differs. Each edition has a separate English source and rights summary in rights/edition-rights/; these are project-authored summaries, not replacements or official translations of the preserved source records. The project is designed for personal contemplation; it is not an official liturgical or scholarly authority.

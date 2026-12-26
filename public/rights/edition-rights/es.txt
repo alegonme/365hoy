@@ -2,7 +2,7 @@
 
 Edition: The Holy Bible in Simple Spanish (La Biblia en Español Sencillo), second edition, 2026
 Credit: Irma Flores / AudioBiblia.org
-Rights status: Public domain declared by the publisher for this edition. No CC0 designation or worldwide public-domain guarantee is asserted.
+Rights status: Public domain declared by the publisher for this edition. The publisher’s declaration is specific to this edition. It does not designate the text as CC0.
 
 Edition record / reader: https://audiobiblia.org/spabes_ab/spabes.htm
 Licence or rights declaration:
@@ -17,13 +17,13 @@ Source notice / module date: 2026-10-30
 Use in 365hoy
 The four Gospels only; original VPL XML/TXT text and physical grouped positions retained, outer whitespace trimmed, JSON container. No translation or rewording; no logo, external fonts, audio, notes or layout included.
 
-Conditions and reservations
-Retain the credit to Irma Flores / AudioBiblia.org and the literal text; do not present the Bible text as original 365hoy content. The territorial scope of the declaration remains subject to reservations.
+Scope of reuse
+Keep the text unchanged and credit Irma Flores / AudioBiblia.org separately from 365hoy’s own contributions. Check the public-domain status of this edition in the jurisdiction where you plan to use it.
 
 About this document
-This is an English summary prepared by 365hoy from its preserved source record. It is not the publisher's original notice, an official translation, a new licence or a grant of rights by 365hoy. The original notices and applicable licence terms prevail. The project does not claim ownership of the Bible text or guarantee worldwide clearance. The source rights status does not establish rights in liturgical selections. Online records may change; they identify the source rather than certify byte-for-byte identity with the frozen archive.
+365hoy prepared this English guide from the source record below. The original notices and licences govern reuse. This guide is neither an official translation nor a licence. 365hoy claims no ownership of the biblical text. Check the terms for liturgical selections separately. Online editions may change over time.
 
 Preserved source record (in the application distribution and repository):
 rights/notices/es.txt
-Source record SHA-256: c8fe8804112e4e81ff47d90c0860031a1dd05508561ca308b7b273085358a7ce
+Source record SHA-256: f9ec9746b20bfd9e93340e67644ea7e196d3f0236720126ffd94b736048ae6be
 Further information: rights/NOTICES-AND-TERMS.txt
