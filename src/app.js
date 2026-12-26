@@ -1,3 +1,4 @@
+import { SHARE_COPY, meditationText, shareMeditation } from './share.js';
 import { createPreferences, preferenceKey } from './preferences.js';
 import { $, el } from './dom.js';
 import { renderProjectDescription, renderCredits, renderPrivacyNotice } from './about.js';
@@ -833,6 +834,8 @@ function home() {
   activeReading = null;
   continuityDate = null;
   $('session').hidden = true;
+  $('shareMeditation').hidden = true;
+  $('shareStatus').textContent = '';
   $('home').hidden = false;
   renderHome();
   window.scrollTo(0, 0);
@@ -921,6 +924,9 @@ function renderStep() {
   $('app').classList.toggle('reading-active', !!s.reading);
   $('app').classList.toggle('read-only', mode === 'read');
   $('status').textContent = '';
+  $('shareStatus').textContent = '';
+  $('shareMeditation').hidden = !['connect', 'disconnect'].includes(mode) || index !== steps.length - 1;
+  $('shareLabel').textContent = SHARE_COPY[lang][0];
   $('next').textContent = index === steps.length - 1 ? T().finish : T().next;
   $('next').disabled = !!s.seconds && !free;
   $('timer').hidden = !s.seconds;
@@ -1137,6 +1143,19 @@ installAboutScroll();
 installDialogPages($('readingDialog'), $('readingDone'));
 document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => setLanguage(b.dataset.lang));
 $('brand').onclick = exit;
+$('shareMeditation').onclick = async () => {
+  if (!['connect', 'disconnect'].includes(mode) || index !== steps.length - 1 || !activeReading) return;
+  const r = activeReading, copy = SHARE_COPY[lang], button = $('shareMeditation');
+  // Source notes stay in the reader. Preserve the passage, including its gap markers.
+  const text = meditationText({
+    date: fmt(r.date), steps, reading: r.reading, reference: formatReference(r), lang
+  });
+  button.disabled = true;
+  try {
+    const result = await shareMeditation(navigator, text);
+    if (activeReading === r) $('shareStatus').textContent = result === 'copied' ? copy[1] : result === 'failed' ? copy[2] : '';
+  } finally { button.disabled = false; }
+};
 $('next').onclick = () => {
   if (!mode || $('next').disabled) return;
   if (steps[index]?.reading && readingEnd < readingText().length) {

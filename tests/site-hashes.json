@@ -3,7 +3,7 @@
   "LICENSE": "db0432e02cd8ef27f928f3fea37919d7a963c13312e59e0f6c818b2aaf3bcdde",
   "LICENSE-CONTENT": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
   "about.js": "e79fc798204824fff359301213e74067833d2a5e1f09d482b62e2789411db6d0",
-  "app.js": "2ac72b4e30e6e8d385c4442433c927129571858b6268916777a38aead29d75c6",
+  "app.js": "a0e585a305c19c825ccda64e59526b15e0c122422c2363aa16ea8028abe137a7",
   "bootstrap.js": "3ad41d43554351fa56164b65546583fc31fb73cc4438f7db815dce035fd0007e",
   "calendar.js": "ac6980aa61ad828c9ceec6ef1ac2752122d736effce546c9299f4a7210d5fb87",
   "contexts.js": "11164a9d44c5e3a3c15ea14474b36dd76c74af9dc4a010417f6d3a66a7245907",
@@ -19,9 +19,9 @@
   "editions/zh.js": "5c55c6050750d4179fa04371cf069b122b6a72f76aea52499439a93fbc374991",
   "fonts/coptic.ttf": "9681bb92c70f4ff74a6a004a139719b6778dfabfcad17cec978a9601d9c69d29",
   "fonts/syriac.ttf": "49917b4472e91dfb37291ef4f4821957f4225edaddb6100b1d8736df3910b237",
-  "index.html": "1c13b5cc0f2bdd6a35e17a06e5f9db26a53c66f463716bf63a05ce284f6de515",
+  "index.html": "e0de9cc86de8a6de79d7874133c23fe4aa7fbc0d0d8fcec5803efd888d2ecf58",
   "interface.js": "982c660a71f737b0180c03690eb6fff93d6146c1d46f66e1e4a14b28c2b83d14",
-  "main.css": "a33bcee7f6f669c661977843e5732c767e1c7963dc3ba9241adb34654795bcb5",
+  "main.css": "afe1aa9a9d77b1440698185853b26d0c9a62d399ed63f662f6b0a9add0646216",
   "preferences.js": "0474b1c2639de936342c8847d9c001ca5c337ab6e5e3608f0c26681efb3b014b",
   "reader.js": "afeec61e332f43bf75764a64a7297830bcd750ac4cdf7ac6ac6c518cfd6ab1f4",
   "rights/ATTRIBUTION.txt": "cf23c8d8b51042806edceb7002cf80c5bf23c05e8efa7627d791c642a46d96ed",
@@ -52,5 +52,6 @@
   "rights/notices/syc.txt": "97296dbb4cad9ae33acdf950b8b6669d05cfdae4e2acaea0aacab4bcab56debe",
   "rights/notices/zh.txt": "77fc6d7441cd26c6ec94790bf0ebadee7f00ce35a8c3b1a1ee7498f7bfb4d6a1",
   "session.js": "1fb0502c7a18d7f800c96bf6a181cfa4c33f733cfeac91fb0770067668da687b",
+  "share.js": "261f821bd2a72743bf92ec1c2c00bf1c2cb1f9a2eb4af21ab904b3b8c90871e9",
   "wake-lock.js": "cb9a8f0c4bcde577f09357068b85d4b9f1c945539e03e1c6dbc02f1d2dfb5238"
 }
