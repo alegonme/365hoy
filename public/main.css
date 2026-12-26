@@ -1716,3 +1716,7 @@ html[lang=syc] body,html[lang=syc] .step .scripture,button[lang=syc] {
 #storageStatus:empty {
   margin:0;
 }
+
+.share-meditation:not([hidden]) { display:flex; align-items:center; justify-content:center; gap:8px; min-height:44px; color:var(--muted); }
+.share-status { text-align:center; font-size:.8rem; color:var(--muted); }
+.share-status:empty { display:none; }
